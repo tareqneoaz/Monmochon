@@ -5,14 +5,15 @@
   "audio": "final/story_final.wav (full mix, same timeline as voice.wav)",
   "transcript": "transcript.json (reused; word timings added)"
  },
- "current_step": "STEP 8 - test render: WAITING FOR USER",
+ "current_step": "STEP 10 - revisions (waiting for notes)",
  "approved_steps": [
   "0_setup",
   "1_style_bible",
   "2_caption_system",
   "3_asset_library",
   "4_style_test",
-  "5_shot_list"
+  "5_shot_list",
+  "8_test_render"
  ],
  "steps": {
   "0_setup": "done",
@@ -23,8 +24,8 @@
   "5_shot_list": "approved (52 shots)",
   "6_render_layers": "done: layers/NN (16-bit), render_layers.py, cached by hash",
   "7_self_review": "done: review_report.md, contact_sheet.jpg; shot 41 flagged",
-  "8_test_render": "rendered build/test_render_230-320.mp4 (3:50-5:20) - STOP, waiting for user notes",
-  "9_full_render": "todo",
+  "8_test_render": "approved (user: go); shot 41 accepted as is",
+  "9_full_render": "done: final/story_1080p.mp4 (2.9 GB), story_1080p_nocaptions.mp4 (3.1 GB), captions.srt, thumbnail_1/2.jpg, video_report.json, credits.txt; build/captionless.mkv kept (12.5 GB) for fast caption-only revisions",
   "10_revisions": "todo"
  },
  "environment": {
@@ -42,7 +43,8 @@
   "Hand fix in alignment_overrides.json: sentence 64/65 boundary and word 'নদীর' timing"
  ],
  "self_review_flags": [
-  "41: backlit rim reads as an outline after 2 fixes"
+  "41: backlit rim reads as an outline (accepted by user)",
+  "52: lit town windows sit in the caption band behind the last captions (found after the full render; fix offered)"
  ],
  "decisions": {
   "caption_size_px": "52 (approved)",

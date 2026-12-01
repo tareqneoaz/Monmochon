@@ -5931,8 +5931,8 @@
      "estimated": false
     }
    ],
-   "bottom_gradient": false,
-   "hash": "bab57951b7ed"
+   "bottom_gradient": true,
+   "hash": "3405b299cd2c"
   },
   {
    "id": 80,
@@ -6672,8 +6672,8 @@
      "estimated": false
     }
    ],
-   "bottom_gradient": false,
-   "hash": "8bdea10a80df"
+   "bottom_gradient": true,
+   "hash": "7147a00a1651"
   },
   {
    "id": 88,
@@ -6733,8 +6733,8 @@
      "estimated": false
     }
    ],
-   "bottom_gradient": false,
-   "hash": "70ab90d8b199"
+   "bottom_gradient": true,
+   "hash": "2f19693a0073"
   },
   {
    "id": 89,

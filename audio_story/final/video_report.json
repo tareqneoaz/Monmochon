@@ -1,0 +1,22 @@
+{
+ "audio_source_s": 397.53,
+ "story_1080p.mp4": {
+  "resolution": "1920x1080",
+  "fps": "30/1",
+  "video_s": 397.533333,
+  "audio_s": 397.53,
+  "av_diff_ms": 3.3,
+  "size_mb": 2905.0,
+  "color": "bt709"
+ },
+ "story_1080p_nocaptions.mp4": {
+  "resolution": "1920x1080",
+  "fps": "30/1",
+  "video_s": 397.533333,
+  "audio_s": 397.53,
+  "av_diff_ms": 3.3,
+  "size_mb": 3059.7,
+  "color": "bt709"
+ },
+ "render_time_s": 7061
+}
