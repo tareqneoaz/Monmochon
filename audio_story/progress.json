@@ -5,7 +5,7 @@
   "audio": "final/story_final.wav (full mix, same timeline as voice.wav)",
   "transcript": "transcript.json (reused; word timings added)"
  },
- "current_step": "STEP 8 - test render (STOP for watching)",
+ "current_step": "STEP 8 - test render: WAITING FOR USER",
  "approved_steps": [
   "0_setup",
   "1_style_bible",
@@ -23,7 +23,7 @@
   "5_shot_list": "approved (52 shots)",
   "6_render_layers": "done: layers/NN (16-bit), render_layers.py, cached by hash",
   "7_self_review": "done: review_report.md, contact_sheet.jpg; shot 41 flagged",
-  "8_test_render": "todo (STOP for watching)",
+  "8_test_render": "rendered build/test_render_230-320.mp4 (3:50-5:20) - STOP, waiting for user notes",
   "9_full_render": "todo",
   "10_revisions": "todo"
  },
@@ -49,6 +49,7 @@
   "caption_pause_rule": "captions leave the screen at pauses >= 0.9 s and at every sentence break; shorter dramatic beats do not split",
   "caption_end": "exit fade starts when the last word ends",
   "composition_rule": "key scene content stays above frame y ~780; the caption band is bare floor/dark",
-  "title_card": "not used (no title chosen)"
+  "title_card": "not used (no title chosen)",
+  "full_render_settings": "1x compositing (shimmer test: no temporal difference vs 2x), CRF 15 slow; expect ~2.9 GB for the full story because of film grain"
  }
 }
