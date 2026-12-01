@@ -4,3 +4,7 @@
 build/
 __pycache__/
 voice.wav
+assets/_raster/
+captions/clips/
+captions/frames/
+captions/png/

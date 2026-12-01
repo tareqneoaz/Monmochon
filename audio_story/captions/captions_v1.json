@@ -1,0 +1,7181 @@
+{
+ "fps": 30,
+ "frame": [
+  1920,
+  1080
+ ],
+ "strip": {
+  "y": 777,
+  "height": 303
+ },
+ "font": "Hind Siliguri (fonts/), 500 normal / 400 whisper / 600 emphasis",
+ "size_px": 48,
+ "color": "#F1EBDD",
+ "timing_note": "start = first word - 100 ms; exit fade starts at the last word's end and is done by `end`",
+ "captions": [
+  {
+   "id": 1,
+   "speech_start": 0.0,
+   "speech_end": 3.44,
+   "start": 0.0,
+   "end": 3.26,
+   "lines": [
+    "বাইরে মুষলধারে বৃষ্টি, আর শীতলগঞ্জ বাজারের অন্ধকার"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    1
+   ],
+   "words": [
+    {
+     "text": "বাইরে",
+     "start": 0.0,
+     "end": 0.28,
+     "estimated": false
+    },
+    {
+     "text": "মুষলধারে",
+     "start": 0.28,
+     "end": 0.9,
+     "estimated": false
+    },
+    {
+     "text": "বৃষ্টি,",
+     "start": 0.9,
+     "end": 1.18,
+     "estimated": false
+    },
+    {
+     "text": "আর",
+     "start": 1.18,
+     "end": 1.78,
+     "estimated": false
+    },
+    {
+     "text": "শীতলগঞ্জ",
+     "start": 1.96,
+     "end": 2.55,
+     "estimated": false
+    },
+    {
+     "text": "বাজারের",
+     "start": 2.62,
+     "end": 2.96,
+     "estimated": false
+    },
+    {
+     "text": "অন্ধকার",
+     "start": 2.96,
+     "end": 3.44,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "1bf0064555ee"
+  },
+  {
+   "id": 2,
+   "speech_start": 3.44,
+   "speech_end": 6.9,
+   "start": 3.34,
+   "end": 7.04,
+   "lines": [
+    "গলির ভেতর করিম চাচার ছোট দোকানটায় আমি কোণঠাসা।"
+   ],
+   "mood": "tension",
+   "emphasis": {
+    "word_index": 7,
+    "text": "কোণঠাসা।",
+    "start": 6.42,
+    "accent": false,
+    "estimated": false
+   },
+   "sentence_ids": [
+    1
+   ],
+   "words": [
+    {
+     "text": "গলির",
+     "start": 3.44,
+     "end": 3.66,
+     "estimated": false
+    },
+    {
+     "text": "ভেতর",
+     "start": 3.66,
+     "end": 3.98,
+     "estimated": false
+    },
+    {
+     "text": "করিম",
+     "start": 3.98,
+     "end": 4.8,
+     "estimated": false
+    },
+    {
+     "text": "চাচার",
+     "start": 4.8,
+     "end": 5.02,
+     "estimated": false
+    },
+    {
+     "text": "ছোট",
+     "start": 5.02,
+     "end": 5.23,
+     "estimated": false
+    },
+    {
+     "text": "দোকানটায়",
+     "start": 5.3,
+     "end": 5.78,
+     "estimated": false
+    },
+    {
+     "text": "আমি",
+     "start": 5.78,
+     "end": 6.42,
+     "estimated": false
+    },
+    {
+     "text": "কোণঠাসা।",
+     "start": 6.42,
+     "end": 6.9,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "1938c8c44181"
+  },
+  {
+   "id": 3,
+   "speech_start": 8.004,
+   "speech_end": 11.0,
+   "start": 7.904,
+   "end": 11.14,
+   "lines": [
+    "বুকের সাথে আঁকড়ে ধরে আছি পিতলের তালা লাগানো একটা লাল খাতা।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    2
+   ],
+   "words": [
+    {
+     "text": "বুকের",
+     "start": 8.004,
+     "end": 8.24,
+     "estimated": true
+    },
+    {
+     "text": "সাথে",
+     "start": 8.24,
+     "end": 8.4,
+     "estimated": false
+    },
+    {
+     "text": "আঁকড়ে",
+     "start": 8.42,
+     "end": 8.78,
+     "estimated": false
+    },
+    {
+     "text": "ধরে",
+     "start": 8.78,
+     "end": 8.92,
+     "estimated": false
+    },
+    {
+     "text": "আছি",
+     "start": 8.92,
+     "end": 9.08,
+     "estimated": false
+    },
+    {
+     "text": "পিতলের",
+     "start": 9.16,
+     "end": 9.9,
+     "estimated": false
+    },
+    {
+     "text": "তালা",
+     "start": 9.9,
+     "end": 10.16,
+     "estimated": false
+    },
+    {
+     "text": "লাগানো",
+     "start": 10.16,
+     "end": 10.34,
+     "estimated": false
+    },
+    {
+     "text": "একটা",
+     "start": 10.34,
+     "end": 10.52,
+     "estimated": false
+    },
+    {
+     "text": "লাল",
+     "start": 10.52,
+     "end": 10.74,
+     "estimated": false
+    },
+    {
+     "text": "খাতা।",
+     "start": 10.74,
+     "end": 11.0,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "67270d65b79b"
+  },
+  {
+   "id": 4,
+   "speech_start": 12.381,
+   "speech_end": 16.782,
+   "start": 12.281,
+   "end": 16.922,
+   "lines": [
+    "টিনের দরজা আগলে দাঁড়িয়ে আছে বাজারের",
+    "প্রভাবশালী হাজি মতিন আর তার দুই সাগরেদ।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    3
+   ],
+   "words": [
+    {
+     "text": "টিনের",
+     "start": 12.381,
+     "end": 12.582,
+     "estimated": true
+    },
+    {
+     "text": "দরজা",
+     "start": 12.582,
+     "end": 12.902,
+     "estimated": false
+    },
+    {
+     "text": "আগলে",
+     "start": 12.902,
+     "end": 13.202,
+     "estimated": false
+    },
+    {
+     "text": "দাঁড়িয়ে",
+     "start": 13.202,
+     "end": 13.442,
+     "estimated": true
+    },
+    {
+     "text": "আছে",
+     "start": 13.442,
+     "end": 13.642,
+     "estimated": false
+    },
+    {
+     "text": "বাজারের",
+     "start": 13.642,
+     "end": 14.082,
+     "estimated": false
+    },
+    {
+     "text": "প্রভাবশালী",
+     "start": 14.082,
+     "end": 14.568,
+     "estimated": false
+    },
+    {
+     "text": "হাজি",
+     "start": 14.622,
+     "end": 14.802,
+     "estimated": false
+    },
+    {
+     "text": "মতিন",
+     "start": 14.802,
+     "end": 15.142,
+     "estimated": false
+    },
+    {
+     "text": "আর",
+     "start": 15.142,
+     "end": 15.367,
+     "estimated": false
+    },
+    {
+     "text": "তার",
+     "start": 15.367,
+     "end": 16.042,
+     "estimated": false
+    },
+    {
+     "text": "দুই",
+     "start": 16.302,
+     "end": 16.446,
+     "estimated": false
+    },
+    {
+     "text": "সাগরেদ।",
+     "start": 16.494,
+     "end": 16.782,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "5e0d23c5ac54"
+  },
+  {
+   "id": 5,
+   "speech_start": 17.706,
+   "speech_end": 19.062,
+   "start": 17.606,
+   "end": 19.202,
+   "lines": [
+    "একজনের হাতে ভারী লোহার রড।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    4
+   ],
+   "words": [
+    {
+     "text": "একজনের",
+     "start": 17.706,
+     "end": 18.122,
+     "estimated": true
+    },
+    {
+     "text": "হাতে",
+     "start": 18.122,
+     "end": 18.282,
+     "estimated": false
+    },
+    {
+     "text": "ভারী",
+     "start": 18.282,
+     "end": 18.477,
+     "estimated": false
+    },
+    {
+     "text": "লোহার",
+     "start": 18.542,
+     "end": 18.862,
+     "estimated": false
+    },
+    {
+     "text": "রড।",
+     "start": 18.862,
+     "end": 19.062,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "c38a9b8b0183"
+  },
+  {
+   "id": 6,
+   "speech_start": 20.213,
+   "speech_end": 24.682,
+   "start": 20.113,
+   "end": 24.822,
+   "lines": [
+    "মতিন শীতল গলায় বলল, “ব্যাংকের",
+    "নতুন অফিসার, ভদ্রভাবে খাতাটা দে।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    5
+   ],
+   "words": [
+    {
+     "text": "মতিন",
+     "start": 20.213,
+     "end": 20.482,
+     "estimated": true
+    },
+    {
+     "text": "শীতল",
+     "start": 20.482,
+     "end": 20.702,
+     "estimated": false
+    },
+    {
+     "text": "গলায়",
+     "start": 20.702,
+     "end": 21.002,
+     "estimated": false
+    },
+    {
+     "text": "বলল,",
+     "start": 21.002,
+     "end": 21.194,
+     "estimated": false
+    },
+    {
+     "text": "“ব্যাংকের",
+     "start": 21.242,
+     "end": 22.402,
+     "estimated": false
+    },
+    {
+     "text": "নতুন",
+     "start": 22.402,
+     "end": 22.642,
+     "estimated": false
+    },
+    {
+     "text": "অফিসার,",
+     "start": 22.642,
+     "end": 22.942,
+     "estimated": false
+    },
+    {
+     "text": "ভদ্রভাবে",
+     "start": 22.942,
+     "end": 24.282,
+     "estimated": false
+    },
+    {
+     "text": "খাতাটা",
+     "start": 24.282,
+     "end": 24.602,
+     "estimated": false
+    },
+    {
+     "text": "দে।",
+     "start": 24.602,
+     "end": 24.682,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "b91a054d4159"
+  },
+  {
+   "id": 7,
+   "speech_start": 25.498,
+   "speech_end": 27.145,
+   "start": 25.398,
+   "end": 27.629,
+   "lines": [
+    "নইলে তোর বউ নিয়ে আর ঢাকায় ফিরতে পারবি না!”"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    6
+   ],
+   "words": [
+    {
+     "text": "নইলে",
+     "start": 25.498,
+     "end": 25.705,
+     "estimated": true
+    },
+    {
+     "text": "তোর",
+     "start": 25.705,
+     "end": 25.885,
+     "estimated": false
+    },
+    {
+     "text": "বউ",
+     "start": 25.885,
+     "end": 25.965,
+     "estimated": false
+    },
+    {
+     "text": "নিয়ে",
+     "start": 25.993,
+     "end": 26.21,
+     "estimated": false
+    },
+    {
+     "text": "আর",
+     "start": 26.21,
+     "end": 26.325,
+     "estimated": true
+    },
+    {
+     "text": "ঢাকায়",
+     "start": 26.325,
+     "end": 26.505,
+     "estimated": false
+    },
+    {
+     "text": "ফিরতে",
+     "start": 26.565,
+     "end": 26.805,
+     "estimated": false
+    },
+    {
+     "text": "পারবি",
+     "start": 26.847,
+     "end": 27.06,
+     "estimated": false
+    },
+    {
+     "text": "না!”",
+     "start": 27.06,
+     "end": 27.145,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "205d5679d2cd"
+  },
+  {
+   "id": 8,
+   "speech_start": 28.03,
+   "speech_end": 31.045,
+   "start": 27.93,
+   "end": 31.245,
+   "lines": [
+    "আমি শূন্য কাঠের চেয়ারটার দিকে তাকালাম।"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    7
+   ],
+   "words": [
+    {
+     "text": "আমি",
+     "start": 28.03,
+     "end": 29.005,
+     "estimated": true
+    },
+    {
+     "text": "শূন্য",
+     "start": 29.005,
+     "end": 29.661,
+     "estimated": false
+    },
+    {
+     "text": "কাঠের",
+     "start": 29.825,
+     "end": 30.245,
+     "estimated": false
+    },
+    {
+     "text": "চেয়ারটার",
+     "start": 30.285,
+     "end": 30.525,
+     "estimated": false
+    },
+    {
+     "text": "দিকে",
+     "start": 30.525,
+     "end": 30.705,
+     "estimated": false
+    },
+    {
+     "text": "তাকালাম।",
+     "start": 30.705,
+     "end": 31.045,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "3151976497d1"
+  },
+  {
+   "id": 9,
+   "speech_start": 32.018,
+   "speech_end": 35.365,
+   "start": 31.918,
+   "end": 35.185,
+   "lines": [
+    "মাত্র দুই সপ্তাহ আগে বদলি হয়ে আসা এই শান্ত মফস্বলে"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    8
+   ],
+   "words": [
+    {
+     "text": "মাত্র",
+     "start": 32.018,
+     "end": 32.345,
+     "estimated": true
+    },
+    {
+     "text": "দুই",
+     "start": 32.345,
+     "end": 32.565,
+     "estimated": false
+    },
+    {
+     "text": "সপ্তাহ",
+     "start": 32.565,
+     "end": 32.845,
+     "estimated": false
+    },
+    {
+     "text": "আগে",
+     "start": 32.845,
+     "end": 33.245,
+     "estimated": false
+    },
+    {
+     "text": "বদলি",
+     "start": 33.245,
+     "end": 33.665,
+     "estimated": false
+    },
+    {
+     "text": "হয়ে",
+     "start": 33.665,
+     "end": 33.785,
+     "estimated": false
+    },
+    {
+     "text": "আসা",
+     "start": 33.785,
+     "end": 34.045,
+     "estimated": false
+    },
+    {
+     "text": "এই",
+     "start": 34.145,
+     "end": 34.265,
+     "estimated": false
+    },
+    {
+     "text": "শান্ত",
+     "start": 34.265,
+     "end": 34.665,
+     "estimated": false
+    },
+    {
+     "text": "মফস্বলে",
+     "start": 34.745,
+     "end": 35.365,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "be219efcee7c"
+  },
+  {
+   "id": 10,
+   "speech_start": 35.365,
+   "speech_end": 38.265,
+   "start": 35.265,
+   "end": 38.465,
+   "lines": [
+    "আমি কীভাবে এমন মরণফাঁদে আটকা পড়লাম?"
+   ],
+   "mood": "calm",
+   "emphasis": {
+    "word_index": 3,
+    "text": "মরণফাঁদে",
+    "start": 37.045,
+    "accent": false,
+    "estimated": false
+   },
+   "sentence_ids": [
+    8
+   ],
+   "words": [
+    {
+     "text": "আমি",
+     "start": 35.365,
+     "end": 36.115,
+     "estimated": false
+    },
+    {
+     "text": "কীভাবে",
+     "start": 36.385,
+     "end": 36.925,
+     "estimated": false
+    },
+    {
+     "text": "এমন",
+     "start": 36.965,
+     "end": 37.045,
+     "estimated": false
+    },
+    {
+     "text": "মরণফাঁদে",
+     "start": 37.045,
+     "end": 37.625,
+     "estimated": false
+    },
+    {
+     "text": "আটকা",
+     "start": 37.625,
+     "end": 37.945,
+     "estimated": false
+    },
+    {
+     "text": "পড়লাম?",
+     "start": 37.945,
+     "end": 38.265,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "82df4cf18840"
+  },
+  {
+   "id": 11,
+   "speech_start": 39.868,
+   "speech_end": 40.706,
+   "start": 39.768,
+   "end": 40.968,
+   "lines": [
+    "শুরুটা ছিল সাধারণ।"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    9
+   ],
+   "words": [
+    {
+     "text": "শুরুটা",
+     "start": 39.868,
+     "end": 40.226,
+     "estimated": true
+    },
+    {
+     "text": "ছিল",
+     "start": 40.226,
+     "end": 40.361,
+     "estimated": false
+    },
+    {
+     "text": "সাধারণ।",
+     "start": 40.406,
+     "end": 40.706,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "7b636746c7cc"
+  },
+  {
+   "id": 12,
+   "speech_start": 41.721,
+   "speech_end": 45.866,
+   "start": 41.621,
+   "end": 46.066,
+   "lines": [
+    "ঢাকা থেকে বদলি হয়ে শীতলগঞ্জে আসার",
+    "পর থেকেই আমার স্ত্রী রাইসা অগ্নিশর্মা।"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    10
+   ],
+   "words": [
+    {
+     "text": "ঢাকা",
+     "start": 41.721,
+     "end": 41.981,
+     "estimated": true
+    },
+    {
+     "text": "থেকে",
+     "start": 41.981,
+     "end": 42.086,
+     "estimated": false
+    },
+    {
+     "text": "বদলি",
+     "start": 42.086,
+     "end": 42.386,
+     "estimated": false
+    },
+    {
+     "text": "হয়ে",
+     "start": 42.386,
+     "end": 42.646,
+     "estimated": false
+    },
+    {
+     "text": "শীতলগঞ্জে",
+     "start": 42.646,
+     "end": 43.186,
+     "estimated": false
+    },
+    {
+     "text": "আসার",
+     "start": 43.186,
+     "end": 43.406,
+     "estimated": false
+    },
+    {
+     "text": "পর",
+     "start": 43.406,
+     "end": 43.537,
+     "estimated": false
+    },
+    {
+     "text": "থেকেই",
+     "start": 43.603,
+     "end": 43.866,
+     "estimated": false
+    },
+    {
+     "text": "আমার",
+     "start": 43.866,
+     "end": 44.209,
+     "estimated": false
+    },
+    {
+     "text": "স্ত্রী",
+     "start": 44.209,
+     "end": 44.551,
+     "estimated": false
+    },
+    {
+     "text": "রাইসা",
+     "start": 44.666,
+     "end": 45.106,
+     "estimated": false
+    },
+    {
+     "text": "অগ্নিশর্মা।",
+     "start": 45.106,
+     "end": 45.866,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "2de011dd77fd"
+  },
+  {
+   "id": 13,
+   "speech_start": 46.442,
+   "speech_end": 51.347,
+   "start": 46.342,
+   "end": 51.547,
+   "lines": [
+    "কোয়ার্টারের ছাদ চুঁইয়ে পানি পড়ে,",
+    "ঘনঘন লোডশেডিং, বাজারে ভালো কিছু মেলে না।"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    11
+   ],
+   "words": [
+    {
+     "text": "কোয়ার্টারের",
+     "start": 46.442,
+     "end": 46.886,
+     "estimated": true
+    },
+    {
+     "text": "ছাদ",
+     "start": 46.886,
+     "end": 47.066,
+     "estimated": false
+    },
+    {
+     "text": "চুঁইয়ে",
+     "start": 47.111,
+     "end": 47.386,
+     "estimated": false
+    },
+    {
+     "text": "পানি",
+     "start": 47.386,
+     "end": 47.746,
+     "estimated": true
+    },
+    {
+     "text": "পড়ে,",
+     "start": 47.746,
+     "end": 48.106,
+     "estimated": true
+    },
+    {
+     "text": "ঘনঘন",
+     "start": 48.106,
+     "end": 48.826,
+     "estimated": true
+    },
+    {
+     "text": "লোডশেডিং,",
+     "start": 48.826,
+     "end": 49.546,
+     "estimated": true
+    },
+    {
+     "text": "বাজারে",
+     "start": 49.546,
+     "end": 50.086,
+     "estimated": true
+    },
+    {
+     "text": "ভালো",
+     "start": 50.086,
+     "end": 50.446,
+     "estimated": true
+    },
+    {
+     "text": "কিছু",
+     "start": 50.446,
+     "end": 50.806,
+     "estimated": true
+    },
+    {
+     "text": "মেলে",
+     "start": 50.806,
+     "end": 51.166,
+     "estimated": true
+    },
+    {
+     "text": "না।",
+     "start": 51.166,
+     "end": 51.347,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "d1f838535ff0"
+  },
+  {
+   "id": 14,
+   "speech_start": 52.202,
+   "speech_end": 55.579,
+   "start": 52.102,
+   "end": 55.779,
+   "lines": [
+    "প্রথম রাতেই প্রেশার কুকারের রাবার ছিঁড়ে গেলে রাইসা ঝাঁঝিয়ে উঠল,"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    12
+   ],
+   "words": [
+    {
+     "text": "প্রথম",
+     "start": 52.202,
+     "end": 52.454,
+     "estimated": true
+    },
+    {
+     "text": "রাতেই",
+     "start": 52.454,
+     "end": 52.774,
+     "estimated": false
+    },
+    {
+     "text": "প্রেশার",
+     "start": 52.774,
+     "end": 53.194,
+     "estimated": false
+    },
+    {
+     "text": "কুকারের",
+     "start": 53.194,
+     "end": 53.554,
+     "estimated": false
+    },
+    {
+     "text": "রাবার",
+     "start": 53.554,
+     "end": 53.794,
+     "estimated": false
+    },
+    {
+     "text": "ছিঁড়ে",
+     "start": 53.794,
+     "end": 54.094,
+     "estimated": false
+    },
+    {
+     "text": "গেলে",
+     "start": 54.094,
+     "end": 54.314,
+     "estimated": false
+    },
+    {
+     "text": "রাইসা",
+     "start": 54.314,
+     "end": 54.834,
+     "estimated": false
+    },
+    {
+     "text": "ঝাঁঝিয়ে",
+     "start": 54.834,
+     "end": 55.294,
+     "estimated": true
+    },
+    {
+     "text": "উঠল,",
+     "start": 55.294,
+     "end": 55.579,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "bbf0ecad26a1"
+  },
+  {
+   "id": 15,
+   "speech_start": 55.974,
+   "speech_end": 60.334,
+   "start": 55.874,
+   "end": 60.534,
+   "lines": [
+    "“তানভীর, তোমার এই অজপাড়াগাঁয়ে",
+    "না আছে গ্যাস, না আছে একটা রাবার!"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    12
+   ],
+   "words": [
+    {
+     "text": "“তানভীর,",
+     "start": 55.974,
+     "end": 56.594,
+     "estimated": false
+    },
+    {
+     "text": "তোমার",
+     "start": 57.054,
+     "end": 57.39,
+     "estimated": false
+    },
+    {
+     "text": "এই",
+     "start": 57.39,
+     "end": 57.474,
+     "estimated": true
+    },
+    {
+     "text": "অজপাড়াগাঁয়ে",
+     "start": 57.474,
+     "end": 58.294,
+     "estimated": false
+    },
+    {
+     "text": "না",
+     "start": 58.294,
+     "end": 58.574,
+     "estimated": false
+    },
+    {
+     "text": "আছে",
+     "start": 58.574,
+     "end": 58.754,
+     "estimated": false
+    },
+    {
+     "text": "গ্যাস,",
+     "start": 58.754,
+     "end": 59.014,
+     "estimated": false
+    },
+    {
+     "text": "না",
+     "start": 59.194,
+     "end": 59.754,
+     "estimated": false
+    },
+    {
+     "text": "আছে",
+     "start": 59.754,
+     "end": 59.874,
+     "estimated": false
+    },
+    {
+     "text": "একটা",
+     "start": 59.874,
+     "end": 60.034,
+     "estimated": false
+    },
+    {
+     "text": "রাবার!",
+     "start": 60.034,
+     "end": 60.334,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "3f2756452c7e"
+  },
+  {
+   "id": 16,
+   "speech_start": 60.911,
+   "speech_end": 62.179,
+   "start": 60.811,
+   "end": 62.379,
+   "lines": [
+    "কালই আমি আম্মুর বাসায় চলে যাব।”"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    13
+   ],
+   "words": [
+    {
+     "text": "কালই",
+     "start": 60.911,
+     "end": 61.168,
+     "estimated": true
+    },
+    {
+     "text": "আমি",
+     "start": 61.168,
+     "end": 61.339,
+     "estimated": true
+    },
+    {
+     "text": "আম্মুর",
+     "start": 61.339,
+     "end": 61.654,
+     "estimated": false
+    },
+    {
+     "text": "বাসায়",
+     "start": 61.654,
+     "end": 61.754,
+     "estimated": false
+    },
+    {
+     "text": "চলে",
+     "start": 61.754,
+     "end": 62.014,
+     "estimated": false
+    },
+    {
+     "text": "যাব।”",
+     "start": 62.069,
+     "end": 62.179,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "95f17c9ed473"
+  },
+  {
+   "id": 17,
+   "speech_start": 63.224,
+   "speech_end": 66.492,
+   "start": 63.124,
+   "end": 66.692,
+   "lines": [
+    "আমি হেসে বললাম, “রাগ করো না, কালই জোগাড় করে আনব।”"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    14
+   ],
+   "words": [
+    {
+     "text": "আমি",
+     "start": 63.224,
+     "end": 63.374,
+     "estimated": true
+    },
+    {
+     "text": "হেসে",
+     "start": 63.374,
+     "end": 63.594,
+     "estimated": false
+    },
+    {
+     "text": "বললাম,",
+     "start": 63.594,
+     "end": 63.974,
+     "estimated": false
+    },
+    {
+     "text": "“রাগ",
+     "start": 63.974,
+     "end": 64.254,
+     "estimated": false
+    },
+    {
+     "text": "করো",
+     "start": 64.254,
+     "end": 65.094,
+     "estimated": false
+    },
+    {
+     "text": "না,",
+     "start": 65.094,
+     "end": 65.274,
+     "estimated": false
+    },
+    {
+     "text": "কালই",
+     "start": 65.5,
+     "end": 65.74,
+     "estimated": false
+    },
+    {
+     "text": "জোগাড়",
+     "start": 65.82,
+     "end": 66.076,
+     "estimated": false
+    },
+    {
+     "text": "করে",
+     "start": 66.14,
+     "end": 66.3,
+     "estimated": false
+    },
+    {
+     "text": "আনব।”",
+     "start": 66.3,
+     "end": 66.492,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "c41b1dba0fdf"
+  },
+  {
+   "id": 18,
+   "speech_start": 67.444,
+   "speech_end": 72.24,
+   "start": 67.344,
+   "end": 72.44,
+   "lines": [
+    "পরদিন বিকেলে পুরনো বাজারের শেষ মাথায়",
+    "আবছা আলোর এক অদ্ভুত দোকানে ঢুকলাম।"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    15
+   ],
+   "words": [
+    {
+     "text": "পরদিন",
+     "start": 67.444,
+     "end": 67.74,
+     "estimated": true
+    },
+    {
+     "text": "বিকেলে",
+     "start": 67.74,
+     "end": 68.08,
+     "estimated": false
+    },
+    {
+     "text": "পুরনো",
+     "start": 68.08,
+     "end": 68.86,
+     "estimated": false
+    },
+    {
+     "text": "বাজারের",
+     "start": 68.86,
+     "end": 69.16,
+     "estimated": false
+    },
+    {
+     "text": "শেষ",
+     "start": 69.16,
+     "end": 69.5,
+     "estimated": false
+    },
+    {
+     "text": "মাথায়",
+     "start": 69.5,
+     "end": 70.0,
+     "estimated": false
+    },
+    {
+     "text": "আবছা",
+     "start": 70.0,
+     "end": 70.744,
+     "estimated": false
+    },
+    {
+     "text": "আলোর",
+     "start": 70.744,
+     "end": 71.02,
+     "estimated": false
+    },
+    {
+     "text": "এক",
+     "start": 71.02,
+     "end": 71.14,
+     "estimated": false
+    },
+    {
+     "text": "অদ্ভুত",
+     "start": 71.14,
+     "end": 71.58,
+     "estimated": false
+    },
+    {
+     "text": "দোকানে",
+     "start": 71.58,
+     "end": 71.94,
+     "estimated": false
+    },
+    {
+     "text": "ঢুকলাম।",
+     "start": 71.99,
+     "end": 72.24,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "a60666e526e9"
+  },
+  {
+   "id": 19,
+   "speech_start": 73.02,
+   "speech_end": 77.03,
+   "start": 72.92,
+   "end": 76.85,
+   "lines": [
+    "ষাটোর্ধ্ব করিম চাচা ধুলোমাখা তাক থেকে ঠিক সেই কুকারের রাবার"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    16
+   ],
+   "words": [
+    {
+     "text": "ষাটোর্ধ্ব",
+     "start": 73.02,
+     "end": 73.55,
+     "estimated": true
+    },
+    {
+     "text": "করিম",
+     "start": 73.55,
+     "end": 73.77,
+     "estimated": false
+    },
+    {
+     "text": "চাচা",
+     "start": 73.77,
+     "end": 74.05,
+     "estimated": false
+    },
+    {
+     "text": "ধুলোমাখা",
+     "start": 74.05,
+     "end": 75.03,
+     "estimated": false
+    },
+    {
+     "text": "তাক",
+     "start": 75.03,
+     "end": 75.23,
+     "estimated": false
+    },
+    {
+     "text": "থেকে",
+     "start": 75.23,
+     "end": 75.55,
+     "estimated": false
+    },
+    {
+     "text": "ঠিক",
+     "start": 75.55,
+     "end": 75.97,
+     "estimated": false
+    },
+    {
+     "text": "সেই",
+     "start": 76.104,
+     "end": 76.37,
+     "estimated": false
+    },
+    {
+     "text": "কুকারের",
+     "start": 76.37,
+     "end": 76.81,
+     "estimated": false
+    },
+    {
+     "text": "রাবার",
+     "start": 76.865,
+     "end": 77.03,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "a1aadfef7092"
+  },
+  {
+   "id": 20,
+   "speech_start": 77.03,
+   "speech_end": 80.034,
+   "start": 76.93,
+   "end": 80.234,
+   "lines": [
+    "আর রাইসার শ্বাসকষ্টের ইনহেলার বের করে দিলেন।"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    16
+   ],
+   "words": [
+    {
+     "text": "আর",
+     "start": 77.03,
+     "end": 77.63,
+     "estimated": false
+    },
+    {
+     "text": "রাইসার",
+     "start": 77.63,
+     "end": 78.05,
+     "estimated": false
+    },
+    {
+     "text": "শ্বাসকষ্টের",
+     "start": 78.05,
+     "end": 78.691,
+     "estimated": false
+    },
+    {
+     "text": "ইনহেলার",
+     "start": 78.691,
+     "end": 79.331,
+     "estimated": false
+    },
+    {
+     "text": "বের",
+     "start": 79.331,
+     "end": 79.49,
+     "estimated": false
+    },
+    {
+     "text": "করে",
+     "start": 79.49,
+     "end": 79.73,
+     "estimated": false
+    },
+    {
+     "text": "দিলেন।",
+     "start": 79.73,
+     "end": 80.034,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "f2aade28e29b"
+  },
+  {
+   "id": 21,
+   "speech_start": 80.826,
+   "speech_end": 84.373,
+   "start": 80.726,
+   "end": 84.573,
+   "lines": [
+    "অবাক হয়ে বললাম, “পুরো বাজারে যা নেই, তা এখানে পেলেন কীভাবে?”"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    17
+   ],
+   "words": [
+    {
+     "text": "অবাক",
+     "start": 80.826,
+     "end": 81.22,
+     "estimated": true
+    },
+    {
+     "text": "হয়ে",
+     "start": 81.22,
+     "end": 81.483,
+     "estimated": true
+    },
+    {
+     "text": "বললাম,",
+     "start": 81.483,
+     "end": 82.008,
+     "estimated": true
+    },
+    {
+     "text": "“পুরো",
+     "start": 82.008,
+     "end": 82.271,
+     "estimated": true
+    },
+    {
+     "text": "বাজারে",
+     "start": 82.271,
+     "end": 82.665,
+     "estimated": true
+    },
+    {
+     "text": "যা",
+     "start": 82.665,
+     "end": 82.796,
+     "estimated": true
+    },
+    {
+     "text": "নেই,",
+     "start": 82.796,
+     "end": 83.059,
+     "estimated": true
+    },
+    {
+     "text": "তা",
+     "start": 83.059,
+     "end": 83.191,
+     "estimated": true
+    },
+    {
+     "text": "এখানে",
+     "start": 83.191,
+     "end": 83.585,
+     "estimated": true
+    },
+    {
+     "text": "পেলেন",
+     "start": 83.585,
+     "end": 83.979,
+     "estimated": true
+    },
+    {
+     "text": "কীভাবে?”",
+     "start": 83.979,
+     "end": 84.373,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "6abbe0eb3747"
+  },
+  {
+   "id": 22,
+   "speech_start": 85.243,
+   "speech_end": 89.575,
+   "start": 85.143,
+   "end": 89.775,
+   "lines": [
+    "উনি হেসে বললেন, “পুরনো মানুষ",
+    "তো বাবা, দরকারি জিনিস জমিয়ে রাখি।”"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    18
+   ],
+   "words": [
+    {
+     "text": "উনি",
+     "start": 85.243,
+     "end": 85.566,
+     "estimated": true
+    },
+    {
+     "text": "হেসে",
+     "start": 85.566,
+     "end": 85.889,
+     "estimated": true
+    },
+    {
+     "text": "বললেন,",
+     "start": 85.889,
+     "end": 86.536,
+     "estimated": true
+    },
+    {
+     "text": "“পুরনো",
+     "start": 86.536,
+     "end": 87.036,
+     "estimated": false
+    },
+    {
+     "text": "মানুষ",
+     "start": 87.036,
+     "end": 87.273,
+     "estimated": false
+    },
+    {
+     "text": "তো",
+     "start": 87.321,
+     "end": 87.416,
+     "estimated": false
+    },
+    {
+     "text": "বাবা,",
+     "start": 87.416,
+     "end": 87.676,
+     "estimated": false
+    },
+    {
+     "text": "দরকারি",
+     "start": 87.696,
+     "end": 88.576,
+     "estimated": false
+    },
+    {
+     "text": "জিনিস",
+     "start": 88.576,
+     "end": 88.756,
+     "estimated": false
+    },
+    {
+     "text": "জমিয়ে",
+     "start": 88.996,
+     "end": 89.296,
+     "estimated": false
+    },
+    {
+     "text": "রাখি।”",
+     "start": 89.296,
+     "end": 89.575,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "8fc6f5bfa6f4"
+  },
+  {
+   "id": 23,
+   "speech_start": 90.455,
+   "speech_end": 94.328,
+   "start": 90.355,
+   "end": 94.528,
+   "lines": [
+    "তারপর পিতলের তালা খুলে একটা",
+    "লাল খাতায় আমার নাম টুকে রাখলেন।"
+   ],
+   "mood": "calm",
+   "emphasis": {
+    "word_index": 5,
+    "text": "লাল",
+    "start": 92.476,
+    "accent": false,
+    "estimated": false
+   },
+   "sentence_ids": [
+    19
+   ],
+   "words": [
+    {
+     "text": "তারপর",
+     "start": 90.455,
+     "end": 90.796,
+     "estimated": true
+    },
+    {
+     "text": "পিতলের",
+     "start": 90.796,
+     "end": 91.776,
+     "estimated": false
+    },
+    {
+     "text": "তালা",
+     "start": 91.776,
+     "end": 92.036,
+     "estimated": false
+    },
+    {
+     "text": "খুলে",
+     "start": 92.036,
+     "end": 92.276,
+     "estimated": false
+    },
+    {
+     "text": "একটা",
+     "start": 92.276,
+     "end": 92.476,
+     "estimated": false
+    },
+    {
+     "text": "লাল",
+     "start": 92.476,
+     "end": 92.816,
+     "estimated": false
+    },
+    {
+     "text": "খাতায়",
+     "start": 92.816,
+     "end": 93.296,
+     "estimated": false
+    },
+    {
+     "text": "আমার",
+     "start": 93.296,
+     "end": 93.496,
+     "estimated": false
+    },
+    {
+     "text": "নাম",
+     "start": 93.496,
+     "end": 93.756,
+     "estimated": false
+    },
+    {
+     "text": "টুকে",
+     "start": 93.756,
+     "end": 93.996,
+     "estimated": false
+    },
+    {
+     "text": "রাখলেন।",
+     "start": 93.996,
+     "end": 94.328,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "46d3b984923d"
+  },
+  {
+   "id": 24,
+   "speech_start": 94.932,
+   "speech_end": 97.181,
+   "start": 94.832,
+   "end": 97.381,
+   "lines": [
+    "কয়েক দিনেই চাচার ওপর আমাদের ভরসা জমে গেল।"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    20
+   ],
+   "words": [
+    {
+     "text": "কয়েক",
+     "start": 94.932,
+     "end": 95.516,
+     "estimated": true
+    },
+    {
+     "text": "দিনেই",
+     "start": 95.516,
+     "end": 95.696,
+     "estimated": false
+    },
+    {
+     "text": "চাচার",
+     "start": 95.696,
+     "end": 96.076,
+     "estimated": false
+    },
+    {
+     "text": "ওপর",
+     "start": 96.076,
+     "end": 96.276,
+     "estimated": false
+    },
+    {
+     "text": "আমাদের",
+     "start": 96.276,
+     "end": 96.516,
+     "estimated": false
+    },
+    {
+     "text": "ভরসা",
+     "start": 96.516,
+     "end": 96.876,
+     "estimated": false
+    },
+    {
+     "text": "জমে",
+     "start": 96.923,
+     "end": 97.016,
+     "estimated": false
+    },
+    {
+     "text": "গেল।",
+     "start": 97.016,
+     "end": 97.181,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "2a02f9844c6c"
+  },
+  {
+   "id": 25,
+   "speech_start": 98.025,
+   "speech_end": 103.272,
+   "start": 97.925,
+   "end": 103.472,
+   "lines": [
+    "টাটকা দুধ থেকে নষ্ট ফিউজ, সব ঝামেলার",
+    "সমাধান ওই দোকান। রাইসার রাগও গলে গেল।"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    21,
+    22
+   ],
+   "words": [
+    {
+     "text": "টাটকা",
+     "start": 98.025,
+     "end": 98.297,
+     "estimated": true
+    },
+    {
+     "text": "দুধ",
+     "start": 98.297,
+     "end": 98.457,
+     "estimated": false
+    },
+    {
+     "text": "থেকে",
+     "start": 98.537,
+     "end": 98.817,
+     "estimated": false
+    },
+    {
+     "text": "নষ্ট",
+     "start": 98.817,
+     "end": 99.2,
+     "estimated": false
+    },
+    {
+     "text": "ফিউজ,",
+     "start": 99.277,
+     "end": 99.617,
+     "estimated": false
+    },
+    {
+     "text": "সব",
+     "start": 99.617,
+     "end": 100.217,
+     "estimated": false
+    },
+    {
+     "text": "ঝামেলার",
+     "start": 100.33,
+     "end": 100.697,
+     "estimated": false
+    },
+    {
+     "text": "সমাধান",
+     "start": 100.697,
+     "end": 101.157,
+     "estimated": false
+    },
+    {
+     "text": "ওই",
+     "start": 101.157,
+     "end": 101.357,
+     "estimated": false
+    },
+    {
+     "text": "দোকান।",
+     "start": 101.357,
+     "end": 101.617,
+     "estimated": false
+    },
+    {
+     "text": "রাইসার",
+     "start": 102.281,
+     "end": 102.677,
+     "estimated": true
+    },
+    {
+     "text": "রাগও",
+     "start": 102.677,
+     "end": 102.837,
+     "estimated": false
+    },
+    {
+     "text": "গলে",
+     "start": 102.97,
+     "end": 103.077,
+     "estimated": false
+    },
+    {
+     "text": "গেল।",
+     "start": 103.077,
+     "end": 103.272,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "f2490ecbe43e"
+  },
+  {
+   "id": 26,
+   "speech_start": 104.068,
+   "speech_end": 106.77,
+   "start": 103.968,
+   "end": 106.97,
+   "lines": [
+    "এক সন্ধ্যায় ও গরুর মাংস ভুনা করে চাচার জন্য পাঠাল।"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    23
+   ],
+   "words": [
+    {
+     "text": "এক",
+     "start": 104.068,
+     "end": 104.312,
+     "estimated": true
+    },
+    {
+     "text": "সন্ধ্যায়",
+     "start": 104.312,
+     "end": 104.677,
+     "estimated": true
+    },
+    {
+     "text": "ও",
+     "start": 104.677,
+     "end": 104.797,
+     "estimated": false
+    },
+    {
+     "text": "গরুর",
+     "start": 104.797,
+     "end": 105.177,
+     "estimated": false
+    },
+    {
+     "text": "মাংস",
+     "start": 105.177,
+     "end": 105.357,
+     "estimated": false
+    },
+    {
+     "text": "ভুনা",
+     "start": 105.477,
+     "end": 105.797,
+     "estimated": false
+    },
+    {
+     "text": "করে",
+     "start": 105.797,
+     "end": 105.997,
+     "estimated": false
+    },
+    {
+     "text": "চাচার",
+     "start": 105.997,
+     "end": 106.277,
+     "estimated": false
+    },
+    {
+     "text": "জন্য",
+     "start": 106.277,
+     "end": 106.384,
+     "estimated": false
+    },
+    {
+     "text": "পাঠাল।",
+     "start": 106.437,
+     "end": 106.77,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "3e38f303c895"
+  },
+  {
+   "id": 27,
+   "speech_start": 107.265,
+   "speech_end": 111.216,
+   "start": 107.165,
+   "end": 111.105,
+   "lines": [
+    "দোকানে গিয়ে দেখি, করিম চাচা কাঁপা হাতে লাল খাতায়"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    24
+   ],
+   "words": [
+    {
+     "text": "দোকানে",
+     "start": 107.265,
+     "end": 107.617,
+     "estimated": true
+    },
+    {
+     "text": "গিয়ে",
+     "start": 107.617,
+     "end": 107.777,
+     "estimated": false
+    },
+    {
+     "text": "দেখি,",
+     "start": 107.777,
+     "end": 108.057,
+     "estimated": false
+    },
+    {
+     "text": "করিম",
+     "start": 108.465,
+     "end": 108.945,
+     "estimated": false
+    },
+    {
+     "text": "চাচা",
+     "start": 108.945,
+     "end": 109.325,
+     "estimated": false
+    },
+    {
+     "text": "কাঁপা",
+     "start": 109.325,
+     "end": 109.845,
+     "estimated": false
+    },
+    {
+     "text": "হাতে",
+     "start": 109.845,
+     "end": 110.185,
+     "estimated": false
+    },
+    {
+     "text": "লাল",
+     "start": 110.185,
+     "end": 110.805,
+     "estimated": false
+    },
+    {
+     "text": "খাতায়",
+     "start": 110.805,
+     "end": 111.216,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "6f3bcd5f4087"
+  },
+  {
+   "id": 28,
+   "speech_start": 111.285,
+   "speech_end": 115.285,
+   "start": 111.185,
+   "end": 115.425,
+   "lines": [
+    "ব্যাংকের সিল মারা কাগজ ভরে চেয়ারের নিচের আলগা তক্তায় লুকাচ্ছেন।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    24
+   ],
+   "words": [
+    {
+     "text": "ব্যাংকের",
+     "start": 111.285,
+     "end": 111.705,
+     "estimated": false
+    },
+    {
+     "text": "সিল",
+     "start": 111.705,
+     "end": 111.945,
+     "estimated": false
+    },
+    {
+     "text": "মারা",
+     "start": 111.945,
+     "end": 112.165,
+     "estimated": false
+    },
+    {
+     "text": "কাগজ",
+     "start": 112.165,
+     "end": 112.545,
+     "estimated": false
+    },
+    {
+     "text": "ভরে",
+     "start": 112.545,
+     "end": 112.825,
+     "estimated": false
+    },
+    {
+     "text": "চেয়ারের",
+     "start": 113.071,
+     "end": 113.685,
+     "estimated": false
+    },
+    {
+     "text": "নিচের",
+     "start": 113.685,
+     "end": 114.065,
+     "estimated": false
+    },
+    {
+     "text": "আলগা",
+     "start": 114.065,
+     "end": 114.505,
+     "estimated": false
+    },
+    {
+     "text": "তক্তায়",
+     "start": 114.505,
+     "end": 114.805,
+     "estimated": false
+    },
+    {
+     "text": "লুকাচ্ছেন।",
+     "start": 114.805,
+     "end": 115.285,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "9d9948444f9e"
+  },
+  {
+   "id": 29,
+   "speech_start": 116.408,
+   "speech_end": 120.025,
+   "start": 116.308,
+   "end": 120.165,
+   "lines": [
+    "আর উল্টো দিকের টং দোকান থেকে তাকিয়ে আছে হাজি মতিন।"
+   ],
+   "mood": "tension",
+   "emphasis": {
+    "word_index": 9,
+    "text": "মতিন।",
+    "start": 119.665,
+    "accent": false,
+    "estimated": false
+   },
+   "sentence_ids": [
+    25
+   ],
+   "words": [
+    {
+     "text": "আর",
+     "start": 116.408,
+     "end": 116.465,
+     "estimated": true
+    },
+    {
+     "text": "উল্টো",
+     "start": 116.465,
+     "end": 116.945,
+     "estimated": false
+    },
+    {
+     "text": "দিকের",
+     "start": 116.945,
+     "end": 117.085,
+     "estimated": false
+    },
+    {
+     "text": "টং",
+     "start": 117.085,
+     "end": 117.205,
+     "estimated": false
+    },
+    {
+     "text": "দোকান",
+     "start": 117.205,
+     "end": 117.265,
+     "estimated": true
+    },
+    {
+     "text": "থেকে",
+     "start": 117.265,
+     "end": 117.305,
+     "estimated": true
+    },
+    {
+     "text": "তাকিয়ে",
+     "start": 117.305,
+     "end": 117.365,
+     "estimated": true
+    },
+    {
+     "text": "আছে",
+     "start": 117.365,
+     "end": 117.405,
+     "estimated": true
+    },
+    {
+     "text": "হাজি",
+     "start": 117.405,
+     "end": 118.225,
+     "estimated": false
+    },
+    {
+     "text": "মতিন।",
+     "start": 119.665,
+     "end": 120.025,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "684a8c462e7a"
+  },
+  {
+   "id": 30,
+   "speech_start": 121.305,
+   "speech_end": 123.193,
+   "start": 121.205,
+   "end": 123.013,
+   "lines": [
+    "গল্পটা ভালো লাগলে চ্যানেলটা সাবস্ক্রাইব করে রাখুন,"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    26
+   ],
+   "words": [
+    {
+     "text": "গল্পটা",
+     "start": 121.305,
+     "end": 121.613,
+     "estimated": true
+    },
+    {
+     "text": "ভালো",
+     "start": 121.613,
+     "end": 121.733,
+     "estimated": false
+    },
+    {
+     "text": "লাগলে",
+     "start": 121.733,
+     "end": 122.013,
+     "estimated": false
+    },
+    {
+     "text": "চ্যানেলটা",
+     "start": 122.013,
+     "end": 122.373,
+     "estimated": false
+    },
+    {
+     "text": "সাবস্ক্রাইব",
+     "start": 122.373,
+     "end": 122.773,
+     "estimated": false
+    },
+    {
+     "text": "করে",
+     "start": 122.773,
+     "end": 122.973,
+     "estimated": false
+    },
+    {
+     "text": "রাখুন,",
+     "start": 122.973,
+     "end": 123.193,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "5d6f441fcb11"
+  },
+  {
+   "id": 31,
+   "speech_start": 123.193,
+   "speech_end": 127.573,
+   "start": 123.093,
+   "end": 127.773,
+   "lines": [
+    "কারণ এই লাল খাতার ভেতরেই পাতা আছে সবচেয়ে বড় ফাঁদ।"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    26
+   ],
+   "words": [
+    {
+     "text": "কারণ",
+     "start": 123.193,
+     "end": 123.709,
+     "estimated": false
+    },
+    {
+     "text": "এই",
+     "start": 123.709,
+     "end": 124.053,
+     "estimated": true
+    },
+    {
+     "text": "লাল",
+     "start": 124.053,
+     "end": 124.453,
+     "estimated": false
+    },
+    {
+     "text": "খাতার",
+     "start": 124.453,
+     "end": 124.793,
+     "estimated": false
+    },
+    {
+     "text": "ভেতরেই",
+     "start": 124.793,
+     "end": 125.093,
+     "estimated": false
+    },
+    {
+     "text": "পাতা",
+     "start": 125.153,
+     "end": 125.453,
+     "estimated": false
+    },
+    {
+     "text": "আছে",
+     "start": 125.453,
+     "end": 125.733,
+     "estimated": false
+    },
+    {
+     "text": "সবচেয়ে",
+     "start": 125.733,
+     "end": 126.773,
+     "estimated": true
+    },
+    {
+     "text": "বড়",
+     "start": 126.773,
+     "end": 127.026,
+     "estimated": false
+    },
+    {
+     "text": "ফাঁদ।",
+     "start": 127.153,
+     "end": 127.573,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "dc2dd9be7700"
+  },
+  {
+   "id": 32,
+   "speech_start": 128.485,
+   "speech_end": 132.093,
+   "start": 128.385,
+   "end": 132.233,
+   "lines": [
+    "পরদিন সকালে দোকানে গিয়ে দেখি ঝাঁপ আধখোলা, করিম চাচা নেই।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    27
+   ],
+   "words": [
+    {
+     "text": "পরদিন",
+     "start": 128.485,
+     "end": 128.733,
+     "estimated": true
+    },
+    {
+     "text": "সকালে",
+     "start": 128.733,
+     "end": 129.033,
+     "estimated": false
+    },
+    {
+     "text": "দোকানে",
+     "start": 129.033,
+     "end": 129.313,
+     "estimated": false
+    },
+    {
+     "text": "গিয়ে",
+     "start": 129.313,
+     "end": 129.493,
+     "estimated": false
+    },
+    {
+     "text": "দেখি",
+     "start": 129.493,
+     "end": 129.693,
+     "estimated": false
+    },
+    {
+     "text": "ঝাঁপ",
+     "start": 130.053,
+     "end": 130.413,
+     "estimated": false
+    },
+    {
+     "text": "আধখোলা,",
+     "start": 130.413,
+     "end": 130.953,
+     "estimated": false
+    },
+    {
+     "text": "করিম",
+     "start": 130.953,
+     "end": 131.653,
+     "estimated": false
+    },
+    {
+     "text": "চাচা",
+     "start": 131.653,
+     "end": 131.893,
+     "estimated": false
+    },
+    {
+     "text": "নেই।",
+     "start": 131.893,
+     "end": 132.093,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "20a261492fea"
+  },
+  {
+   "id": 33,
+   "speech_start": 132.744,
+   "speech_end": 137.086,
+   "start": 132.644,
+   "end": 136.906,
+   "lines": [
+    "চেয়ারের নিচের আলগা তক্তা সরাতেই হাতে",
+    "এল পিতলের তালা লাগানো লাল খাতাটা,"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    28
+   ],
+   "words": [
+    {
+     "text": "চেয়ারের",
+     "start": 132.744,
+     "end": 133.206,
+     "estimated": true
+    },
+    {
+     "text": "নিচের",
+     "start": 133.206,
+     "end": 133.486,
+     "estimated": false
+    },
+    {
+     "text": "আলগা",
+     "start": 133.486,
+     "end": 133.786,
+     "estimated": false
+    },
+    {
+     "text": "তক্তা",
+     "start": 133.786,
+     "end": 134.066,
+     "estimated": false
+    },
+    {
+     "text": "সরাতেই",
+     "start": 134.066,
+     "end": 134.386,
+     "estimated": false
+    },
+    {
+     "text": "হাতে",
+     "start": 134.386,
+     "end": 134.726,
+     "estimated": false
+    },
+    {
+     "text": "এল",
+     "start": 134.726,
+     "end": 134.846,
+     "estimated": false
+    },
+    {
+     "text": "পিতলের",
+     "start": 134.906,
+     "end": 135.546,
+     "estimated": false
+    },
+    {
+     "text": "তালা",
+     "start": 135.546,
+     "end": 135.926,
+     "estimated": false
+    },
+    {
+     "text": "লাগানো",
+     "start": 135.926,
+     "end": 136.246,
+     "estimated": false
+    },
+    {
+     "text": "লাল",
+     "start": 136.246,
+     "end": 136.646,
+     "estimated": false
+    },
+    {
+     "text": "খাতাটা,",
+     "start": 136.646,
+     "end": 137.086,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "5ab15a05905c"
+  },
+  {
+   "id": 34,
+   "speech_start": 137.086,
+   "speech_end": 138.986,
+   "start": 136.986,
+   "end": 139.126,
+   "lines": [
+    "সাথে ফিতায় বাঁধা চাবি।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    28
+   ],
+   "words": [
+    {
+     "text": "সাথে",
+     "start": 137.086,
+     "end": 137.986,
+     "estimated": false
+    },
+    {
+     "text": "ফিতায়",
+     "start": 138.053,
+     "end": 138.386,
+     "estimated": false
+    },
+    {
+     "text": "বাঁধা",
+     "start": 138.386,
+     "end": 138.566,
+     "estimated": false
+    },
+    {
+     "text": "চাবি।",
+     "start": 138.566,
+     "end": 138.986,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "d2f70caea6a0"
+  },
+  {
+   "id": 35,
+   "speech_start": 139.334,
+   "speech_end": 142.309,
+   "start": 139.234,
+   "end": 142.509,
+   "lines": [
+    "ব্যাংকে গিয়ে খাতাটা খুলতেই আমার হাত কাঁপতে লাগল।"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    29
+   ],
+   "words": [
+    {
+     "text": "ব্যাংকে",
+     "start": 139.334,
+     "end": 140.066,
+     "estimated": true
+    },
+    {
+     "text": "গিয়ে",
+     "start": 140.066,
+     "end": 140.206,
+     "estimated": false
+    },
+    {
+     "text": "খাতাটা",
+     "start": 140.206,
+     "end": 140.566,
+     "estimated": false
+    },
+    {
+     "text": "খুলতেই",
+     "start": 140.566,
+     "end": 141.031,
+     "estimated": true
+    },
+    {
+     "text": "আমার",
+     "start": 141.031,
+     "end": 141.379,
+     "estimated": true
+    },
+    {
+     "text": "হাত",
+     "start": 141.379,
+     "end": 141.612,
+     "estimated": true
+    },
+    {
+     "text": "কাঁপতে",
+     "start": 141.612,
+     "end": 141.96,
+     "estimated": true
+    },
+    {
+     "text": "লাগল।",
+     "start": 141.96,
+     "end": 142.309,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "a33b93c19a99"
+  },
+  {
+   "id": 36,
+   "speech_start": 143.28,
+   "speech_end": 146.158,
+   "start": 143.18,
+   "end": 145.978,
+   "lines": [
+    "পুরনো আর্কাইভ ফাইল মিলিয়ে জানলাম,"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    30
+   ],
+   "words": [
+    {
+     "text": "পুরনো",
+     "start": 143.28,
+     "end": 143.788,
+     "estimated": true
+    },
+    {
+     "text": "আর্কাইভ",
+     "start": 143.788,
+     "end": 144.465,
+     "estimated": true
+    },
+    {
+     "text": "ফাইল",
+     "start": 144.465,
+     "end": 144.973,
+     "estimated": true
+    },
+    {
+     "text": "মিলিয়ে",
+     "start": 144.973,
+     "end": 145.481,
+     "estimated": true
+    },
+    {
+     "text": "জানলাম,",
+     "start": 145.481,
+     "end": 146.158,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "8de832b74a06"
+  },
+  {
+   "id": 37,
+   "speech_start": 146.158,
+   "speech_end": 149.48,
+   "start": 146.058,
+   "end": 149.675,
+   "lines": [
+    "দশ বছর আগে করিম চাচাই",
+    "ছিলেন বাজারের বড় পাইকারি ব্যবসায়ী।"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    30
+   ],
+   "words": [
+    {
+     "text": "দশ",
+     "start": 146.158,
+     "end": 146.497,
+     "estimated": true
+    },
+    {
+     "text": "বছর",
+     "start": 146.497,
+     "end": 146.757,
+     "estimated": false
+    },
+    {
+     "text": "আগে",
+     "start": 146.757,
+     "end": 146.957,
+     "estimated": false
+    },
+    {
+     "text": "করিম",
+     "start": 146.957,
+     "end": 147.377,
+     "estimated": false
+    },
+    {
+     "text": "চাচাই",
+     "start": 147.377,
+     "end": 147.617,
+     "estimated": false
+    },
+    {
+     "text": "ছিলেন",
+     "start": 147.669,
+     "end": 147.877,
+     "estimated": false
+    },
+    {
+     "text": "বাজারের",
+     "start": 147.877,
+     "end": 148.297,
+     "estimated": false
+    },
+    {
+     "text": "বড়",
+     "start": 148.297,
+     "end": 148.524,
+     "estimated": false
+    },
+    {
+     "text": "পাইকারি",
+     "start": 148.637,
+     "end": 149.057,
+     "estimated": false
+    },
+    {
+     "text": "ব্যবসায়ী।",
+     "start": 149.057,
+     "end": 149.48,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "47c902f7105c"
+  },
+  {
+   "id": 38,
+   "speech_start": 149.855,
+   "speech_end": 154.017,
+   "start": 149.755,
+   "end": 153.837,
+   "lines": [
+    "আগের এক দুর্নীতিবাজ ম্যানেজারের সাথে",
+    "মিলে হাজি মতিন চল্লিশ লাখ টাকার"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    31
+   ],
+   "words": [
+    {
+     "text": "আগের",
+     "start": 149.855,
+     "end": 150.277,
+     "estimated": true
+    },
+    {
+     "text": "এক",
+     "start": 150.277,
+     "end": 150.377,
+     "estimated": false
+    },
+    {
+     "text": "দুর্নীতিবাজ",
+     "start": 150.377,
+     "end": 150.857,
+     "estimated": false
+    },
+    {
+     "text": "ম্যানেজারের",
+     "start": 150.857,
+     "end": 151.277,
+     "estimated": false
+    },
+    {
+     "text": "সাথে",
+     "start": 151.277,
+     "end": 151.517,
+     "estimated": false
+    },
+    {
+     "text": "মিলে",
+     "start": 151.517,
+     "end": 151.737,
+     "estimated": false
+    },
+    {
+     "text": "হাজি",
+     "start": 151.737,
+     "end": 152.277,
+     "estimated": false
+    },
+    {
+     "text": "মতিন",
+     "start": 152.277,
+     "end": 152.517,
+     "estimated": false
+    },
+    {
+     "text": "চল্লিশ",
+     "start": 152.517,
+     "end": 153.377,
+     "estimated": false
+    },
+    {
+     "text": "লাখ",
+     "start": 153.377,
+     "end": 153.59,
+     "estimated": false
+    },
+    {
+     "text": "টাকার",
+     "start": 153.697,
+     "end": 154.017,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "d9d53ee084e7"
+  },
+  {
+   "id": 39,
+   "speech_start": 154.017,
+   "speech_end": 158.001,
+   "start": 153.917,
+   "end": 158.201,
+   "lines": [
+    "ভুয়া ঋণের কাগজে চাচার পুরো আড়ত দখল করে নেয়।"
+   ],
+   "mood": "calm",
+   "emphasis": {
+    "word_index": 0,
+    "text": "ভুয়া",
+    "start": 154.017,
+    "accent": false,
+    "estimated": false
+   },
+   "sentence_ids": [
+    31
+   ],
+   "words": [
+    {
+     "text": "ভুয়া",
+     "start": 154.017,
+     "end": 154.337,
+     "estimated": false
+    },
+    {
+     "text": "ঋণের",
+     "start": 154.577,
+     "end": 154.737,
+     "estimated": false
+    },
+    {
+     "text": "কাগজে",
+     "start": 154.737,
+     "end": 155.037,
+     "estimated": false
+    },
+    {
+     "text": "চাচার",
+     "start": 155.037,
+     "end": 155.357,
+     "estimated": false
+    },
+    {
+     "text": "পুরো",
+     "start": 155.357,
+     "end": 155.737,
+     "estimated": false
+    },
+    {
+     "text": "আড়ত",
+     "start": 155.737,
+     "end": 156.157,
+     "estimated": true
+    },
+    {
+     "text": "দখল",
+     "start": 156.157,
+     "end": 156.597,
+     "estimated": false
+    },
+    {
+     "text": "করে",
+     "start": 156.597,
+     "end": 156.837,
+     "estimated": false
+    },
+    {
+     "text": "নেয়।",
+     "start": 156.837,
+     "end": 158.001,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "147bccd43e55"
+  },
+  {
+   "id": 40,
+   "speech_start": 158.517,
+   "speech_end": 163.127,
+   "start": 158.417,
+   "end": 162.947,
+   "lines": [
+    "সেই থেকে চাচা কোণার ওই ছোট্ট দোকানে বসে পুরনো চালান"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    32
+   ],
+   "words": [
+    {
+     "text": "সেই",
+     "start": 158.517,
+     "end": 159.157,
+     "estimated": false
+    },
+    {
+     "text": "থেকে",
+     "start": 159.157,
+     "end": 159.357,
+     "estimated": false
+    },
+    {
+     "text": "চাচা",
+     "start": 159.688,
+     "end": 160.188,
+     "estimated": false
+    },
+    {
+     "text": "কোণার",
+     "start": 160.188,
+     "end": 160.627,
+     "estimated": false
+    },
+    {
+     "text": "ওই",
+     "start": 160.707,
+     "end": 160.787,
+     "estimated": false
+    },
+    {
+     "text": "ছোট্ট",
+     "start": 160.787,
+     "end": 161.104,
+     "estimated": false
+    },
+    {
+     "text": "দোকানে",
+     "start": 161.167,
+     "end": 161.528,
+     "estimated": false
+    },
+    {
+     "text": "বসে",
+     "start": 161.528,
+     "end": 161.808,
+     "estimated": false
+    },
+    {
+     "text": "পুরনো",
+     "start": 161.808,
+     "end": 162.648,
+     "estimated": false
+    },
+    {
+     "text": "চালান",
+     "start": 162.648,
+     "end": 163.127,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "13ce3f751e3f"
+  },
+  {
+   "id": 41,
+   "speech_start": 163.127,
+   "speech_end": 165.661,
+   "start": 163.027,
+   "end": 165.861,
+   "lines": [
+    "আর চাষিদের সই করা প্রমাণ খাতায় জমিয়ে রাখছিলেন।"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    32
+   ],
+   "words": [
+    {
+     "text": "আর",
+     "start": 163.127,
+     "end": 163.327,
+     "estimated": false
+    },
+    {
+     "text": "চাষিদের",
+     "start": 163.327,
+     "end": 163.787,
+     "estimated": false
+    },
+    {
+     "text": "সই",
+     "start": 163.787,
+     "end": 164.048,
+     "estimated": false
+    },
+    {
+     "text": "করা",
+     "start": 164.048,
+     "end": 164.248,
+     "estimated": false
+    },
+    {
+     "text": "প্রমাণ",
+     "start": 164.248,
+     "end": 164.564,
+     "estimated": false
+    },
+    {
+     "text": "খাতায়",
+     "start": 164.627,
+     "end": 164.883,
+     "estimated": false
+    },
+    {
+     "text": "জমিয়ে",
+     "start": 164.947,
+     "end": 165.227,
+     "estimated": false
+    },
+    {
+     "text": "রাখছিলেন।",
+     "start": 165.227,
+     "end": 165.661,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "e9454851d1f9"
+  },
+  {
+   "id": 42,
+   "speech_start": 166.428,
+   "speech_end": 171.767,
+   "start": 166.328,
+   "end": 171.967,
+   "lines": [
+    "টেবিলে রাখা ব্যাংকের খালি ভাউচারের বান্ডিলটা",
+    "দেখে হঠাৎ আমার মাথায় একটা বুদ্ধি খেলে গেল।"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    33
+   ],
+   "words": [
+    {
+     "text": "টেবিলে",
+     "start": 166.428,
+     "end": 167.227,
+     "estimated": false
+    },
+    {
+     "text": "রাখা",
+     "start": 167.227,
+     "end": 167.468,
+     "estimated": false
+    },
+    {
+     "text": "ব্যাংকের",
+     "start": 167.468,
+     "end": 167.928,
+     "estimated": false
+    },
+    {
+     "text": "খালি",
+     "start": 167.928,
+     "end": 168.268,
+     "estimated": false
+    },
+    {
+     "text": "ভাউচারের",
+     "start": 168.268,
+     "end": 168.847,
+     "estimated": false
+    },
+    {
+     "text": "বান্ডিলটা",
+     "start": 168.847,
+     "end": 169.308,
+     "estimated": false
+    },
+    {
+     "text": "দেখে",
+     "start": 169.308,
+     "end": 169.607,
+     "estimated": false
+    },
+    {
+     "text": "হঠাৎ",
+     "start": 169.607,
+     "end": 170.357,
+     "estimated": false
+    },
+    {
+     "text": "আমার",
+     "start": 170.475,
+     "end": 170.607,
+     "estimated": false
+    },
+    {
+     "text": "মাথায়",
+     "start": 170.607,
+     "end": 170.847,
+     "estimated": false
+    },
+    {
+     "text": "একটা",
+     "start": 170.847,
+     "end": 171.028,
+     "estimated": false
+    },
+    {
+     "text": "বুদ্ধি",
+     "start": 171.028,
+     "end": 171.347,
+     "estimated": false
+    },
+    {
+     "text": "খেলে",
+     "start": 171.347,
+     "end": 171.588,
+     "estimated": false
+    },
+    {
+     "text": "গেল।",
+     "start": 171.588,
+     "end": 171.767,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "f90559d070a4"
+  },
+  {
+   "id": 43,
+   "speech_start": 172.906,
+   "speech_end": 174.168,
+   "start": 172.806,
+   "end": 174.308,
+   "lines": [
+    "বিকেলে বাসায় ঢুকেই থমকে গেলাম।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    34
+   ],
+   "words": [
+    {
+     "text": "বিকেলে",
+     "start": 172.906,
+     "end": 173.248,
+     "estimated": true
+    },
+    {
+     "text": "বাসায়",
+     "start": 173.248,
+     "end": 173.424,
+     "estimated": false
+    },
+    {
+     "text": "ঢুকেই",
+     "start": 173.512,
+     "end": 173.688,
+     "estimated": false
+    },
+    {
+     "text": "থমকে",
+     "start": 173.688,
+     "end": 173.968,
+     "estimated": false
+    },
+    {
+     "text": "গেলাম।",
+     "start": 174.008,
+     "end": 174.168,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "f1ae503bf63f"
+  },
+  {
+   "id": 44,
+   "speech_start": 174.734,
+   "speech_end": 179.427,
+   "start": 174.634,
+   "end": 179.567,
+   "lines": [
+    "সোফায় পা তুলে চা খাচ্ছে হাজি মতিন,",
+    "আর রাইসা ভয়ে ফ্যাকাশে মুখে দাঁড়িয়ে।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    35
+   ],
+   "words": [
+    {
+     "text": "সোফায়",
+     "start": 174.734,
+     "end": 175.188,
+     "estimated": true
+    },
+    {
+     "text": "পা",
+     "start": 175.188,
+     "end": 175.368,
+     "estimated": false
+    },
+    {
+     "text": "তুলে",
+     "start": 175.368,
+     "end": 175.728,
+     "estimated": false
+    },
+    {
+     "text": "চা",
+     "start": 175.728,
+     "end": 175.921,
+     "estimated": false
+    },
+    {
+     "text": "খাচ্ছে",
+     "start": 175.921,
+     "end": 176.308,
+     "estimated": false
+    },
+    {
+     "text": "হাজি",
+     "start": 176.308,
+     "end": 176.628,
+     "estimated": false
+    },
+    {
+     "text": "মতিন,",
+     "start": 176.628,
+     "end": 177.028,
+     "estimated": false
+    },
+    {
+     "text": "আর",
+     "start": 177.028,
+     "end": 177.608,
+     "estimated": false
+    },
+    {
+     "text": "রাইসা",
+     "start": 177.608,
+     "end": 177.988,
+     "estimated": false
+    },
+    {
+     "text": "ভয়ে",
+     "start": 177.988,
+     "end": 178.368,
+     "estimated": false
+    },
+    {
+     "text": "ফ্যাকাশে",
+     "start": 178.368,
+     "end": 178.848,
+     "estimated": false
+    },
+    {
+     "text": "মুখে",
+     "start": 178.848,
+     "end": 179.048,
+     "estimated": false
+    },
+    {
+     "text": "দাঁড়িয়ে।",
+     "start": 179.048,
+     "end": 179.427,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "7270fe19654b"
+  },
+  {
+   "id": 45,
+   "speech_start": 180.085,
+   "speech_end": 185.348,
+   "start": 179.985,
+   "end": 185.469,
+   "lines": [
+    "মতিন বাঁকা হেসে বলল, “জানি, খাতাটা সকালে তুই নিয়েছিস।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    36
+   ],
+   "words": [
+    {
+     "text": "মতিন",
+     "start": 180.085,
+     "end": 180.328,
+     "estimated": true
+    },
+    {
+     "text": "বাঁকা",
+     "start": 180.328,
+     "end": 180.628,
+     "estimated": false
+    },
+    {
+     "text": "হেসে",
+     "start": 180.628,
+     "end": 180.868,
+     "estimated": false
+    },
+    {
+     "text": "বলল,",
+     "start": 180.868,
+     "end": 181.068,
+     "estimated": false
+    },
+    {
+     "text": "“জানি,",
+     "start": 181.748,
+     "end": 182.308,
+     "estimated": false
+    },
+    {
+     "text": "খাতাটা",
+     "start": 182.308,
+     "end": 183.508,
+     "estimated": false
+    },
+    {
+     "text": "সকালে",
+     "start": 183.548,
+     "end": 184.068,
+     "estimated": false
+    },
+    {
+     "text": "তুই",
+     "start": 184.068,
+     "end": 184.748,
+     "estimated": false
+    },
+    {
+     "text": "নিয়েছিস।",
+     "start": 184.748,
+     "end": 185.348,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "dba4a5489985"
+  },
+  {
+   "id": 46,
+   "speech_start": 185.649,
+   "speech_end": 187.886,
+   "start": 185.549,
+   "end": 188.026,
+   "lines": [
+    "চাচাকে নদীর ঘাটের গুদামে আটকে রেখেছি।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    37
+   ],
+   "words": [
+    {
+     "text": "চাচাকে",
+     "start": 185.649,
+     "end": 186.266,
+     "estimated": true
+    },
+    {
+     "text": "নদীর",
+     "start": 186.266,
+     "end": 186.524,
+     "estimated": false
+    },
+    {
+     "text": "ঘাটের",
+     "start": 186.524,
+     "end": 186.846,
+     "estimated": false
+    },
+    {
+     "text": "গুদামে",
+     "start": 186.846,
+     "end": 187.186,
+     "estimated": false
+    },
+    {
+     "text": "আটকে",
+     "start": 187.186,
+     "end": 187.546,
+     "estimated": false
+    },
+    {
+     "text": "রেখেছি।",
+     "start": 187.546,
+     "end": 187.886,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "89f0627198aa"
+  },
+  {
+   "id": 47,
+   "speech_start": 188.551,
+   "speech_end": 192.846,
+   "start": 188.451,
+   "end": 192.986,
+   "lines": [
+    "রাত নয়টায় দোকানে এসে খাতাটা দিবি,",
+    "আর আমার নতুন ঋণের ফাইলে সই করবি।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    38
+   ],
+   "words": [
+    {
+     "text": "রাত",
+     "start": 188.551,
+     "end": 188.786,
+     "estimated": true
+    },
+    {
+     "text": "নয়টায়",
+     "start": 188.786,
+     "end": 189.246,
+     "estimated": false
+    },
+    {
+     "text": "দোকানে",
+     "start": 189.246,
+     "end": 189.626,
+     "estimated": false
+    },
+    {
+     "text": "এসে",
+     "start": 189.626,
+     "end": 189.766,
+     "estimated": false
+    },
+    {
+     "text": "খাতাটা",
+     "start": 189.766,
+     "end": 190.126,
+     "estimated": false
+    },
+    {
+     "text": "দিবি,",
+     "start": 190.126,
+     "end": 190.406,
+     "estimated": false
+    },
+    {
+     "text": "আর",
+     "start": 190.406,
+     "end": 191.006,
+     "estimated": false
+    },
+    {
+     "text": "আমার",
+     "start": 191.006,
+     "end": 191.166,
+     "estimated": false
+    },
+    {
+     "text": "নতুন",
+     "start": 191.166,
+     "end": 191.606,
+     "estimated": false
+    },
+    {
+     "text": "ঋণের",
+     "start": 191.786,
+     "end": 191.906,
+     "estimated": false
+    },
+    {
+     "text": "ফাইলে",
+     "start": 191.906,
+     "end": 192.266,
+     "estimated": false
+    },
+    {
+     "text": "সই",
+     "start": 192.453,
+     "end": 192.546,
+     "estimated": false
+    },
+    {
+     "text": "করবি।",
+     "start": 192.546,
+     "end": 192.846,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "a38b6b37b8b5"
+  },
+  {
+   "id": 48,
+   "speech_start": 193.318,
+   "speech_end": 195.303,
+   "start": 193.218,
+   "end": 195.443,
+   "lines": [
+    "চালাকি করলে তোর বউয়ের খবর আছে!”"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    39
+   ],
+   "words": [
+    {
+     "text": "চালাকি",
+     "start": 193.318,
+     "end": 193.726,
+     "estimated": true
+    },
+    {
+     "text": "করলে",
+     "start": 193.726,
+     "end": 194.476,
+     "estimated": false
+    },
+    {
+     "text": "তোর",
+     "start": 194.476,
+     "end": 194.626,
+     "estimated": true
+    },
+    {
+     "text": "বউয়ের",
+     "start": 194.626,
+     "end": 194.927,
+     "estimated": true
+    },
+    {
+     "text": "খবর",
+     "start": 194.927,
+     "end": 195.153,
+     "estimated": true
+    },
+    {
+     "text": "আছে!”",
+     "start": 195.153,
+     "end": 195.303,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "83cfd1551cab"
+  },
+  {
+   "id": 49,
+   "speech_start": 196.606,
+   "speech_end": 199.674,
+   "start": 196.506,
+   "end": 199.494,
+   "lines": [
+    "রাইসা কাঁপা হাতে পানির গ্লাস দিতে এলে গ্লাস নেওয়ার"
+   ],
+   "mood": "whisper",
+   "emphasis": null,
+   "sentence_ids": [
+    40
+   ],
+   "words": [
+    {
+     "text": "রাইসা",
+     "start": 196.606,
+     "end": 196.874,
+     "estimated": true
+    },
+    {
+     "text": "কাঁপা",
+     "start": 196.874,
+     "end": 197.195,
+     "estimated": false
+    },
+    {
+     "text": "হাতে",
+     "start": 197.195,
+     "end": 197.454,
+     "estimated": false
+    },
+    {
+     "text": "পানির",
+     "start": 197.454,
+     "end": 197.659,
+     "estimated": false
+    },
+    {
+     "text": "গ্লাস",
+     "start": 197.794,
+     "end": 198.135,
+     "estimated": false
+    },
+    {
+     "text": "দিতে",
+     "start": 198.135,
+     "end": 198.355,
+     "estimated": false
+    },
+    {
+     "text": "এলে",
+     "start": 198.355,
+     "end": 198.575,
+     "estimated": false
+    },
+    {
+     "text": "গ্লাস",
+     "start": 198.575,
+     "end": 199.334,
+     "estimated": false
+    },
+    {
+     "text": "নেওয়ার",
+     "start": 199.334,
+     "end": 199.674,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "3a88160cd3f6"
+  },
+  {
+   "id": 50,
+   "speech_start": 199.674,
+   "speech_end": 202.454,
+   "start": 199.574,
+   "end": 202.274,
+   "lines": [
+    "ছলে আমি ওর হাতে ভাঁজ করা একটা বাদামি খাম গুঁজে দিলাম,"
+   ],
+   "mood": "whisper",
+   "emphasis": null,
+   "sentence_ids": [
+    40
+   ],
+   "words": [
+    {
+     "text": "ছলে",
+     "start": 199.674,
+     "end": 199.915,
+     "estimated": false
+    },
+    {
+     "text": "আমি",
+     "start": 199.915,
+     "end": 200.094,
+     "estimated": false
+    },
+    {
+     "text": "ওর",
+     "start": 200.094,
+     "end": 200.214,
+     "estimated": false
+    },
+    {
+     "text": "হাতে",
+     "start": 200.214,
+     "end": 200.374,
+     "estimated": false
+    },
+    {
+     "text": "ভাঁজ",
+     "start": 200.374,
+     "end": 200.554,
+     "estimated": false
+    },
+    {
+     "text": "করা",
+     "start": 200.734,
+     "end": 200.934,
+     "estimated": false
+    },
+    {
+     "text": "একটা",
+     "start": 200.934,
+     "end": 201.174,
+     "estimated": false
+    },
+    {
+     "text": "বাদামি",
+     "start": 201.174,
+     "end": 201.494,
+     "estimated": false
+    },
+    {
+     "text": "খাম",
+     "start": 201.494,
+     "end": 201.815,
+     "estimated": false
+    },
+    {
+     "text": "গুঁজে",
+     "start": 201.815,
+     "end": 202.154,
+     "estimated": false
+    },
+    {
+     "text": "দিলাম,",
+     "start": 202.154,
+     "end": 202.454,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "48dd428a87c5"
+  },
+  {
+   "id": 51,
+   "speech_start": 202.454,
+   "speech_end": 204.663,
+   "start": 202.354,
+   "end": 204.963,
+   "lines": [
+    "আর ফিসফিসিয়ে একটা ঠিকানা বলে দিলাম।"
+   ],
+   "mood": "whisper",
+   "emphasis": null,
+   "sentence_ids": [
+    40
+   ],
+   "words": [
+    {
+     "text": "আর",
+     "start": 202.454,
+     "end": 203.055,
+     "estimated": false
+    },
+    {
+     "text": "ফিসফিসিয়ে",
+     "start": 203.055,
+     "end": 203.695,
+     "estimated": true
+    },
+    {
+     "text": "একটা",
+     "start": 203.695,
+     "end": 203.915,
+     "estimated": false
+    },
+    {
+     "text": "ঠিকানা",
+     "start": 203.915,
+     "end": 204.255,
+     "estimated": false
+    },
+    {
+     "text": "বলে",
+     "start": 204.255,
+     "end": 204.454,
+     "estimated": false
+    },
+    {
+     "text": "দিলাম।",
+     "start": 204.454,
+     "end": 204.663,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "d56fc4ccad7f"
+  },
+  {
+   "id": 52,
+   "speech_start": 206.038,
+   "speech_end": 209.353,
+   "start": 205.938,
+   "end": 209.493,
+   "lines": [
+    "রাত নয়টা। ঝড়-বৃষ্টির মধ্যেই করিম চাচার দোকানে ঢুকলাম।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    41,
+    42
+   ],
+   "words": [
+    {
+     "text": "রাত",
+     "start": 206.038,
+     "end": 206.294,
+     "estimated": true
+    },
+    {
+     "text": "নয়টা।",
+     "start": 206.294,
+     "end": 206.514,
+     "estimated": false
+    },
+    {
+     "text": "ঝড়-বৃষ্টির",
+     "start": 207.575,
+     "end": 207.954,
+     "estimated": false
+    },
+    {
+     "text": "মধ্যেই",
+     "start": 207.954,
+     "end": 208.255,
+     "estimated": false
+    },
+    {
+     "text": "করিম",
+     "start": 208.255,
+     "end": 208.475,
+     "estimated": false
+    },
+    {
+     "text": "চাচার",
+     "start": 208.475,
+     "end": 208.714,
+     "estimated": false
+    },
+    {
+     "text": "দোকানে",
+     "start": 208.714,
+     "end": 209.035,
+     "estimated": false
+    },
+    {
+     "text": "ঢুকলাম।",
+     "start": 209.088,
+     "end": 209.353,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "7c41bbd60fa4"
+  },
+  {
+   "id": 53,
+   "speech_start": 209.989,
+   "speech_end": 213.956,
+   "start": 209.889,
+   "end": 214.096,
+   "lines": [
+    "পেছন পেছন হাজি মতিন আর তার দুই",
+    "সাগরেদ ঢুকে টিনের দরজা আটকে দিল।"
+   ],
+   "mood": "tension",
+   "emphasis": {
+    "word_index": 11,
+    "text": "আটকে",
+    "start": 213.575,
+    "accent": false,
+    "estimated": false
+   },
+   "sentence_ids": [
+    43
+   ],
+   "words": [
+    {
+     "text": "পেছন",
+     "start": 209.989,
+     "end": 210.211,
+     "estimated": true
+    },
+    {
+     "text": "পেছন",
+     "start": 210.211,
+     "end": 210.491,
+     "estimated": false
+    },
+    {
+     "text": "হাজি",
+     "start": 210.491,
+     "end": 210.811,
+     "estimated": false
+    },
+    {
+     "text": "মতিন",
+     "start": 210.811,
+     "end": 211.211,
+     "estimated": false
+    },
+    {
+     "text": "আর",
+     "start": 211.211,
+     "end": 211.551,
+     "estimated": false
+    },
+    {
+     "text": "তার",
+     "start": 211.551,
+     "end": 212.131,
+     "estimated": false
+    },
+    {
+     "text": "দুই",
+     "start": 212.131,
+     "end": 212.251,
+     "estimated": false
+    },
+    {
+     "text": "সাগরেদ",
+     "start": 212.318,
+     "end": 212.731,
+     "estimated": false
+    },
+    {
+     "text": "ঢুকে",
+     "start": 212.731,
+     "end": 212.971,
+     "estimated": false
+    },
+    {
+     "text": "টিনের",
+     "start": 212.971,
+     "end": 213.271,
+     "estimated": false
+    },
+    {
+     "text": "দরজা",
+     "start": 213.271,
+     "end": 213.575,
+     "estimated": false
+    },
+    {
+     "text": "আটকে",
+     "start": 213.575,
+     "end": 213.791,
+     "estimated": false
+    },
+    {
+     "text": "দিল।",
+     "start": 213.791,
+     "end": 213.956,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "149e68fc0f0a"
+  },
+  {
+   "id": 54,
+   "speech_start": 214.844,
+   "speech_end": 218.331,
+   "start": 214.744,
+   "end": 218.471,
+   "lines": [
+    "মতিন ধমকে বলল, “অনেক নাটক হয়েছে, খাতাটা দে!”"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    44
+   ],
+   "words": [
+    {
+     "text": "মতিন",
+     "start": 214.844,
+     "end": 215.131,
+     "estimated": true
+    },
+    {
+     "text": "ধমকে",
+     "start": 215.131,
+     "end": 215.471,
+     "estimated": false
+    },
+    {
+     "text": "বলল,",
+     "start": 215.471,
+     "end": 215.663,
+     "estimated": false
+    },
+    {
+     "text": "“অনেক",
+     "start": 215.711,
+     "end": 216.571,
+     "estimated": false
+    },
+    {
+     "text": "নাটক",
+     "start": 216.571,
+     "end": 216.831,
+     "estimated": false
+    },
+    {
+     "text": "হয়েছে,",
+     "start": 216.831,
+     "end": 217.151,
+     "estimated": false
+    },
+    {
+     "text": "খাতাটা",
+     "start": 217.151,
+     "end": 218.211,
+     "estimated": false
+    },
+    {
+     "text": "দে!”",
+     "start": 218.211,
+     "end": 218.331,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "28f53fa6dbd4"
+  },
+  {
+   "id": 55,
+   "speech_start": 219.48,
+   "speech_end": 223.462,
+   "start": 219.38,
+   "end": 223.602,
+   "lines": [
+    "আমি শক্ত গলায় বললাম, “আগে করিম",
+    "চাচাকে ছাড়ুন, তারপর খাতা পাবেন।”"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    45
+   ],
+   "words": [
+    {
+     "text": "আমি",
+     "start": 219.48,
+     "end": 219.591,
+     "estimated": true
+    },
+    {
+     "text": "শক্ত",
+     "start": 219.591,
+     "end": 219.831,
+     "estimated": false
+    },
+    {
+     "text": "গলায়",
+     "start": 219.831,
+     "end": 220.2,
+     "estimated": true
+    },
+    {
+     "text": "বললাম,",
+     "start": 220.2,
+     "end": 220.691,
+     "estimated": true
+    },
+    {
+     "text": "“আগে",
+     "start": 220.691,
+     "end": 221.291,
+     "estimated": false
+    },
+    {
+     "text": "করিম",
+     "start": 221.291,
+     "end": 221.516,
+     "estimated": false
+    },
+    {
+     "text": "চাচাকে",
+     "start": 221.591,
+     "end": 221.891,
+     "estimated": false
+    },
+    {
+     "text": "ছাড়ুন,",
+     "start": 221.891,
+     "end": 222.151,
+     "estimated": false
+    },
+    {
+     "text": "তারপর",
+     "start": 222.522,
+     "end": 223.062,
+     "estimated": false
+    },
+    {
+     "text": "খাতা",
+     "start": 223.062,
+     "end": 223.262,
+     "estimated": false
+    },
+    {
+     "text": "পাবেন।”",
+     "start": 223.262,
+     "end": 223.462,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "393b5c71a262"
+  },
+  {
+   "id": 56,
+   "speech_start": 224.764,
+   "speech_end": 229.002,
+   "start": 224.664,
+   "end": 229.142,
+   "lines": [
+    "মতিন অট্টহাসি দিয়ে বলল, “নতুন এসেছিস, তাই সাহস বেশি!"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    46
+   ],
+   "words": [
+    {
+     "text": "মতিন",
+     "start": 224.764,
+     "end": 225.002,
+     "estimated": true
+    },
+    {
+     "text": "অট্টহাসি",
+     "start": 225.002,
+     "end": 225.662,
+     "estimated": false
+    },
+    {
+     "text": "দিয়ে",
+     "start": 225.662,
+     "end": 225.902,
+     "estimated": false
+    },
+    {
+     "text": "বলল,",
+     "start": 225.902,
+     "end": 226.119,
+     "estimated": false
+    },
+    {
+     "text": "“নতুন",
+     "start": 226.162,
+     "end": 227.062,
+     "estimated": false
+    },
+    {
+     "text": "এসেছিস,",
+     "start": 227.182,
+     "end": 227.555,
+     "estimated": false
+    },
+    {
+     "text": "তাই",
+     "start": 227.622,
+     "end": 228.302,
+     "estimated": false
+    },
+    {
+     "text": "সাহস",
+     "start": 228.397,
+     "end": 228.682,
+     "estimated": false
+    },
+    {
+     "text": "বেশি!",
+     "start": 228.682,
+     "end": 229.002,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "18017e48b421"
+  },
+  {
+   "id": 57,
+   "speech_start": 229.864,
+   "speech_end": 233.516,
+   "start": 229.764,
+   "end": 233.656,
+   "lines": [
+    "বুড়ো বেঁচে আছে, খাতা না দিলে আজ দুজনকেই নদীতে ভাসাব।”"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    47
+   ],
+   "words": [
+    {
+     "text": "বুড়ো",
+     "start": 229.864,
+     "end": 230.122,
+     "estimated": true
+    },
+    {
+     "text": "বেঁচে",
+     "start": 230.122,
+     "end": 230.302,
+     "estimated": false
+    },
+    {
+     "text": "আছে,",
+     "start": 230.302,
+     "end": 230.582,
+     "estimated": false
+    },
+    {
+     "text": "খাতা",
+     "start": 230.582,
+     "end": 231.482,
+     "estimated": false
+    },
+    {
+     "text": "না",
+     "start": 231.642,
+     "end": 231.822,
+     "estimated": false
+    },
+    {
+     "text": "দিলে",
+     "start": 231.822,
+     "end": 232.002,
+     "estimated": false
+    },
+    {
+     "text": "আজ",
+     "start": 232.002,
+     "end": 232.382,
+     "estimated": false
+    },
+    {
+     "text": "দুজনকেই",
+     "start": 232.382,
+     "end": 232.742,
+     "estimated": false
+    },
+    {
+     "text": "নদীতে",
+     "start": 232.742,
+     "end": 233.129,
+     "estimated": true
+    },
+    {
+     "text": "ভাসাব।”",
+     "start": 233.129,
+     "end": 233.516,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "96a5928b597d"
+  },
+  {
+   "id": 58,
+   "speech_start": 234.644,
+   "speech_end": 238.194,
+   "start": 234.544,
+   "end": 238.334,
+   "lines": [
+    "আমি চুপচাপ পিতলের তালা লাগানো",
+    "লাল খাতাটা ওর দিকে বাড়িয়ে দিলাম।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    48
+   ],
+   "words": [
+    {
+     "text": "আমি",
+     "start": 234.644,
+     "end": 234.802,
+     "estimated": true
+    },
+    {
+     "text": "চুপচাপ",
+     "start": 234.802,
+     "end": 235.122,
+     "estimated": false
+    },
+    {
+     "text": "পিতলের",
+     "start": 235.284,
+     "end": 235.724,
+     "estimated": false
+    },
+    {
+     "text": "তালা",
+     "start": 235.724,
+     "end": 236.004,
+     "estimated": false
+    },
+    {
+     "text": "লাগানো",
+     "start": 236.004,
+     "end": 236.304,
+     "estimated": false
+    },
+    {
+     "text": "লাল",
+     "start": 236.304,
+     "end": 236.604,
+     "estimated": false
+    },
+    {
+     "text": "খাতাটা",
+     "start": 236.604,
+     "end": 237.084,
+     "estimated": false
+    },
+    {
+     "text": "ওর",
+     "start": 237.084,
+     "end": 237.504,
+     "estimated": false
+    },
+    {
+     "text": "দিকে",
+     "start": 237.504,
+     "end": 237.664,
+     "estimated": false
+    },
+    {
+     "text": "বাড়িয়ে",
+     "start": 237.664,
+     "end": 238.044,
+     "estimated": false
+    },
+    {
+     "text": "দিলাম।",
+     "start": 238.044,
+     "end": 238.194,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "bd65026c3e16"
+  },
+  {
+   "id": 59,
+   "speech_start": 239.508,
+   "speech_end": 243.384,
+   "start": 239.408,
+   "end": 243.524,
+   "lines": [
+    "মতিন ছোঁ মেরে নিয়ে লোহার রডের এক বাড়িতে তালাটা ভেঙে ফেলল।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    49
+   ],
+   "words": [
+    {
+     "text": "মতিন",
+     "start": 239.508,
+     "end": 239.764,
+     "estimated": true
+    },
+    {
+     "text": "ছোঁ",
+     "start": 239.764,
+     "end": 240.004,
+     "estimated": false
+    },
+    {
+     "text": "মেরে",
+     "start": 240.004,
+     "end": 240.284,
+     "estimated": false
+    },
+    {
+     "text": "নিয়ে",
+     "start": 240.284,
+     "end": 240.564,
+     "estimated": false
+    },
+    {
+     "text": "লোহার",
+     "start": 240.564,
+     "end": 241.224,
+     "estimated": false
+    },
+    {
+     "text": "রডের",
+     "start": 241.224,
+     "end": 241.524,
+     "estimated": false
+    },
+    {
+     "text": "এক",
+     "start": 241.524,
+     "end": 241.614,
+     "estimated": false
+    },
+    {
+     "text": "বাড়িতে",
+     "start": 241.704,
+     "end": 242.164,
+     "estimated": false
+    },
+    {
+     "text": "তালাটা",
+     "start": 242.164,
+     "end": 243.004,
+     "estimated": false
+    },
+    {
+     "text": "ভেঙে",
+     "start": 243.004,
+     "end": 243.204,
+     "estimated": false
+    },
+    {
+     "text": "ফেলল।",
+     "start": 243.204,
+     "end": 243.384,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "398e682dccee"
+  },
+  {
+   "id": 60,
+   "speech_start": 244.703,
+   "speech_end": 246.569,
+   "start": 244.603,
+   "end": 246.709,
+   "lines": [
+    "পাতা উল্টেই ওর মুখের হাসি মিলিয়ে গেল।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    50
+   ],
+   "words": [
+    {
+     "text": "পাতা",
+     "start": 244.703,
+     "end": 244.904,
+     "estimated": true
+    },
+    {
+     "text": "উল্টেই",
+     "start": 244.904,
+     "end": 245.204,
+     "estimated": false
+    },
+    {
+     "text": "ওর",
+     "start": 245.204,
+     "end": 245.664,
+     "estimated": false
+    },
+    {
+     "text": "মুখের",
+     "start": 245.664,
+     "end": 245.924,
+     "estimated": false
+    },
+    {
+     "text": "হাসি",
+     "start": 245.924,
+     "end": 246.144,
+     "estimated": false
+    },
+    {
+     "text": "মিলিয়ে",
+     "start": 246.144,
+     "end": 246.404,
+     "estimated": false
+    },
+    {
+     "text": "গেল।",
+     "start": 246.404,
+     "end": 246.569,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "75312ba98044"
+  },
+  {
+   "id": 61,
+   "speech_start": 247.739,
+   "speech_end": 249.085,
+   "start": 247.639,
+   "end": 249.225,
+   "lines": [
+    "চিৎকার করে উঠল, “এসব কী!"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    51
+   ],
+   "words": [
+    {
+     "text": "চিৎকার",
+     "start": 247.739,
+     "end": 248.095,
+     "estimated": true
+    },
+    {
+     "text": "করে",
+     "start": 248.095,
+     "end": 248.255,
+     "estimated": false
+    },
+    {
+     "text": "উঠল,",
+     "start": 248.255,
+     "end": 248.42,
+     "estimated": false
+    },
+    {
+     "text": "“এসব",
+     "start": 248.475,
+     "end": 248.995,
+     "estimated": false
+    },
+    {
+     "text": "কী!",
+     "start": 248.995,
+     "end": 249.085,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "07a9cd23256d"
+  },
+  {
+   "id": 62,
+   "speech_start": 250.15,
+   "speech_end": 252.815,
+   "start": 250.05,
+   "end": 252.955,
+   "lines": [
+    "এর ভেতর তো ব্যাংকের খালি ভাউচার! আসল কাগজ কই?”"
+   ],
+   "mood": "tension",
+   "emphasis": {
+    "word_index": 4,
+    "text": "খালি",
+    "start": 250.895,
+    "accent": false,
+    "estimated": false
+   },
+   "sentence_ids": [
+    52,
+    53
+   ],
+   "words": [
+    {
+     "text": "এর",
+     "start": 250.15,
+     "end": 250.2,
+     "estimated": true
+    },
+    {
+     "text": "ভেতর",
+     "start": 250.2,
+     "end": 250.455,
+     "estimated": false
+    },
+    {
+     "text": "তো",
+     "start": 250.455,
+     "end": 250.535,
+     "estimated": false
+    },
+    {
+     "text": "ব্যাংকের",
+     "start": 250.535,
+     "end": 250.895,
+     "estimated": false
+    },
+    {
+     "text": "খালি",
+     "start": 250.895,
+     "end": 251.155,
+     "estimated": false
+    },
+    {
+     "text": "ভাউচার!",
+     "start": 251.155,
+     "end": 251.615,
+     "estimated": false
+    },
+    {
+     "text": "আসল",
+     "start": 252.332,
+     "end": 252.515,
+     "estimated": true
+    },
+    {
+     "text": "কাগজ",
+     "start": 252.515,
+     "end": 252.647,
+     "estimated": false
+    },
+    {
+     "text": "কই?”",
+     "start": 252.735,
+     "end": 252.815,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "08ecfd0c008a"
+  },
+  {
+   "id": 63,
+   "speech_start": 254.113,
+   "speech_end": 255.785,
+   "start": 254.013,
+   "end": 256.085,
+   "lines": [
+    "আমি স্থির চোখে বললাম, “আসল"
+   ],
+   "mood": "reveal",
+   "emphasis": null,
+   "sentence_ids": [
+    54
+   ],
+   "words": [
+    {
+     "text": "আমি",
+     "start": 254.113,
+     "end": 254.255,
+     "estimated": true
+    },
+    {
+     "text": "স্থির",
+     "start": 254.255,
+     "end": 254.588,
+     "estimated": false
+    },
+    {
+     "text": "চোখে",
+     "start": 254.588,
+     "end": 254.735,
+     "estimated": false
+    },
+    {
+     "text": "বললাম,",
+     "start": 254.735,
+     "end": 255.035,
+     "estimated": false
+    },
+    {
+     "text": "“আসল",
+     "start": 255.035,
+     "end": 255.785,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "3ef8ca1a29b7"
+  },
+  {
+   "id": 64,
+   "speech_start": 256.375,
+   "speech_end": 260.115,
+   "start": 256.275,
+   "end": 260.415,
+   "lines": [
+    "কাগজগুলো এখন ইউএনও আর ওসি সাহেবের টেবিলে।”"
+   ],
+   "mood": "reveal",
+   "emphasis": null,
+   "sentence_ids": [
+    54
+   ],
+   "words": [
+    {
+     "text": "কাগজগুলো",
+     "start": 256.375,
+     "end": 256.895,
+     "estimated": false
+    },
+    {
+     "text": "এখন",
+     "start": 256.895,
+     "end": 257.215,
+     "estimated": false
+    },
+    {
+     "text": "ইউএনও",
+     "start": 257.215,
+     "end": 258.695,
+     "estimated": true
+    },
+    {
+     "text": "আর",
+     "start": 258.695,
+     "end": 258.954,
+     "estimated": false
+    },
+    {
+     "text": "ওসি",
+     "start": 258.954,
+     "end": 259.495,
+     "estimated": false
+    },
+    {
+     "text": "সাহেবের",
+     "start": 259.495,
+     "end": 259.775,
+     "estimated": true
+    },
+    {
+     "text": "টেবিলে।”",
+     "start": 259.775,
+     "end": 260.115,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "c2933e1fdda7"
+  },
+  {
+   "id": 65,
+   "speech_start": 261.403,
+   "speech_end": 264.692,
+   "start": 261.303,
+   "end": 264.832,
+   "lines": [
+    "মতিন চমকে উঠে বলল, “অসম্ভব! তুই তো বাসা থেকে কোথাও যাসনি!”"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    55,
+    56
+   ],
+   "words": [
+    {
+     "text": "মতিন",
+     "start": 261.403,
+     "end": 261.6,
+     "estimated": true
+    },
+    {
+     "text": "চমকে",
+     "start": 261.6,
+     "end": 261.88,
+     "estimated": false
+    },
+    {
+     "text": "উঠে",
+     "start": 261.88,
+     "end": 261.96,
+     "estimated": false
+    },
+    {
+     "text": "বলল,",
+     "start": 261.96,
+     "end": 262.2,
+     "estimated": false
+    },
+    {
+     "text": "“অসম্ভব!",
+     "start": 262.26,
+     "end": 263.0,
+     "estimated": false
+    },
+    {
+     "text": "তুই",
+     "start": 263.503,
+     "end": 263.58,
+     "estimated": true
+    },
+    {
+     "text": "তো",
+     "start": 263.58,
+     "end": 263.66,
+     "estimated": false
+    },
+    {
+     "text": "বাসা",
+     "start": 263.66,
+     "end": 263.84,
+     "estimated": false
+    },
+    {
+     "text": "থেকে",
+     "start": 263.84,
+     "end": 264.0,
+     "estimated": false
+    },
+    {
+     "text": "কোথাও",
+     "start": 264.0,
+     "end": 264.32,
+     "estimated": false
+    },
+    {
+     "text": "যাসনি!”",
+     "start": 264.387,
+     "end": 264.692,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "75e4768a1c93"
+  },
+  {
+   "id": 66,
+   "speech_start": 265.102,
+   "speech_end": 266.84,
+   "start": 265.002,
+   "end": 266.66,
+   "lines": [
+    "আমি হেসে বললাম,"
+   ],
+   "mood": "reveal",
+   "emphasis": null,
+   "sentence_ids": [
+    57
+   ],
+   "words": [
+    {
+     "text": "আমি",
+     "start": 265.102,
+     "end": 266.08,
+     "estimated": true
+    },
+    {
+     "text": "হেসে",
+     "start": 266.08,
+     "end": 266.4,
+     "estimated": false
+    },
+    {
+     "text": "বললাম,",
+     "start": 266.4,
+     "end": 266.84,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "e43b15a60f1c"
+  },
+  {
+   "id": 67,
+   "speech_start": 266.84,
+   "speech_end": 270.95,
+   "start": 266.74,
+   "end": 271.25,
+   "lines": [
+    "“আমি যাইনি, গেছে আমার বউ রাইসা।"
+   ],
+   "mood": "reveal",
+   "emphasis": null,
+   "sentence_ids": [
+    57
+   ],
+   "words": [
+    {
+     "text": "“আমি",
+     "start": 266.84,
+     "end": 267.59,
+     "estimated": false
+    },
+    {
+     "text": "যাইনি,",
+     "start": 268.184,
+     "end": 268.52,
+     "estimated": false
+    },
+    {
+     "text": "গেছে",
+     "start": 268.52,
+     "end": 269.42,
+     "estimated": false
+    },
+    {
+     "text": "আমার",
+     "start": 269.42,
+     "end": 269.64,
+     "estimated": false
+    },
+    {
+     "text": "বউ",
+     "start": 269.64,
+     "end": 269.77,
+     "estimated": false
+    },
+    {
+     "text": "রাইসা।",
+     "start": 269.9,
+     "end": 270.95,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "d4b9c3de5508"
+  },
+  {
+   "id": 68,
+   "speech_start": 271.86,
+   "speech_end": 276.803,
+   "start": 271.76,
+   "end": 277.103,
+   "lines": [
+    "বিকেলে পানির গ্লাস নেওয়ার সময় ওই",
+    "বাদামি খামেই আসল প্রমাণগুলো ওকে দিয়েছিলাম।"
+   ],
+   "mood": "reveal",
+   "emphasis": null,
+   "sentence_ids": [
+    58
+   ],
+   "words": [
+    {
+     "text": "বিকেলে",
+     "start": 271.86,
+     "end": 272.25,
+     "estimated": true
+    },
+    {
+     "text": "পানির",
+     "start": 272.25,
+     "end": 272.641,
+     "estimated": true
+    },
+    {
+     "text": "গ্লাস",
+     "start": 272.641,
+     "end": 272.901,
+     "estimated": true
+    },
+    {
+     "text": "নেওয়ার",
+     "start": 272.901,
+     "end": 273.422,
+     "estimated": true
+    },
+    {
+     "text": "সময়",
+     "start": 273.422,
+     "end": 273.812,
+     "estimated": true
+    },
+    {
+     "text": "ওই",
+     "start": 273.812,
+     "end": 274.152,
+     "estimated": false
+    },
+    {
+     "text": "বাদামি",
+     "start": 274.152,
+     "end": 274.572,
+     "estimated": false
+    },
+    {
+     "text": "খামেই",
+     "start": 274.572,
+     "end": 274.892,
+     "estimated": false
+    },
+    {
+     "text": "আসল",
+     "start": 274.892,
+     "end": 275.552,
+     "estimated": false
+    },
+    {
+     "text": "প্রমাণগুলো",
+     "start": 275.552,
+     "end": 276.052,
+     "estimated": false
+    },
+    {
+     "text": "ওকে",
+     "start": 276.052,
+     "end": 276.272,
+     "estimated": false
+    },
+    {
+     "text": "দিয়েছিলাম।",
+     "start": 276.272,
+     "end": 276.803,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "1b2e327d1d94"
+  },
+  {
+   "id": 69,
+   "speech_start": 277.741,
+   "speech_end": 283.092,
+   "start": 277.641,
+   "end": 283.392,
+   "lines": [
+    "আপনারা যাকে ভীতু ভেবেছিলেন, সেই মেয়েই",
+    "সিএনজি নিয়ে সোজা থানায় চলে গেছে।”"
+   ],
+   "mood": "reveal",
+   "emphasis": null,
+   "sentence_ids": [
+    59
+   ],
+   "words": [
+    {
+     "text": "আপনারা",
+     "start": 277.741,
+     "end": 278.152,
+     "estimated": true
+    },
+    {
+     "text": "যাকে",
+     "start": 278.152,
+     "end": 278.292,
+     "estimated": false
+    },
+    {
+     "text": "ভীতু",
+     "start": 278.292,
+     "end": 278.592,
+     "estimated": false
+    },
+    {
+     "text": "ভেবেছিলেন,",
+     "start": 278.592,
+     "end": 279.152,
+     "estimated": false
+    },
+    {
+     "text": "সেই",
+     "start": 279.252,
+     "end": 280.002,
+     "estimated": false
+    },
+    {
+     "text": "মেয়েই",
+     "start": 280.072,
+     "end": 280.392,
+     "estimated": false
+    },
+    {
+     "text": "সিএনজি",
+     "start": 280.392,
+     "end": 281.292,
+     "estimated": false
+    },
+    {
+     "text": "নিয়ে",
+     "start": 281.292,
+     "end": 281.532,
+     "estimated": false
+    },
+    {
+     "text": "সোজা",
+     "start": 281.532,
+     "end": 282.092,
+     "estimated": false
+    },
+    {
+     "text": "থানায়",
+     "start": 282.092,
+     "end": 282.572,
+     "estimated": false
+    },
+    {
+     "text": "চলে",
+     "start": 282.572,
+     "end": 282.792,
+     "estimated": false
+    },
+    {
+     "text": "গেছে।”",
+     "start": 282.792,
+     "end": 283.092,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "fa8003983cae"
+  },
+  {
+   "id": 70,
+   "speech_start": 283.926,
+   "speech_end": 288.352,
+   "start": 283.826,
+   "end": 288.492,
+   "lines": [
+    "কথা শেষ হতেই বাইরে পুলিশের গাড়ির সাইরেন",
+    "আর হেডলাইটের আলো গলিতে আছড়ে পড়ল।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    60
+   ],
+   "words": [
+    {
+     "text": "কথা",
+     "start": 283.926,
+     "end": 284.402,
+     "estimated": true
+    },
+    {
+     "text": "শেষ",
+     "start": 284.402,
+     "end": 284.591,
+     "estimated": false
+    },
+    {
+     "text": "হতেই",
+     "start": 284.716,
+     "end": 284.842,
+     "estimated": false
+    },
+    {
+     "text": "বাইরে",
+     "start": 284.842,
+     "end": 285.362,
+     "estimated": false
+    },
+    {
+     "text": "পুলিশের",
+     "start": 285.362,
+     "end": 285.742,
+     "estimated": false
+    },
+    {
+     "text": "গাড়ির",
+     "start": 285.742,
+     "end": 285.922,
+     "estimated": false
+    },
+    {
+     "text": "সাইরেন",
+     "start": 285.922,
+     "end": 286.362,
+     "estimated": false
+    },
+    {
+     "text": "আর",
+     "start": 286.362,
+     "end": 286.482,
+     "estimated": false
+    },
+    {
+     "text": "হেডলাইটের",
+     "start": 286.482,
+     "end": 287.262,
+     "estimated": false
+    },
+    {
+     "text": "আলো",
+     "start": 287.262,
+     "end": 287.502,
+     "estimated": false
+    },
+    {
+     "text": "গলিতে",
+     "start": 287.502,
+     "end": 287.862,
+     "estimated": false
+    },
+    {
+     "text": "আছড়ে",
+     "start": 287.862,
+     "end": 288.142,
+     "estimated": false
+    },
+    {
+     "text": "পড়ল।",
+     "start": 288.142,
+     "end": 288.352,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "b3d757eb8069"
+  },
+  {
+   "id": 71,
+   "speech_start": 289.29,
+   "speech_end": 292.369,
+   "start": 289.19,
+   "end": 292.509,
+   "lines": [
+    "মতিন ক্ষেপে গিয়ে লোহার রড তুলে আমার দিকে তেড়ে এল।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    61
+   ],
+   "words": [
+    {
+     "text": "মতিন",
+     "start": 289.29,
+     "end": 289.627,
+     "estimated": true
+    },
+    {
+     "text": "ক্ষেপে",
+     "start": 289.627,
+     "end": 289.942,
+     "estimated": false
+    },
+    {
+     "text": "গিয়ে",
+     "start": 289.942,
+     "end": 290.242,
+     "estimated": false
+    },
+    {
+     "text": "লোহার",
+     "start": 290.242,
+     "end": 290.702,
+     "estimated": false
+    },
+    {
+     "text": "রড",
+     "start": 290.702,
+     "end": 290.782,
+     "estimated": false
+    },
+    {
+     "text": "তুলে",
+     "start": 290.902,
+     "end": 291.222,
+     "estimated": false
+    },
+    {
+     "text": "আমার",
+     "start": 291.222,
+     "end": 291.597,
+     "estimated": false
+    },
+    {
+     "text": "দিকে",
+     "start": 291.722,
+     "end": 291.862,
+     "estimated": false
+    },
+    {
+     "text": "তেড়ে",
+     "start": 291.862,
+     "end": 292.222,
+     "estimated": false
+    },
+    {
+     "text": "এল।",
+     "start": 292.222,
+     "end": 292.369,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "119938310b57"
+  },
+  {
+   "id": 72,
+   "speech_start": 293.085,
+   "speech_end": 296.462,
+   "start": 292.985,
+   "end": 296.602,
+   "lines": [
+    "আমি এক পাশে সরে ভারী কাঠের",
+    "তাকটা ওর গায়ের ওপর ঠেলে দিলাম।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    62
+   ],
+   "words": [
+    {
+     "text": "আমি",
+     "start": 293.085,
+     "end": 293.342,
+     "estimated": true
+    },
+    {
+     "text": "এক",
+     "start": 293.342,
+     "end": 293.562,
+     "estimated": false
+    },
+    {
+     "text": "পাশে",
+     "start": 293.562,
+     "end": 293.762,
+     "estimated": false
+    },
+    {
+     "text": "সরে",
+     "start": 293.902,
+     "end": 294.042,
+     "estimated": false
+    },
+    {
+     "text": "ভারী",
+     "start": 294.042,
+     "end": 294.477,
+     "estimated": false
+    },
+    {
+     "text": "কাঠের",
+     "start": 294.622,
+     "end": 295.042,
+     "estimated": false
+    },
+    {
+     "text": "তাকটা",
+     "start": 295.042,
+     "end": 295.442,
+     "estimated": false
+    },
+    {
+     "text": "ওর",
+     "start": 295.442,
+     "end": 295.542,
+     "estimated": false
+    },
+    {
+     "text": "গায়ের",
+     "start": 295.542,
+     "end": 295.802,
+     "estimated": false
+    },
+    {
+     "text": "ওপর",
+     "start": 295.802,
+     "end": 296.002,
+     "estimated": false
+    },
+    {
+     "text": "ঠেলে",
+     "start": 296.002,
+     "end": 296.262,
+     "estimated": false
+    },
+    {
+     "text": "দিলাম।",
+     "start": 296.262,
+     "end": 296.462,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "188467236376"
+  },
+  {
+   "id": 73,
+   "speech_start": 297.243,
+   "speech_end": 299.27,
+   "start": 297.143,
+   "end": 299.41,
+   "lines": [
+    "তাকের নিচে চাপা পড়ে মতিন আর নড়তে পারল না।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    63
+   ],
+   "words": [
+    {
+     "text": "তাকের",
+     "start": 297.243,
+     "end": 297.41,
+     "estimated": true
+    },
+    {
+     "text": "নিচে",
+     "start": 297.41,
+     "end": 297.67,
+     "estimated": false
+    },
+    {
+     "text": "চাপা",
+     "start": 297.67,
+     "end": 297.97,
+     "estimated": false
+    },
+    {
+     "text": "পড়ে",
+     "start": 297.97,
+     "end": 298.17,
+     "estimated": false
+    },
+    {
+     "text": "মতিন",
+     "start": 298.17,
+     "end": 298.463,
+     "estimated": false
+    },
+    {
+     "text": "আর",
+     "start": 298.537,
+     "end": 298.617,
+     "estimated": false
+    },
+    {
+     "text": "নড়তে",
+     "start": 298.617,
+     "end": 298.93,
+     "estimated": false
+    },
+    {
+     "text": "পারল",
+     "start": 298.93,
+     "end": 299.173,
+     "estimated": false
+    },
+    {
+     "text": "না।",
+     "start": 299.173,
+     "end": 299.27,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "43a974bb0053"
+  },
+  {
+   "id": 74,
+   "speech_start": 300.015,
+   "speech_end": 304.38,
+   "start": 299.915,
+   "end": 304.52,
+   "lines": [
+    "পরক্ষণেই টিনের দরজা ভেঙে পুলিশ, রাইসা",
+    "আর বাজারের দোকানদাররা ভেতরে ঢুকে পড়ল।"
+   ],
+   "mood": "tension",
+   "emphasis": null,
+   "sentence_ids": [
+    64
+   ],
+   "words": [
+    {
+     "text": "পরক্ষণেই",
+     "start": 300.015,
+     "end": 300.81,
+     "estimated": true
+    },
+    {
+     "text": "টিনের",
+     "start": 300.81,
+     "end": 301.13,
+     "estimated": false
+    },
+    {
+     "text": "দরজা",
+     "start": 301.13,
+     "end": 301.39,
+     "estimated": false
+    },
+    {
+     "text": "ভেঙে",
+     "start": 301.39,
+     "end": 301.71,
+     "estimated": false
+    },
+    {
+     "text": "পুলিশ,",
+     "start": 301.71,
+     "end": 302.13,
+     "estimated": false
+    },
+    {
+     "text": "রাইসা",
+     "start": 302.29,
+     "end": 302.64,
+     "estimated": false
+    },
+    {
+     "text": "আর",
+     "start": 302.64,
+     "end": 302.72,
+     "estimated": false
+    },
+    {
+     "text": "বাজারের",
+     "start": 302.75,
+     "end": 303.09,
+     "estimated": false
+    },
+    {
+     "text": "দোকানদাররা",
+     "start": 303.09,
+     "end": 303.57,
+     "estimated": false
+    },
+    {
+     "text": "ভেতরে",
+     "start": 303.57,
+     "end": 303.89,
+     "estimated": false
+    },
+    {
+     "text": "ঢুকে",
+     "start": 303.92,
+     "end": 304.01,
+     "estimated": false
+    },
+    {
+     "text": "পড়ল।",
+     "start": 304.01,
+     "end": 304.38,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "b2d07be6f187"
+  },
+  {
+   "id": 75,
+   "speech_start": 305.19,
+   "speech_end": 307.135,
+   "start": 305.09,
+   "end": 306.955,
+   "lines": [
+    "সে রাতেই মতিনের"
+   ],
+   "mood": "release",
+   "emphasis": null,
+   "sentence_ids": [
+    65
+   ],
+   "words": [
+    {
+     "text": "সে",
+     "start": 305.19,
+     "end": 305.433,
+     "estimated": true
+    },
+    {
+     "text": "রাতেই",
+     "start": 305.433,
+     "end": 306.163,
+     "estimated": true
+    },
+    {
+     "text": "মতিনের",
+     "start": 306.163,
+     "end": 307.135,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "cac4e9a10ceb"
+  },
+  {
+   "id": 76,
+   "speech_start": 307.135,
+   "speech_end": 308.837,
+   "start": 307.035,
+   "end": 308.657,
+   "lines": [
+    "এক সাগরেদের"
+   ],
+   "mood": "release",
+   "emphasis": null,
+   "sentence_ids": [
+    65
+   ],
+   "words": [
+    {
+     "text": "এক",
+     "start": 307.135,
+     "end": 307.621,
+     "estimated": true
+    },
+    {
+     "text": "সাগরেদের",
+     "start": 307.621,
+     "end": 308.837,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "866bdca4127c"
+  },
+  {
+   "id": 77,
+   "speech_start": 308.837,
+   "speech_end": 313.493,
+   "start": 308.737,
+   "end": 313.793,
+   "lines": [
+    "জবানবন্দি নিয়ে নদীর ঘাটের পরিত্যক্ত গুদাম থেকে অক্ষত"
+   ],
+   "mood": "release",
+   "emphasis": {
+    "word_index": 7,
+    "text": "অক্ষত",
+    "start": 312.653,
+    "accent": true,
+    "estimated": false
+   },
+   "sentence_ids": [
+    65
+   ],
+   "words": [
+    {
+     "text": "জবানবন্দি",
+     "start": 308.837,
+     "end": 310.053,
+     "estimated": true
+    },
+    {
+     "text": "নিয়ে",
+     "start": 310.053,
+     "end": 310.539,
+     "estimated": true
+    },
+    {
+     "text": "নদীর",
+     "start": 310.539,
+     "end": 311.269,
+     "estimated": true
+    },
+    {
+     "text": "ঘাটের",
+     "start": 311.269,
+     "end": 311.633,
+     "estimated": false
+    },
+    {
+     "text": "পরিত্যক্ত",
+     "start": 311.633,
+     "end": 312.083,
+     "estimated": false
+    },
+    {
+     "text": "গুদাম",
+     "start": 312.133,
+     "end": 312.433,
+     "estimated": false
+    },
+    {
+     "text": "থেকে",
+     "start": 312.433,
+     "end": 312.653,
+     "estimated": false
+    },
+    {
+     "text": "অক্ষত",
+     "start": 312.653,
+     "end": 313.493,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "b2ff9a6e60c0"
+  },
+  {
+   "id": 78,
+   "speech_start": 314.153,
+   "speech_end": 315.873,
+   "start": 314.053,
+   "end": 316.173,
+   "lines": [
+    "অবস্থায় উদ্ধার করা হলো করিম চাচাকে।"
+   ],
+   "mood": "release",
+   "emphasis": null,
+   "sentence_ids": [
+    65
+   ],
+   "words": [
+    {
+     "text": "অবস্থায়",
+     "start": 314.153,
+     "end": 314.573,
+     "estimated": false
+    },
+    {
+     "text": "উদ্ধার",
+     "start": 314.573,
+     "end": 314.913,
+     "estimated": false
+    },
+    {
+     "text": "করা",
+     "start": 314.913,
+     "end": 315.053,
+     "estimated": false
+    },
+    {
+     "text": "হলো",
+     "start": 315.053,
+     "end": 315.253,
+     "estimated": false
+    },
+    {
+     "text": "করিম",
+     "start": 315.253,
+     "end": 315.553,
+     "estimated": false
+    },
+    {
+     "text": "চাচাকে।",
+     "start": 315.606,
+     "end": 315.873,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "f2bc1fda3ab2"
+  },
+  {
+   "id": 79,
+   "speech_start": 318.593,
+   "speech_end": 321.519,
+   "start": 318.493,
+   "end": 321.819,
+   "lines": [
+    "পরের এক মাসে শীতলগঞ্জের চেহারাই বদলে গেল।"
+   ],
+   "mood": "release",
+   "emphasis": null,
+   "sentence_ids": [
+    66
+   ],
+   "words": [
+    {
+     "text": "পরের",
+     "start": 318.593,
+     "end": 319.273,
+     "estimated": false
+    },
+    {
+     "text": "এক",
+     "start": 319.273,
+     "end": 319.453,
+     "estimated": false
+    },
+    {
+     "text": "মাসে",
+     "start": 319.453,
+     "end": 319.773,
+     "estimated": false
+    },
+    {
+     "text": "শীতলগঞ্জের",
+     "start": 319.773,
+     "end": 320.553,
+     "estimated": false
+    },
+    {
+     "text": "চেহারাই",
+     "start": 320.553,
+     "end": 320.973,
+     "estimated": false
+    },
+    {
+     "text": "বদলে",
+     "start": 320.973,
+     "end": 321.273,
+     "estimated": false
+    },
+    {
+     "text": "গেল।",
+     "start": 321.273,
+     "end": 321.519,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "2c293e16ca57"
+  },
+  {
+   "id": 80,
+   "speech_start": 322.697,
+   "speech_end": 327.748,
+   "start": 322.597,
+   "end": 327.996,
+   "lines": [
+    "চল্লিশ লাখ টাকার জালিয়াতি আর অপহরণের অকাট্য",
+    "প্রমাণে হাজি মতিন আর সেই সাবেক ম্যানেজারের জেল হলো।"
+   ],
+   "mood": "release",
+   "emphasis": null,
+   "sentence_ids": [
+    67
+   ],
+   "words": [
+    {
+     "text": "চল্লিশ",
+     "start": 322.697,
+     "end": 323.028,
+     "estimated": true
+    },
+    {
+     "text": "লাখ",
+     "start": 323.028,
+     "end": 323.135,
+     "estimated": false
+    },
+    {
+     "text": "টাকার",
+     "start": 323.241,
+     "end": 323.508,
+     "estimated": false
+    },
+    {
+     "text": "জালিয়াতি",
+     "start": 323.508,
+     "end": 323.968,
+     "estimated": false
+    },
+    {
+     "text": "আর",
+     "start": 323.968,
+     "end": 324.168,
+     "estimated": false
+    },
+    {
+     "text": "অপহরণের",
+     "start": 324.168,
+     "end": 324.808,
+     "estimated": false
+    },
+    {
+     "text": "অকাট্য",
+     "start": 324.808,
+     "end": 325.094,
+     "estimated": false
+    },
+    {
+     "text": "প্রমাণে",
+     "start": 325.208,
+     "end": 325.608,
+     "estimated": false
+    },
+    {
+     "text": "হাজি",
+     "start": 325.608,
+     "end": 326.068,
+     "estimated": false
+    },
+    {
+     "text": "মতিন",
+     "start": 326.068,
+     "end": 326.408,
+     "estimated": false
+    },
+    {
+     "text": "আর",
+     "start": 326.408,
+     "end": 326.488,
+     "estimated": false
+    },
+    {
+     "text": "সেই",
+     "start": 326.488,
+     "end": 326.588,
+     "estimated": false
+    },
+    {
+     "text": "সাবেক",
+     "start": 326.588,
+     "end": 326.968,
+     "estimated": false
+    },
+    {
+     "text": "ম্যানেজারের",
+     "start": 326.968,
+     "end": 327.308,
+     "estimated": false
+    },
+    {
+     "text": "জেল",
+     "start": 327.308,
+     "end": 327.568,
+     "estimated": false
+    },
+    {
+     "text": "হলো।",
+     "start": 327.568,
+     "end": 327.748,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "cfaece209707"
+  },
+  {
+   "id": 81,
+   "speech_start": 328.176,
+   "speech_end": 332.688,
+   "start": 328.076,
+   "end": 332.988,
+   "lines": [
+    "আদালত মতিনের অবৈধ সম্পত্তি বাজেয়াপ্ত করে করিম",
+    "চাচার পুরনো আড়ত ফিরিয়ে দেওয়ার রায় দিলেন।"
+   ],
+   "mood": "release",
+   "emphasis": null,
+   "sentence_ids": [
+    68
+   ],
+   "words": [
+    {
+     "text": "আদালত",
+     "start": 328.176,
+     "end": 328.768,
+     "estimated": true
+    },
+    {
+     "text": "মতিনের",
+     "start": 328.768,
+     "end": 329.148,
+     "estimated": false
+    },
+    {
+     "text": "অবৈধ",
+     "start": 329.148,
+     "end": 329.288,
+     "estimated": false
+    },
+    {
+     "text": "সম্পত্তি",
+     "start": 329.428,
+     "end": 329.868,
+     "estimated": false
+    },
+    {
+     "text": "বাজেয়াপ্ত",
+     "start": 329.868,
+     "end": 330.258,
+     "estimated": false
+    },
+    {
+     "text": "করে",
+     "start": 330.308,
+     "end": 330.488,
+     "estimated": false
+    },
+    {
+     "text": "করিম",
+     "start": 330.488,
+     "end": 331.028,
+     "estimated": false
+    },
+    {
+     "text": "চাচার",
+     "start": 331.028,
+     "end": 331.268,
+     "estimated": false
+    },
+    {
+     "text": "পুরনো",
+     "start": 331.268,
+     "end": 331.488,
+     "estimated": false
+    },
+    {
+     "text": "আড়ত",
+     "start": 331.488,
+     "end": 331.788,
+     "estimated": false
+    },
+    {
+     "text": "ফিরিয়ে",
+     "start": 331.788,
+     "end": 332.108,
+     "estimated": false
+    },
+    {
+     "text": "দেওয়ার",
+     "start": 332.108,
+     "end": 332.308,
+     "estimated": false
+    },
+    {
+     "text": "রায়",
+     "start": 332.308,
+     "end": 332.488,
+     "estimated": false
+    },
+    {
+     "text": "দিলেন।",
+     "start": 332.488,
+     "end": 332.688,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "f63487d52c04"
+  },
+  {
+   "id": 82,
+   "speech_start": 333.408,
+   "speech_end": 337.677,
+   "start": 333.308,
+   "end": 337.977,
+   "lines": [
+    "এক শুক্রবার বিকেলে বাজারের মূল সড়কে",
+    "নতুন করে সাজানো করিম চাচার দোকানে গেলাম।"
+   ],
+   "mood": "release",
+   "emphasis": null,
+   "sentence_ids": [
+    69
+   ],
+   "words": [
+    {
+     "text": "এক",
+     "start": 333.408,
+     "end": 333.988,
+     "estimated": false
+    },
+    {
+     "text": "শুক্রবার",
+     "start": 333.988,
+     "end": 334.348,
+     "estimated": false
+    },
+    {
+     "text": "বিকেলে",
+     "start": 334.348,
+     "end": 334.648,
+     "estimated": false
+    },
+    {
+     "text": "বাজারের",
+     "start": 334.828,
+     "end": 335.248,
+     "estimated": false
+    },
+    {
+     "text": "মূল",
+     "start": 335.248,
+     "end": 335.468,
+     "estimated": false
+    },
+    {
+     "text": "সড়কে",
+     "start": 335.468,
+     "end": 335.788,
+     "estimated": false
+    },
+    {
+     "text": "নতুন",
+     "start": 335.788,
+     "end": 336.048,
+     "estimated": false
+    },
+    {
+     "text": "করে",
+     "start": 336.048,
+     "end": 336.228,
+     "estimated": false
+    },
+    {
+     "text": "সাজানো",
+     "start": 336.228,
+     "end": 336.628,
+     "estimated": false
+    },
+    {
+     "text": "করিম",
+     "start": 336.628,
+     "end": 336.908,
+     "estimated": false
+    },
+    {
+     "text": "চাচার",
+     "start": 336.908,
+     "end": 337.108,
+     "estimated": false
+    },
+    {
+     "text": "দোকানে",
+     "start": 337.108,
+     "end": 337.428,
+     "estimated": false
+    },
+    {
+     "text": "গেলাম।",
+     "start": 337.428,
+     "end": 337.677,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "324c2bdf3c82"
+  },
+  {
+   "id": 83,
+   "speech_start": 338.266,
+   "speech_end": 341.126,
+   "start": 338.166,
+   "end": 341.323,
+   "lines": [
+    "নতুন পিতলের তালা লাগানো সেই লাল খাতাটা আজও কাউন্টারে রাখা।"
+   ],
+   "mood": "release",
+   "emphasis": null,
+   "sentence_ids": [
+    70
+   ],
+   "words": [
+    {
+     "text": "নতুন",
+     "start": 338.266,
+     "end": 338.468,
+     "estimated": true
+    },
+    {
+     "text": "পিতলের",
+     "start": 338.468,
+     "end": 338.808,
+     "estimated": false
+    },
+    {
+     "text": "তালা",
+     "start": 338.808,
+     "end": 339.148,
+     "estimated": false
+    },
+    {
+     "text": "লাগানো",
+     "start": 339.148,
+     "end": 339.408,
+     "estimated": false
+    },
+    {
+     "text": "সেই",
+     "start": 339.408,
+     "end": 339.588,
+     "estimated": false
+    },
+    {
+     "text": "লাল",
+     "start": 339.588,
+     "end": 339.808,
+     "estimated": false
+    },
+    {
+     "text": "খাতাটা",
+     "start": 339.808,
+     "end": 340.168,
+     "estimated": false
+    },
+    {
+     "text": "আজও",
+     "start": 340.168,
+     "end": 340.381,
+     "estimated": false
+    },
+    {
+     "text": "কাউন্টারে",
+     "start": 340.488,
+     "end": 340.868,
+     "estimated": false
+    },
+    {
+     "text": "রাখা।",
+     "start": 340.868,
+     "end": 341.126,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "7f0b4e2e8082"
+  },
+  {
+   "id": 84,
+   "speech_start": 341.503,
+   "speech_end": 345.496,
+   "start": 341.403,
+   "end": 345.796,
+   "lines": [
+    "তবে ভয়ে লুকানোর জন্য নয়,",
+    "গরিব চাষিদের সৎ হিসাব রাখার জন্য।"
+   ],
+   "mood": "release",
+   "emphasis": {
+    "word_index": 7,
+    "text": "সৎ",
+    "start": 344.488,
+    "accent": true,
+    "estimated": false
+   },
+   "sentence_ids": [
+    71
+   ],
+   "words": [
+    {
+     "text": "তবে",
+     "start": 341.503,
+     "end": 342.028,
+     "estimated": true
+    },
+    {
+     "text": "ভয়ে",
+     "start": 342.028,
+     "end": 342.308,
+     "estimated": false
+    },
+    {
+     "text": "লুকানোর",
+     "start": 342.308,
+     "end": 342.708,
+     "estimated": false
+    },
+    {
+     "text": "জন্য",
+     "start": 342.708,
+     "end": 342.855,
+     "estimated": false
+    },
+    {
+     "text": "নয়,",
+     "start": 342.855,
+     "end": 343.473,
+     "estimated": true
+    },
+    {
+     "text": "গরিব",
+     "start": 343.473,
+     "end": 343.883,
+     "estimated": false
+    },
+    {
+     "text": "চাষিদের",
+     "start": 344.088,
+     "end": 344.488,
+     "estimated": false
+    },
+    {
+     "text": "সৎ",
+     "start": 344.488,
+     "end": 344.618,
+     "estimated": false
+    },
+    {
+     "text": "হিসাব",
+     "start": 344.748,
+     "end": 345.088,
+     "estimated": false
+    },
+    {
+     "text": "রাখার",
+     "start": 345.088,
+     "end": 345.328,
+     "estimated": false
+    },
+    {
+     "text": "জন্য।",
+     "start": 345.384,
+     "end": 345.496,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "94b69e7a2ecc"
+  },
+  {
+   "id": 85,
+   "speech_start": 346.388,
+   "speech_end": 350.335,
+   "start": 346.288,
+   "end": 350.635,
+   "lines": [
+    "আর দোকানের কাচের ফ্রেমে বাঁধানো আছে",
+    "আমার প্রথম কেনা কুকারের রাবারের রসিদটা।"
+   ],
+   "mood": "release",
+   "emphasis": null,
+   "sentence_ids": [
+    72
+   ],
+   "words": [
+    {
+     "text": "আর",
+     "start": 346.388,
+     "end": 346.475,
+     "estimated": true
+    },
+    {
+     "text": "দোকানের",
+     "start": 346.475,
+     "end": 346.855,
+     "estimated": false
+    },
+    {
+     "text": "কাচের",
+     "start": 346.855,
+     "end": 347.155,
+     "estimated": false
+    },
+    {
+     "text": "ফ্রেমে",
+     "start": 347.155,
+     "end": 347.315,
+     "estimated": false
+    },
+    {
+     "text": "বাঁধানো",
+     "start": 347.315,
+     "end": 347.695,
+     "estimated": false
+    },
+    {
+     "text": "আছে",
+     "start": 347.695,
+     "end": 347.895,
+     "estimated": false
+    },
+    {
+     "text": "আমার",
+     "start": 347.895,
+     "end": 348.495,
+     "estimated": false
+    },
+    {
+     "text": "প্রথম",
+     "start": 348.495,
+     "end": 348.855,
+     "estimated": false
+    },
+    {
+     "text": "কেনা",
+     "start": 348.855,
+     "end": 349.175,
+     "estimated": false
+    },
+    {
+     "text": "কুকারের",
+     "start": 349.175,
+     "end": 349.564,
+     "estimated": false
+    },
+    {
+     "text": "রাবারের",
+     "start": 349.564,
+     "end": 349.855,
+     "estimated": false
+    },
+    {
+     "text": "রসিদটা।",
+     "start": 349.855,
+     "end": 350.335,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "aa57560bd2c5"
+  },
+  {
+   "id": 86,
+   "speech_start": 351.61,
+   "speech_end": 356.127,
+   "start": 351.51,
+   "end": 356.427,
+   "lines": [
+    "সন্ধ্যায় কোয়ার্টারের বারান্দায় সোনালি রোদ মেখে",
+    "রাইসা দুকাপ গরম চা আর পেঁয়াজু নিয়ে এল।"
+   ],
+   "mood": "release",
+   "emphasis": null,
+   "sentence_ids": [
+    73
+   ],
+   "words": [
+    {
+     "text": "সন্ধ্যায়",
+     "start": 351.61,
+     "end": 352.095,
+     "estimated": true
+    },
+    {
+     "text": "কোয়ার্টারের",
+     "start": 352.095,
+     "end": 352.515,
+     "estimated": false
+    },
+    {
+     "text": "বারান্দায়",
+     "start": 352.515,
+     "end": 353.075,
+     "estimated": false
+    },
+    {
+     "text": "সোনালি",
+     "start": 353.075,
+     "end": 353.675,
+     "estimated": false
+    },
+    {
+     "text": "রোদ",
+     "start": 353.675,
+     "end": 353.895,
+     "estimated": false
+    },
+    {
+     "text": "মেখে",
+     "start": 353.895,
+     "end": 354.115,
+     "estimated": false
+    },
+    {
+     "text": "রাইসা",
+     "start": 354.115,
+     "end": 354.635,
+     "estimated": false
+    },
+    {
+     "text": "দুকাপ",
+     "start": 354.635,
+     "end": 354.889,
+     "estimated": false
+    },
+    {
+     "text": "গরম",
+     "start": 354.935,
+     "end": 355.236,
+     "estimated": false
+    },
+    {
+     "text": "চা",
+     "start": 355.236,
+     "end": 355.332,
+     "estimated": false
+    },
+    {
+     "text": "আর",
+     "start": 355.427,
+     "end": 355.507,
+     "estimated": false
+    },
+    {
+     "text": "পেঁয়াজু",
+     "start": 355.507,
+     "end": 355.775,
+     "estimated": false
+    },
+    {
+     "text": "নিয়ে",
+     "start": 355.775,
+     "end": 356.047,
+     "estimated": false
+    },
+    {
+     "text": "এল।",
+     "start": 356.047,
+     "end": 356.127,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "1608bdfb8fa1"
+  },
+  {
+   "id": 87,
+   "speech_start": 356.882,
+   "speech_end": 362.033,
+   "start": 356.782,
+   "end": 362.333,
+   "lines": [
+    "কাপটা বাড়িয়ে দিয়ে হেসে বলল, “তুমি নাকি ঢাকায়",
+    "বদলির আবেদন করবে? খবরদার করো না!"
+   ],
+   "mood": "release",
+   "emphasis": null,
+   "sentence_ids": [
+    74,
+    75
+   ],
+   "words": [
+    {
+     "text": "কাপটা",
+     "start": 356.882,
+     "end": 357.175,
+     "estimated": true
+    },
+    {
+     "text": "বাড়িয়ে",
+     "start": 357.175,
+     "end": 357.455,
+     "estimated": false
+    },
+    {
+     "text": "দিয়ে",
+     "start": 357.455,
+     "end": 357.615,
+     "estimated": false
+    },
+    {
+     "text": "হেসে",
+     "start": 357.615,
+     "end": 357.795,
+     "estimated": false
+    },
+    {
+     "text": "বলল,",
+     "start": 357.795,
+     "end": 357.982,
+     "estimated": false
+    },
+    {
+     "text": "“তুমি",
+     "start": 358.812,
+     "end": 359.053,
+     "estimated": false
+    },
+    {
+     "text": "নাকি",
+     "start": 359.053,
+     "end": 359.293,
+     "estimated": false
+    },
+    {
+     "text": "ঢাকায়",
+     "start": 359.358,
+     "end": 359.687,
+     "estimated": false
+    },
+    {
+     "text": "বদলির",
+     "start": 359.752,
+     "end": 360.173,
+     "estimated": false
+    },
+    {
+     "text": "আবেদন",
+     "start": 360.173,
+     "end": 360.473,
+     "estimated": false
+    },
+    {
+     "text": "করবে?",
+     "start": 360.473,
+     "end": 360.812,
+     "estimated": false
+    },
+    {
+     "text": "খবরদার",
+     "start": 361.371,
+     "end": 361.733,
+     "estimated": true
+    },
+    {
+     "text": "করো",
+     "start": 361.733,
+     "end": 361.913,
+     "estimated": false
+    },
+    {
+     "text": "না!",
+     "start": 361.913,
+     "end": 362.033,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "76ad1bf1fd13"
+  },
+  {
+   "id": 88,
+   "speech_start": 362.577,
+   "speech_end": 364.692,
+   "start": 362.477,
+   "end": 364.992,
+   "lines": [
+    "শীতলগঞ্জের এই বাসাটা আমার দারুণ পছন্দ হয়ে গেছে।”"
+   ],
+   "mood": "release",
+   "emphasis": null,
+   "sentence_ids": [
+    76
+   ],
+   "words": [
+    {
+     "text": "শীতলগঞ্জের",
+     "start": 362.577,
+     "end": 363.113,
+     "estimated": true
+    },
+    {
+     "text": "এই",
+     "start": 363.113,
+     "end": 363.192,
+     "estimated": false
+    },
+    {
+     "text": "বাসাটা",
+     "start": 363.192,
+     "end": 363.512,
+     "estimated": false
+    },
+    {
+     "text": "আমার",
+     "start": 363.512,
+     "end": 363.692,
+     "estimated": false
+    },
+    {
+     "text": "দারুণ",
+     "start": 363.692,
+     "end": 363.933,
+     "estimated": false
+    },
+    {
+     "text": "পছন্দ",
+     "start": 363.993,
+     "end": 364.312,
+     "estimated": false
+    },
+    {
+     "text": "হয়ে",
+     "start": 364.312,
+     "end": 364.439,
+     "estimated": false
+    },
+    {
+     "text": "গেছে।”",
+     "start": 364.439,
+     "end": 364.692,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "c27112461e55"
+  },
+  {
+   "id": 89,
+   "speech_start": 366.433,
+   "speech_end": 368.993,
+   "start": 366.333,
+   "end": 369.293,
+   "lines": [
+    "আমি চায়ের কাপে চুমুক দিয়ে হেসে উঠলাম।"
+   ],
+   "mood": "release",
+   "emphasis": null,
+   "sentence_ids": [
+    77
+   ],
+   "words": [
+    {
+     "text": "আমি",
+     "start": 366.433,
+     "end": 367.113,
+     "estimated": false
+    },
+    {
+     "text": "চায়ের",
+     "start": 367.113,
+     "end": 367.473,
+     "estimated": false
+    },
+    {
+     "text": "কাপে",
+     "start": 367.473,
+     "end": 367.652,
+     "estimated": false
+    },
+    {
+     "text": "চুমুক",
+     "start": 367.652,
+     "end": 368.053,
+     "estimated": false
+    },
+    {
+     "text": "দিয়ে",
+     "start": 368.053,
+     "end": 368.392,
+     "estimated": false
+    },
+    {
+     "text": "হেসে",
+     "start": 368.392,
+     "end": 368.712,
+     "estimated": false
+    },
+    {
+     "text": "উঠলাম।",
+     "start": 368.712,
+     "end": 368.993,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "9b5960fbc5e3"
+  },
+  {
+   "id": 90,
+   "speech_start": 371.173,
+   "speech_end": 373.963,
+   "start": 371.073,
+   "end": 373.948,
+   "lines": [
+    "যে মেয়ে প্রথম রাতেই ঢাকায় ফেরার ব্যাগ গুছিয়েছিল,"
+   ],
+   "mood": "release",
+   "emphasis": null,
+   "sentence_ids": [
+    78
+   ],
+   "words": [
+    {
+     "text": "যে",
+     "start": 371.173,
+     "end": 371.317,
+     "estimated": false
+    },
+    {
+     "text": "মেয়ে",
+     "start": 371.317,
+     "end": 371.608,
+     "estimated": true
+    },
+    {
+     "text": "প্রথম",
+     "start": 371.608,
+     "end": 372.108,
+     "estimated": false
+    },
+    {
+     "text": "রাতেই",
+     "start": 372.108,
+     "end": 372.288,
+     "estimated": false
+    },
+    {
+     "text": "ঢাকায়",
+     "start": 372.444,
+     "end": 372.732,
+     "estimated": false
+    },
+    {
+     "text": "ফেরার",
+     "start": 372.828,
+     "end": 373.188,
+     "estimated": false
+    },
+    {
+     "text": "ব্যাগ",
+     "start": 373.188,
+     "end": 373.408,
+     "estimated": true
+    },
+    {
+     "text": "গুছিয়েছিল,",
+     "start": 373.408,
+     "end": 373.963,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "498762a8a176"
+  },
+  {
+   "id": 91,
+   "speech_start": 374.128,
+   "speech_end": 379.516,
+   "start": 374.028,
+   "end": 379.816,
+   "lines": [
+    "সেই আজ শীতলগঞ্জের বারান্দায় বসে সন্ধ্যার আকাশ দেখছে।"
+   ],
+   "mood": "release",
+   "emphasis": null,
+   "sentence_ids": [
+    78
+   ],
+   "words": [
+    {
+     "text": "সেই",
+     "start": 374.128,
+     "end": 374.878,
+     "estimated": false
+    },
+    {
+     "text": "আজ",
+     "start": 375.348,
+     "end": 375.608,
+     "estimated": false
+    },
+    {
+     "text": "শীতলগঞ্জের",
+     "start": 375.608,
+     "end": 377.028,
+     "estimated": false
+    },
+    {
+     "text": "বারান্দায়",
+     "start": 377.028,
+     "end": 377.436,
+     "estimated": false
+    },
+    {
+     "text": "বসে",
+     "start": 377.488,
+     "end": 377.768,
+     "estimated": false
+    },
+    {
+     "text": "সন্ধ্যার",
+     "start": 377.768,
+     "end": 378.828,
+     "estimated": false
+    },
+    {
+     "text": "আকাশ",
+     "start": 378.828,
+     "end": 379.023,
+     "estimated": false
+    },
+    {
+     "text": "দেখছে।",
+     "start": 379.023,
+     "end": 379.516,
+     "estimated": true
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "a907516f705e"
+  },
+  {
+   "id": 92,
+   "speech_start": 381.328,
+   "speech_end": 385.587,
+   "start": 381.228,
+   "end": 385.407,
+   "lines": [
+    "আপনার পরিবার হুমকির মুখে পড়লে",
+    "আপনি কি হাজি মতিনের শর্ত মেনে নিতেন,"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    79
+   ],
+   "words": [
+    {
+     "text": "আপনার",
+     "start": 381.328,
+     "end": 382.008,
+     "estimated": false
+    },
+    {
+     "text": "পরিবার",
+     "start": 382.008,
+     "end": 382.328,
+     "estimated": false
+    },
+    {
+     "text": "হুমকির",
+     "start": 382.328,
+     "end": 382.688,
+     "estimated": false
+    },
+    {
+     "text": "মুখে",
+     "start": 382.688,
+     "end": 382.848,
+     "estimated": false
+    },
+    {
+     "text": "পড়লে",
+     "start": 382.848,
+     "end": 383.188,
+     "estimated": false
+    },
+    {
+     "text": "আপনি",
+     "start": 383.526,
+     "end": 383.962,
+     "estimated": false
+    },
+    {
+     "text": "কি",
+     "start": 384.106,
+     "end": 384.226,
+     "estimated": false
+    },
+    {
+     "text": "হাজি",
+     "start": 384.226,
+     "end": 384.447,
+     "estimated": false
+    },
+    {
+     "text": "মতিনের",
+     "start": 384.447,
+     "end": 384.786,
+     "estimated": false
+    },
+    {
+     "text": "শর্ত",
+     "start": 384.786,
+     "end": 385.042,
+     "estimated": false
+    },
+    {
+     "text": "মেনে",
+     "start": 385.106,
+     "end": 385.306,
+     "estimated": false
+    },
+    {
+     "text": "নিতেন,",
+     "start": 385.306,
+     "end": 385.587,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "49094cc7ac03"
+  },
+  {
+   "id": 93,
+   "speech_start": 385.587,
+   "speech_end": 390.741,
+   "start": 385.487,
+   "end": 390.941,
+   "lines": [
+    "নাকি তানভীরের মতো ঝুঁকি নিয়ে সত্যটা সামনে আনতেন? কমেন্টে জানান।"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    79,
+    80
+   ],
+   "words": [
+    {
+     "text": "নাকি",
+     "start": 385.587,
+     "end": 386.627,
+     "estimated": false
+    },
+    {
+     "text": "তানভীরের",
+     "start": 386.627,
+     "end": 387.046,
+     "estimated": false
+    },
+    {
+     "text": "মতো",
+     "start": 387.046,
+     "end": 387.126,
+     "estimated": true
+    },
+    {
+     "text": "ঝুঁকি",
+     "start": 387.126,
+     "end": 387.526,
+     "estimated": false
+    },
+    {
+     "text": "নিয়ে",
+     "start": 387.526,
+     "end": 387.846,
+     "estimated": false
+    },
+    {
+     "text": "সত্যটা",
+     "start": 388.267,
+     "end": 388.627,
+     "estimated": false
+    },
+    {
+     "text": "সামনে",
+     "start": 388.627,
+     "end": 388.866,
+     "estimated": false
+    },
+    {
+     "text": "আনতেন?",
+     "start": 388.866,
+     "end": 389.267,
+     "estimated": false
+    },
+    {
+     "text": "কমেন্টে",
+     "start": 390.034,
+     "end": 390.447,
+     "estimated": true
+    },
+    {
+     "text": "জানান।",
+     "start": 390.447,
+     "end": 390.741,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "2e2afe29d0df"
+  },
+  {
+   "id": 94,
+   "speech_start": 391.246,
+   "speech_end": 394.207,
+   "start": 391.146,
+   "end": 394.027,
+   "lines": [
+    "আর মনমোচনের পরের রোমাঞ্চকর"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    81
+   ],
+   "words": [
+    {
+     "text": "আর",
+     "start": 391.246,
+     "end": 391.986,
+     "estimated": true
+    },
+    {
+     "text": "মনমোচনের",
+     "start": 391.986,
+     "end": 393.247,
+     "estimated": false
+    },
+    {
+     "text": "পরের",
+     "start": 393.247,
+     "end": 393.627,
+     "estimated": false
+    },
+    {
+     "text": "রোমাঞ্চকর",
+     "start": 393.627,
+     "end": 394.207,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "701f92cdaf7c"
+  },
+  {
+   "id": 95,
+   "speech_start": 394.207,
+   "speech_end": 397.187,
+   "start": 394.107,
+   "end": 397.387,
+   "lines": [
+    "গল্পটা মিস করতে না চাইলে চ্যানেলটা সাবস্ক্রাইব করে রাখুন।"
+   ],
+   "mood": "calm",
+   "emphasis": null,
+   "sentence_ids": [
+    81
+   ],
+   "words": [
+    {
+     "text": "গল্পটা",
+     "start": 394.207,
+     "end": 394.627,
+     "estimated": false
+    },
+    {
+     "text": "মিস",
+     "start": 394.627,
+     "end": 394.827,
+     "estimated": false
+    },
+    {
+     "text": "করতে",
+     "start": 394.827,
+     "end": 395.046,
+     "estimated": false
+    },
+    {
+     "text": "না",
+     "start": 395.046,
+     "end": 395.187,
+     "estimated": false
+    },
+    {
+     "text": "চাইলে",
+     "start": 395.187,
+     "end": 395.526,
+     "estimated": false
+    },
+    {
+     "text": "চ্যানেলটা",
+     "start": 395.526,
+     "end": 396.447,
+     "estimated": false
+    },
+    {
+     "text": "সাবস্ক্রাইব",
+     "start": 396.447,
+     "end": 396.779,
+     "estimated": false
+    },
+    {
+     "text": "করে",
+     "start": 396.827,
+     "end": 396.986,
+     "estimated": false
+    },
+    {
+     "text": "রাখুন।",
+     "start": 396.986,
+     "end": 397.187,
+     "estimated": false
+    }
+   ],
+   "bottom_gradient": false,
+   "hash": "1c5e50b29290"
+  }
+ ]
+}

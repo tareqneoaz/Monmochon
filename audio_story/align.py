@@ -21,6 +21,7 @@ import difflib
 import json
 import re
 import subprocess
+import unicodedata
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
@@ -38,6 +39,107 @@ LETTER = re.compile(r"[ঀ-৿]")
 
 def norm(text: str) -> str:
     return "".join(LETTER.findall(text))
+
+
+def graphemes(word: str) -> int:
+    """Approximate grapheme-cluster count for Bengali (no `regex` module needed):
+    count characters that start a cluster - not combining marks, not after a virama/ZWJ."""
+    n, prev = 0, ""
+    for ch in word:
+        if unicodedata.category(ch).startswith("M") or ch in "\u200c\u200d" \
+                or prev in ("\u09cd", "\u200d"):
+            prev = ch
+            continue
+        if unicodedata.category(ch)[0] in "LN":
+            n += 1
+        prev = ch
+    return max(n, 1)
+
+
+def speech_map(a: float, b: float, sil, min_len: float = 0.25):
+    """Speech-only time inside [a, b] (pauses removed) and a function that maps a speech-time
+    offset back to clock time, so estimated words never land inside a pause."""
+    gaps = [(max(s0, a), min(s1, b)) for s0, s1 in sil
+            if s1 - s0 >= min_len and s1 > a and s0 < b]
+    segs, t = [], a
+    for g0, g1 in gaps:
+        if g0 > t:
+            segs.append((t, g0))
+        t = max(t, g1)
+    if t < b:
+        segs.append((t, b))
+    # islands of sound shorter than 0.3 s between pauses are breaths, not words
+    segs = [g for g in segs if g[1] - g[0] >= 0.3] or segs
+    if not segs:
+        segs = [(a, b)]
+    total = sum(y - x for x, y in segs)
+
+    def at(off: float) -> float:
+        for x, y in segs:
+            if off <= y - x:
+                return x + off
+            off -= y - x
+        return segs[-1][1]
+    return total, at
+
+
+def word_timings(text: str, letter_idx: list[int], s2w, w_t0, w_t1,
+                 t_start: float, t_end: float, sil=()) -> list[dict]:
+    """Words of one sentence with start/end. Measured where Whisper heard at least half of
+    the word's letters, else spread by grapheme count between measured neighbours."""
+    words, k = [], 0
+    for tok in text.split():
+        nl = len(norm(tok))
+        idx = letter_idx[k:k + nl]
+        k += nl
+        hit = [s2w[i] for i in idx if s2w[i] is not None]
+        w = {"text": tok, "graphemes": graphemes(norm(tok) or tok)}
+        if nl and len(hit) >= max(1, nl / 2):
+            w["start"], w["end"], w["estimated"] = w_t0[min(hit)], w_t1[max(hit)], False
+        else:
+            w["start"] = w["end"] = None
+            w["estimated"] = True
+        words.append(w)
+    # measured words must be monotonic and inside the sentence; demote outliers
+    last = t_start
+    for w in words:
+        if w["start"] is None:
+            continue
+        if w["start"] < last - 0.05 or w["end"] > t_end + 0.3 or w["start"] > t_end:
+            w["start"] = w["end"] = None
+            w["estimated"] = True
+            continue
+        w["start"] = max(w["start"], last, t_start)
+        w["end"] = min(max(w["end"], w["start"] + 0.08), t_end)
+        last = w["end"]
+    # fill unmeasured runs between anchors in proportion to grapheme count
+    i = 0
+    while i < len(words):
+        if words[i]["start"] is not None:
+            i += 1
+            continue
+        j = i
+        while j < len(words) and words[j]["start"] is None:
+            j += 1
+        a = words[i - 1]["end"] if i > 0 else t_start
+        b = words[j]["start"] if j < len(words) else t_end
+        b = max(b, a + 0.05 * (j - i))
+        total = sum(words[x]["graphemes"] for x in range(i, j))
+        speech, at = speech_map(a, b, sil)
+        off = 0.0
+        for x in range(i, j):
+            d = speech * words[x]["graphemes"] / total
+            words[x]["start"], words[x]["end"] = at(off + 1e-4), at(off + d)
+            off += d
+        i = j
+    for x, y in zip(words, words[1:]):  # final guard: strictly forward in time
+        if y["start"] < x["end"]:
+            y["start"] = x["end"]
+            y["end"] = min(max(y["end"], y["start"] + 0.03), max(t_end, y["start"] + 0.03))
+    for w in words:
+        w["start"], w["end"] = round(w["start"], 3), round(w["end"], 3)
+        del w["graphemes"]
+    return words
 
 
 def find_script() -> Path:
@@ -217,10 +319,16 @@ def main() -> None:
         f += [x for x in dict.fromkeys(flags[i]) if x not in f]
         if ends[i] <= starts[i]:
             f.append("bad_span")
+        idx = [k for k, o in enumerate(owner) if o == i]
+        words = word_timings(s["text"], idx, s2w, w_t0, w_t1, starts[i], ends[i], sil)
+        for wi, fix in overrides.get(str(i + 1), {}).get("words", {}).items():
+            w = words[int(wi)]
+            w.update({k: fix[k] for k in ("start", "end") if k in fix})
+            w["estimated"], w["manual"] = False, True
         out.append({"id": i + 1, "paragraph": s["paragraph"], "text": s["text"],
                     "start": round(starts[i], 2), "end": round(ends[i], 2),
                     "text_match": info[i]["match"], "mean_word_prob": info[i]["prob"],
-                    "flags": f})
+                    "flags": f, "words": words})
 
     doc = {"source_script": script_path.name, "voice": voice.name,
            "duration": round(duration, 2), "whisper_model": raw["model"],
@@ -232,6 +340,8 @@ def main() -> None:
                "drift": f"boundary snapped more than {DRIFT_WARN}s from its estimate",
                "bad_span": "end <= start; needs manual fix",
                "manual": "set by hand in alignment_overrides.json"},
+           "words_note": "words[].estimated=false: measured from Whisper word timing; "
+                         "true: spread by grapheme count between measured neighbours",
            "sentences": out}
     (BASE / "transcript.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1),
                                           encoding="utf-8")

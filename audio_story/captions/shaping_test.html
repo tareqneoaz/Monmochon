@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css">
+<style>
+ html,body{margin:0;background:#07090D;color:#F1EBDD}
+ body{font-family:"HindSiliguriLocal";font-synthesis:none;font-kerning:normal;
+  text-rendering:geometricPrecision;letter-spacing:normal;padding:28px 40px;width:1840px}
+ .row{font-size:52px;line-height:1.5;margin:6px 0;white-space:nowrap}
+ .lab{font:16px monospace;color:#5B7896}
+</style></head><body>
+<div class="lab">weight 400</div><div class="row" style="font-weight:400" id="r400"></div>
+<div class="lab">weight 500</div><div class="row" style="font-weight:500" id="r500"></div>
+<div class="lab">weight 600</div><div class="row" style="font-weight:600" id="r600"></div>
+<div class="lab">sentence sample (500)</div>
+<div class="row" style="font-weight:500">“আসল কাগজগুলো এখন ইউএনও আর ওসি সাহেবের টেবিলে।” ঝড়-বৃষ্টির মধ্যেই, ষাটোর্ধ্ব, ক্ষেপে, র‍্যাব</div>
+<div class="lab">note: the dotted circles appear only on standalone ঁ ং ঃ typed without a base letter (expected HarfBuzz behaviour); in words they attach correctly</div>
+<script>
+ const s="ক্ষ জ্ঞ স্ত ন্দ ত্র শ্র র‍্য প্র ক্য ঁ চাঁদ ং রং ঃ দুঃখ ড় ঢ় য় কি কী কু কূ কৃ";
+ for(const w of [400,500,600]) document.getElementById('r'+w).textContent=s;
+</script></body></html>

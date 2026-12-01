@@ -1,0 +1,100 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css">
+<style>
+  :root { --size: 48px; --bone: #F1EBDD; }
+  html, body { margin: 0; width: 1920px; height: 303px; background: transparent; overflow: hidden; }
+  /* the strip is the lowest 303 px of the 1920x1080 frame (y = 777..1080) */
+  #grad { position: absolute; left: 0; right: 0; bottom: 0; height: 238px; opacity: 0;
+          background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.40) 100%); }
+  #block { position: absolute; left: 230px; right: 230px; bottom: 97px; text-align: center;
+           font-family: "HindSiliguriLocal"; font-weight: 500; font-size: var(--size);
+           line-height: 1.5; color: var(--bone); letter-spacing: normal;
+           font-synthesis: none; font-kerning: normal; text-rendering: geometricPrecision;
+           text-shadow: 0 2px 14px rgba(0,0,0,0.65); opacity: 0; will-change: transform, opacity, filter; }
+  #block.tension { text-shadow: 0 2px 16px rgba(0,0,0,0.80); }
+  #block.whisper { font-weight: 400; }
+  .line { display: block; white-space: nowrap; }
+  .w { display: inline-block; }       /* cascade unit (opacity only: layout never moves) */
+  .em { font-weight: 600; }           /* emphasis is 600 from the first frame */
+</style></head>
+<body><div id="grad"></div><div id="block"></div>
+<script>
+// Build one caption and return a description of its animation timeline (ms).
+window.setupCaption = (cap, opts) => {
+  const M = {
+    calm:    { ent: 220, drift: 8, blur: 4, casc: 50, exit: 200, op: 1 },
+    tension: { ent: 140, drift: 4, blur: 0, casc: 30, exit: 140, op: 1 },
+    whisper: { ent: 320, drift: 8, blur: 6, casc: 70, exit: 300, op: 0.85 },
+    reveal:  { ent: 400, drift: 0, blur: 0, casc: 0,  exit: 300, op: 1 },
+    release: { ent: 300, drift: 6, blur: 0, casc: 60, exit: 300, op: 1 },
+  }[cap.mood];
+  document.documentElement.style.setProperty('--size', (opts.size || 48) + 'px');
+  const block = document.getElementById('block');
+  block.className = cap.mood;
+  block.innerHTML = '';
+  const EASE_OUT = 'cubic-bezier(0.22, 0.61, 0.36, 1)', EASE_IN = 'cubic-bezier(0.55, 0, 1, 0.45)';
+  // word spans, line by line; global word index matches cap.words
+  let wi = 0; const spans = [];
+  for (const line of cap.lines) {
+    const ld = document.createElement('span'); ld.className = 'line';
+    line.split(' ').forEach((tok, k) => {
+      if (k) ld.appendChild(document.createTextNode(' '));
+      const s = document.createElement('span'); s.className = 'w'; s.textContent = tok;
+      if (cap.emphasis && cap.emphasis.word_index === wi) {
+        const inner = document.createElement('span'); inner.className = 'em'; inner.textContent = tok;
+        s.textContent = ''; s.appendChild(inner); s.dataset.em = '1';
+      }
+      ld.appendChild(s); spans.push(s); wi++;
+    });
+    block.appendChild(ld);
+  }
+  const anims = [];
+  const total = (cap.end - cap.start) * 1000;
+  // exit begins when the last word ends, but always fits inside the clip (offsets monotonic)
+  const exitDur = Math.min(M.exit, Math.max(80, total * 0.25));
+  const exitAt = Math.min(Math.max((cap.speech_end - cap.start) * 1000, M.ent + 120), total - exitDur);
+  // block: entrance (fade, drift, blur) then exit (fade, small further drift up)
+  const k = [
+    { offset: 0, opacity: 0, transform: `translateY(${M.drift}px)`, filter: `blur(${M.blur}px)`, easing: EASE_OUT },
+    { offset: M.ent / total, opacity: M.op, transform: 'translateY(0px)', filter: 'blur(0px)' },
+    { offset: exitAt / total, opacity: M.op, transform: 'translateY(0px)', filter: 'blur(0px)', easing: EASE_IN },
+    { offset: Math.min(1, (exitAt + exitDur) / total), opacity: 0, transform: 'translateY(-4px)', filter: 'blur(0px)' },
+  ];
+  if (k[3].offset < 1) k.push({ offset: 1, opacity: 0, transform: 'translateY(-4px)', filter: 'blur(0px)' });
+  anims.push(block.animate(k, { duration: total, fill: 'both' }));
+  // cascade: word groups so the whole cascade ends within 450 ms
+  let groups = 1;
+  if (M.casc > 0) groups = Math.max(1, Math.min(spans.length, Math.floor((450 - M.ent) / M.casc) + 1));
+  const per = Math.ceil(spans.length / groups);
+  let cascadeEnd = M.ent;
+  spans.forEach((s, i) => {
+    const g = Math.floor(i / per), delay = g * M.casc;
+    cascadeEnd = Math.max(cascadeEnd, delay + M.ent);
+    anims.push(s.animate([{ opacity: 0, easing: EASE_OUT }, { opacity: 1 }],
+                         { duration: M.ent, delay, fill: 'both' }));
+  });
+  // emphasis: only colour/opacity eases in (250 ms) when the narrator says the word
+  let emWin = null;
+  const emSpan = spans.find(s => s.dataset.em);
+  if (emSpan) {
+    const inner = emSpan.firstChild;
+    const at = Math.max(cascadeEnd, (cap.emphasis.start - cap.start) * 1000);
+    const from = cap.emphasis.accent ? { color: '#F1EBDD' } : { opacity: 0.78 };
+    const to = cap.emphasis.accent ? { color: opts.accent || '#F3C98A' } : { opacity: 1 };
+    anims.push(inner.animate([{ ...from, easing: 'ease-in-out' }, to], { duration: 250, delay: at, fill: 'both' }));
+    emWin = [at, at + 250];
+  }
+  // bottom gradient follows the caption envelope
+  const grad = document.getElementById('grad');
+  if (cap.bottom_gradient) {
+    anims.push(grad.animate([
+      { offset: 0, opacity: 0 }, { offset: M.ent / total, opacity: 1 },
+      { offset: exitAt / total, opacity: 1 }, { offset: Math.min(1, (exitAt + exitDur) / total), opacity: 0 },
+      { offset: 1, opacity: 0 }], { duration: total, fill: 'both' }));
+  } else grad.style.opacity = 0;
+  anims.forEach(a => a.pause());
+  window.__anims = anims;
+  return { total, cascadeEnd, exitAt, emWin };
+};
+window.seek = (ms) => { for (const a of window.__anims) a.currentTime = ms; };
+</script></body></html>

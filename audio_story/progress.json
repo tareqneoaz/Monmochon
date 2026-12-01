@@ -1,0 +1,45 @@
+{
+ "project": "Bengali audio story video (silhouette noir)",
+ "inputs": {
+  "script": "script.txt (copy of the user's story upload, read-only)",
+  "audio": "voice.wav (story_final.wav does not exist yet: the audio mix is paused at cue-sheet approval)",
+  "transcript": "transcript.json (reused; word timings added)"
+ },
+ "current_step": "STEP 4 - style test: WAITING FOR USER APPROVAL",
+ "approved_steps": [],
+ "steps": {
+  "0_setup": "done",
+  "1_style_bible": "done (v1, pending approval with the style test)",
+  "2_caption_system": "done: captions.json (94 captions), srt, renderer, shaping test passed; full clip render after shot-list approval (moods may be aligned to shots)",
+  "3_asset_library": "done: 34 character SVGs (5 characters), 27 object/set SVGs, procedural fog/motes/grain; silhouette test passed",
+  "4_style_test": "rendered: build/style_test/ (contact sheet, 6 s clip) - STOP",
+  "5_shot_list": "todo (STOP for approval)",
+  "6_render_layers": "todo",
+  "7_self_review": "todo",
+  "8_test_render": "todo (STOP for watching)",
+  "9_full_render": "todo",
+  "10_revisions": "todo"
+ },
+ "environment": {
+  "ffmpeg": "6.1.1",
+  "python": "3.13 in audio_story/.venv (numpy, opencv-python-headless, pillow installed with user OK)",
+  "chromium": "Node Playwright 1.63 with preinstalled Chromium (no Python playwright)",
+  "free_disk_gb_at_setup": 57
+ },
+ "open_flags": [
+  "Audio mix (story_final.wav) not made yet; video uses voice.wav. Swap in story_final.wav later; the timeline is identical.",
+  "transcript.json: 15 sentences flagged (low_confidence/estimated); 152 of 878 words have estimated timing.",
+  "Script has no explicit title; title card sample uses a suggested title.",
+  "Mood rule: 3 moods within 10 captions at #41-51 (calm/tension/whisper) and #66-75 (reveal/tension/release) - kept because the story beats demand it",
+  "Caption reading speed > 13 gr/s: #30 (15.5, subscribe line is spoken fast), #38 (13.3), #51 (13.0)",
+  "Hand fix in alignment_overrides.json: sentence 64/65 boundary and word 'নদীর' timing"
+ ],
+ "self_review_flags": [],
+ "decisions": {
+  "caption_size_px": "52 (chosen over 48 in the comparison; pending approval)",
+  "caption_pause_rule": "captions leave the screen at pauses >= 0.9 s and at every sentence break; shorter dramatic beats do not split",
+  "caption_end": "exit fade starts when the last word ends",
+  "composition_rule": "key scene content stays above frame y ~780; the caption band is bare floor/dark",
+  "title_card": "script has no title; sample uses suggested 'লাল খাতা' - user decides"
+ }
+}

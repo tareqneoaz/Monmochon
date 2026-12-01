@@ -1,7 +1,24 @@
 {
  "_note": "Hand fixes applied after automatic alignment. Each entry says why.",
  "sentences": {
-  "64": {"end": 304.38, "why": "Whisper's last heard word of #64 (dhuke) ends 304.01; pause 304.38-305.19 is the sentence break"},
-  "65": {"start": 305.19, "why": "same pause; Whisper did not hear the first half of #65"}
+  "64": {
+   "end": 304.38,
+   "why": "Whisper's last heard word of #64 (dhuke) ends 304.01; pause 304.38-305.19 is the sentence break"
+  },
+  "65": {
+   "start": 305.19,
+   "why": "same pause; Whisper did not hear the first half of #65",
+   "words": {
+    "7": {
+     "start": 311.07,
+     "end": 311.33,
+     "why": "Whisper heard 'nodir ghater' as one token after the 310.56-311.07 pause"
+    },
+    "8": {
+     "start": 311.35,
+     "end": 311.63
+    }
+   }
+  }
  }
 }
