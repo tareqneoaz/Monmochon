@@ -26,7 +26,7 @@
   "7_self_review": "done: review_report.md, contact_sheet.jpg; shot 41 flagged",
   "8_test_render": "approved (user: go); shot 41 accepted as is",
   "9_full_render": "done: final/story_1080p.mp4 (2.9 GB), story_1080p_nocaptions.mp4 (3.1 GB), captions.srt, thumbnail_1/2.jpg, video_report.json, credits.txt; build/captionless.mkv kept (12.5 GB) for fast caption-only revisions",
-  "10_revisions": "todo"
+  "10_revisions": "rev 1 done: shot 52 windows moved above the caption band (frames 11385-11926 patched, both finals re-encoded and verified)"
  },
  "environment": {
   "ffmpeg": "6.1.1",
@@ -43,8 +43,7 @@
   "Hand fix in alignment_overrides.json: sentence 64/65 boundary and word 'নদীর' timing"
  ],
  "self_review_flags": [
-  "41: backlit rim reads as an outline (accepted by user)",
-  "52: lit town windows sit in the caption band behind the last captions (found after the full render; fix offered)"
+  "41: backlit rim reads as an outline (accepted by user)"
  ],
  "decisions": {
   "caption_size_px": "52 (approved)",

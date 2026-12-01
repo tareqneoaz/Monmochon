@@ -6,7 +6,7 @@
   "video_s": 397.533333,
   "audio_s": 397.53,
   "av_diff_ms": 3.3,
-  "size_mb": 2905.0,
+  "size_mb": 2903.7,
   "color": "bt709"
  },
  "story_1080p_nocaptions.mp4": {
@@ -15,8 +15,8 @@
   "video_s": 397.533333,
   "audio_s": 397.53,
   "av_diff_ms": 3.3,
-  "size_mb": 3059.7,
+  "size_mb": 3057.1,
   "color": "bt709"
  },
- "render_time_s": 7061
+ "render_time_s": 5564
 }
