@@ -8,3 +8,4 @@ assets/_raster/
 captions/clips/
 captions/frames/
 captions/png/
+sounds/generated/*.wav

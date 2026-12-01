@@ -1,0 +1,32 @@
+{
+ "_note": "Per cue: 'a'/'b' = sounds/generated/<sound>_<variant>.wav; {\"file\": \"path\"} = any file; null = silent. A file named sounds/library/<cue_id>.wav always wins.",
+ "version": 1,
+ "selections": {
+  "A01_storm_shop": "a",
+  "A02_quarters_night": "a",
+  "A03_old_shop": "a",
+  "A04_morning_shop": "a",
+  "A05_bank_office": "a",
+  "A06_quarters_day": "a",
+  "A07a_storm_shop_9pm": "a",
+  "A07b_storm_shop_after_reveal": "a",
+  "A08_rain_easing": "a",
+  "A09_bazaar_street_day": null,
+  "A10_veranda_dusk": "a",
+  "X01_thunder_far": "a",
+  "X02_thunder_9pm": "b",
+  "X03_tin_door_shut": null,
+  "X04_lock_smash": null,
+  "X05_page_flip": null,
+  "X06_police_siren": null,
+  "X07_shelf_crash": null,
+  "X08_tin_door_burst": null,
+  "M01_cold_open_drone": "a",
+  "M02_unease_pulse": "a",
+  "M03_grave_pad": "a",
+  "M04_menace_drone": "a",
+  "M05_standoff_build": "a",
+  "M06_resolution_warm": "a",
+  "M07_tender_dusk": "a"
+ }
+}

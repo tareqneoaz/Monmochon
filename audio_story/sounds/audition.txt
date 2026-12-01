@@ -1,0 +1,18 @@
+Audition of every synthesized sound (variant a; thunder a+b), in order:
+0:00.0  storm_rain_a     Storm on the tin roof (0:00-0:39, 3:25-5:05)
+0:11.0  night_powercut_a Night, power cut (0:39-1:07)
+0:22.0  shop_roomtone_a  Old shop room tone (1:07-2:00)
+0:33.0  morning_air_a    Morning outside the shop (2:08-2:19)
+0:44.0  fan_bank_a       Bank office ceiling fan (2:19-2:52)
+0:55.0  fan_home_a       Home ceiling fan (2:52-3:25)
+1:06.0  rain_easing_a    Rain easing, drips (5:05-5:17)
+1:17.0  dusk_veranda_a   Veranda at dusk (5:51-6:20)
+1:28.0  thunder_a        Distant thunder (0:07)
+1:35.0  thunder_b        Distant thunder, variant b (3:27)
+1:42.0  M01_a            Music: cold-open drone
+1:53.0  M02_a            Music: unease pulse
+2:04.0  M03_a            Music: grave pad
+2:15.0  M04_a            Music: menace drone
+2:26.0  M05_a            Music: standoff build
+2:37.0  M06_a            Music: warm resolution
+2:48.0  M07_a            Music: tender dusk

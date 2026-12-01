@@ -1,0 +1,21 @@
+{
+ "A01_storm_shop": "storm_rain",
+ "A07a_storm_shop_9pm": "storm_rain",
+ "A07b_storm_shop_after_reveal": "storm_rain",
+ "A02_quarters_night": "night_powercut",
+ "A03_old_shop": "shop_roomtone",
+ "A04_morning_shop": "morning_air",
+ "A05_bank_office": "fan_bank",
+ "A06_quarters_day": "fan_home",
+ "A08_rain_easing": "rain_easing",
+ "A10_veranda_dusk": "dusk_veranda",
+ "X01_thunder_far": "thunder",
+ "X02_thunder_9pm": "thunder",
+ "M01_cold_open_drone": "M01",
+ "M02_unease_pulse": "M02",
+ "M03_grave_pad": "M03",
+ "M04_menace_drone": "M04",
+ "M05_standoff_build": "M05",
+ "M06_resolution_warm": "M06",
+ "M07_tender_dusk": "M07"
+}

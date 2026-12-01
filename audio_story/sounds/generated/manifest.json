@@ -1,0 +1,322 @@
+{
+ "storm_rain_a.wav": {
+  "key": "storm_rain",
+  "variant": "a",
+  "seconds": 40.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -10.3,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "storm_rain_b.wav": {
+  "key": "storm_rain",
+  "variant": "b",
+  "seconds": 40.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -11.8,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "night_powercut_a.wav": {
+  "key": "night_powercut",
+  "variant": "a",
+  "seconds": 60.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -5.7,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "night_powercut_b.wav": {
+  "key": "night_powercut",
+  "variant": "b",
+  "seconds": 60.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -6.3,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "shop_roomtone_a.wav": {
+  "key": "shop_roomtone",
+  "variant": "a",
+  "seconds": 40.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -7.9,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "shop_roomtone_b.wav": {
+  "key": "shop_roomtone",
+  "variant": "b",
+  "seconds": 40.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -8.1,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "morning_air_a.wav": {
+  "key": "morning_air",
+  "variant": "a",
+  "seconds": 30.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -8.5,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "morning_air_b.wav": {
+  "key": "morning_air",
+  "variant": "b",
+  "seconds": 30.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -9.5,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "fan_bank_a.wav": {
+  "key": "fan_bank",
+  "variant": "a",
+  "seconds": 30.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -9.5,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "fan_bank_b.wav": {
+  "key": "fan_bank",
+  "variant": "b",
+  "seconds": 30.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -11.0,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "fan_home_a.wav": {
+  "key": "fan_home",
+  "variant": "a",
+  "seconds": 30.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -10.2,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "fan_home_b.wav": {
+  "key": "fan_home",
+  "variant": "b",
+  "seconds": 30.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -11.0,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "rain_easing_a.wav": {
+  "key": "rain_easing",
+  "variant": "a",
+  "seconds": 30.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -9.3,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "rain_easing_b.wav": {
+  "key": "rain_easing",
+  "variant": "b",
+  "seconds": 30.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -8.4,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "dusk_veranda_a.wav": {
+  "key": "dusk_veranda",
+  "variant": "a",
+  "seconds": 45.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -8.7,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "dusk_veranda_b.wav": {
+  "key": "dusk_veranda",
+  "variant": "b",
+  "seconds": 45.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -8.6,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "thunder_a.wav": {
+  "key": "thunder",
+  "variant": "a",
+  "seconds": 6.0,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -6.7,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "thunder_b.wav": {
+  "key": "thunder",
+  "variant": "b",
+  "seconds": 6.0,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -5.0,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "M01_a.wav": {
+  "key": "M01",
+  "variant": "a",
+  "seconds": 16.6,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -11.7,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "M01_b.wav": {
+  "key": "M01",
+  "variant": "b",
+  "seconds": 16.6,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -11.4,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "M02_a.wav": {
+  "key": "M02",
+  "variant": "a",
+  "seconds": 14.0,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -7.3,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "M02_b.wav": {
+  "key": "M02",
+  "variant": "b",
+  "seconds": 14.0,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -11.9,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "M03_a.wav": {
+  "key": "M03",
+  "variant": "a",
+  "seconds": 22.9,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -11.7,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "M03_b.wav": {
+  "key": "M03",
+  "variant": "b",
+  "seconds": 22.9,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -11.5,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "M04_a.wav": {
+  "key": "M04",
+  "variant": "a",
+  "seconds": 16.3,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -9.2,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "M04_b.wav": {
+  "key": "M04",
+  "variant": "b",
+  "seconds": 16.3,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -12.1,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "M05_a.wav": {
+  "key": "M05",
+  "variant": "a",
+  "seconds": 38.6,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -11.0,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "M05_b.wav": {
+  "key": "M05",
+  "variant": "b",
+  "seconds": 38.6,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -8.7,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "M06_a.wav": {
+  "key": "M06",
+  "variant": "a",
+  "seconds": 34.3,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -11.8,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "M06_b.wav": {
+  "key": "M06",
+  "variant": "b",
+  "seconds": 34.3,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -11.5,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "M07_a.wav": {
+  "key": "M07",
+  "variant": "a",
+  "seconds": 46.5,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -10.8,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "M07_b.wav": {
+  "key": "M07",
+  "variant": "b",
+  "seconds": 46.5,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -11.2,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ }
+}
