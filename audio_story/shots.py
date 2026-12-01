@@ -1119,16 +1119,23 @@ def s51():
 @recipe(52)
 def s52():
     st = Stage((0.03, 0.03, 0.04))
-    glow = (1133, 820)
+    glow = (1133, 600)
     st.light("sun", glow, np.array([0.9, 0.55, 0.35]), 0.9, 900, key=True)
     st.layer("sky", "far", shade_=False)
-    st.sky("sky", (0.04, 0.05, 0.09), (0.18, 0.16, 0.22), (0.62, 0.38, 0.26), horizon=860, sun=None)
+    st.sky("sky", (0.04, 0.05, 0.09), (0.18, 0.16, 0.22), (0.62, 0.38, 0.26), horizon=640, sun=None)
     st.layer("roofs", "mid", shade_=False, rims=rims(glow, np.array([0.9, 0.55, 0.35]), 2, 0.8, 1400))
-    over(st.get("roofs"), cv2.resize(load_asset("rooftops", 560), (LW, 560)), 0, 700, tint=NIGHT_INK)
+    over(st.get("roofs"), cv2.resize(load_asset("rooftops", 560), (LW, 560)), 0, 440, tint=NIGHT_INK)
+    st.poly("roofs", [(0, 990), (LW, 990), (LW, LH), (0, LH)], NIGHT_INK)        # town mass fills the band
     rng = np.random.default_rng(52)
-    for _ in range(14):
-        x, y = rng.uniform(250, 2000), rng.uniform(900, 1100)
-        st.emit_poly("roofs", [(x, y), (x + 16, y), (x + 16, y + 20), (x, y + 20)], BULB * 0.8)
+    roofs_a = st.get("roofs")[..., 3]
+    placed = 0
+    for _ in range(400):                       # lit windows: inside solid roof, above the caption band
+        x, y = rng.uniform(300, 1960), rng.uniform(640, 840)
+        if all(roofs_a[int(yy), int(xx)] > 0.95 for xx, yy in ((x, y), (x + 16, y), (x, y + 20), (x + 16, y + 20))):
+            st.emit_poly("roofs", [(x, y), (x + 16, y), (x + 16, y + 20), (x, y + 20)], BULB * 0.8)
+            placed += 1
+            if placed == 10:
+                break
     st.set_fog(0.08)
     st.focus = (1133, 640)
     return st.build()

@@ -3,6 +3,8 @@
   python build_video.py --range 230 320     test render (captions + audio) -> build/test_render_230-320.mp4
   python build_video.py                     full render -> final/story_1080p.mp4, story_1080p_nocaptions.mp4,
                                             captions.srt, thumbnails, video_report.json
+  python build_video.py --patch-from 379.5  revision: re-render only frames from that time, splice them into
+                                            build/captionless.mkv (all-intra FFV1, frame-exact), then re-encode
 
 Pipeline: shots (layers/NN) -> per-chunk FFV1 segments rendered in parallel (transitions, fades,
 grain, vignette applied; no captions) -> one lossless intermediate (build/captionless.mkv)
@@ -102,6 +104,7 @@ def render_chunk(args):
 
 def render_captionless(f0, f1, total, jobs, ss, out):
     seg_dir = ROOT / "build" / "segments"
+    jobs = min(jobs, max(1, (f1 - f0) // 60))
     shutil.rmtree(seg_dir, ignore_errors=True)
     seg_dir.mkdir(parents=True)
     n = max(jobs * 3, (f1 - f0) // 300)
@@ -197,6 +200,7 @@ def main():
     ap.add_argument("--range", nargs=2, type=float)
     ap.add_argument("-j", type=int, default=4)
     ap.add_argument("--ss", type=int, default=1)
+    ap.add_argument("--patch-from", type=float)
     a = ap.parse_args()
     t0 = time.time()
     audio = audio_path()
@@ -206,7 +210,22 @@ def main():
     shots = load_shots()
     inter = ROOT / "build" / ("captionless.mkv" if not a.range else f"captionless_{f0}_{f1}.mkv")
     print(f"audio {audio.name} {total:.3f}s, frames {f0}-{f1}")
-    render_captionless(f0, f1, total, a.j, a.ss, inter)
+    if a.patch_from is not None and not a.range:
+        n0 = int(round(a.patch_from * FPS))
+        part1, part2 = ROOT / "build" / "patch_part1.mkv", ROOT / "build" / "patch_part2.mkv"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(inter), "-map", "0:v", "-frames:v", str(n0), "-c", "copy", str(part1)], check=True)
+        render_captionless(n0, f1, total, a.j, a.ss, part2)
+        lst = ROOT / "build" / "patch_list.txt"
+        lst.write_text(f"file '{part1}'\nfile '{part2}'\n")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(inter)], check=True)
+        for f in (part1, part2, lst):
+            f.unlink()
+        n = int(subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries",
+                                "stream=nb_read_packets", "-of", "csv=p=0", str(inter)], capture_output=True, text=True).stdout)
+        assert n == f1, f"patched intermediate has {n} frames, expected {f1}"
+        print(f"patched frames {n0}-{f1} into {inter.name} ({n} frames)")
+    else:
+        render_captionless(f0, f1, total, a.j, a.ss, inter)
     t_render = time.time() - t0
     capdoc = caplib.load_captions()
     caps = capdoc["captions"]
