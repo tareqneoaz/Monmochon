@@ -1,0 +1,32 @@
+CREDITS - tools, fonts and sources used to make this video
+
+Story, voice and script
+  Script and voice recording: provided by the channel owner (মনমোচন).
+
+Fonts
+  Hind Siliguri (Regular 400, Medium 500, SemiBold 600) - Indian Type Foundry
+  SIL Open Font License 1.1; bundled in fonts/ with fonts/OFL.txt
+
+Visuals
+  All images are made with code for this project: SVG silhouettes and objects (assets/),
+  procedural light, fog, dust, rain and grain (noir.py, shots.py). No stock images, no AI
+  image generators, no third-party artwork.
+
+Sound
+  See licenses.txt. Every background sound, music bed and thunder is synthesized for this
+  project (own work). Action effects still to add are listed in needs_real_sound.md; their
+  author, URL and license will be added to licenses.txt when they are used.
+
+Software (all free / open source)
+  FFmpeg (decoding, encoding, filters)          LGPL 2.1+ / GPL 2+ (this build includes x264, GPL 2+)
+  x264 (H.264 encoder, via FFmpeg)              GPL 2+
+  LAME (MP3 encoder, via FFmpeg)                LGPL 2
+  Python 3.13                                   PSF License
+  NumPy                                         BSD 3-Clause
+  SciPy                                         BSD 3-Clause
+  OpenCV (opencv-python-headless)               Apache 2.0
+  Pillow                                        MIT-CMU (HPND)
+  faster-whisper / CTranslate2                  MIT
+  Whisper large-v3 model weights (OpenAI; Systran CTranslate2 conversion)   MIT
+  Playwright                                    Apache 2.0
+  Chromium (headless, text and SVG rendering)   BSD 3-Clause and others
