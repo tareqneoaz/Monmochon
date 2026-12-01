@@ -1,6 +1,6 @@
 # Style bible: silhouette noir
 
-Version 1 (pending approval at the style test).
+Version 2: approved at the style test (Dec 1). Approved additions are in section 10.
 
 ## 1. Look
 - Deep near-black frames. **One motivated light source per shot** (bare bulb, hurricane
@@ -104,3 +104,12 @@ Faces or facial features · text inside scenes (signs, labels, legible documents
 watermarks · phones, laptops, modern cars or other modern clutter · explicit violence,
 injury or blood (implied only, through shadow, a fallen shelf, or dust) · religious symbols
 the script does not mention · bloom, glow or lens flares.
+
+## 10. Approved at the style test
+- **Captions:** 52 px, Hind Siliguri, Bone `#F1EBDD`. 52 was chosen over 48: 48 looked thin against the dark frames.
+- **Caption band rule:** key scene content (feet, hands, objects, horizon detail) stays above frame
+  y ≈ 780. The lowest ~28% of every frame is bare floor, darkness or sky. The bottom gradient appears
+  only where the luminance check says the band is bright.
+- **Title card:** not used, since none was chosen; the sample is kept in `build/style_test/`.
+- **Near layer:** shaded too, so it always stays the darkest element. Fog sits behind the near layer.
+- **Rim light:** soft (wide and faint). It must never read as an outline stroke.

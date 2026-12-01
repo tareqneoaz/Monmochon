@@ -1,0 +1,1983 @@
+{
+ "fps": 30,
+ "frame": [
+  1920,
+  1080
+ ],
+ "audio": "final/story_final.wav",
+ "shots": [
+  {
+   "id": 1,
+   "start": 0.0,
+   "end": 7.455,
+   "duration": 7.46,
+   "sentence_ids": [
+    1
+   ],
+   "script_text": "বাইরে মুষলধারে বৃষ্টি, আর শীতলগঞ্জ বাজারের অন্ধকার গলির ভেতর করিম চাচার ছোট দোকানটায় আমি কোণঠাসা।",
+   "location": "shop_night",
+   "shot_type": "close-up",
+   "characters_present": [
+    "tanvir (hands)"
+   ],
+   "assets_used": [
+    "hands_clutch_ledger",
+    "tin_door",
+    "matin/henchmen shadows"
+   ],
+   "light_source": "bare bulb, off-frame upper left",
+   "light_mood": "tense, cold edges, strong vignette",
+   "fog": "low",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 105
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    1,
+    2
+   ],
+   "motif": "ledger: clutched, locked, glinting",
+   "description": "HOOK. Hands crush the red ledger to a chest; behind, three long shadows on the tin door, one with a rod.",
+   "reason": "Raises the question at once: what's in the ledger, and who is outside?"
+  },
+  {
+   "id": 2,
+   "start": 7.455,
+   "end": 17.315,
+   "duration": 9.86,
+   "sentence_ids": [
+    2,
+    3
+   ],
+   "script_text": "বুকের সাথে আঁকড়ে ধরে আছি পিতলের তালা লাগানো একটা লাল খাতা। টিনের দরজা আগলে দাঁড়িয়ে আছে বাজারের প্রভাবশালী হাজি মতিন আর তার দুই সাগরেদ।",
+   "location": "shop_night",
+   "shot_type": "wide",
+   "characters_present": [
+    "tanvir",
+    "matin",
+    "henchman x2"
+   ],
+   "assets_used": [
+    "tin_door",
+    "shelf_jars",
+    "chair_wood",
+    "bulb_wire"
+   ],
+   "light_source": "low bare bulb between them",
+   "light_mood": "tense; the door glows cool at its gap",
+   "fog": "medium",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    3,
+    4
+   ],
+   "motif": "door: shut, shadows pressing in; chair: empty under the bulb",
+   "description": "Establishing: Tanvir from behind at the right; the three men silhouetted against the tin door; the empty chair under the bulb.",
+   "reason": "Lays out the trap and who holds the exit."
+  },
+  {
+   "id": 3,
+   "start": 17.315,
+   "end": 27.615,
+   "duration": 10.3,
+   "sentence_ids": [
+    4,
+    5,
+    6
+   ],
+   "script_text": "একজনের হাতে ভারী লোহার রড। মতিন শীতল গলায় বলল, \"ব্যাংকের নতুন অফিসার, ভদ্রভাবে খাতাটা দে। নইলে তোর বউ নিয়ে আর ঢাকায় ফিরতে পারবি না!\"",
+   "location": "shop_night",
+   "shot_type": "close-up",
+   "characters_present": [
+    "matin",
+    "henchman (rod)"
+   ],
+   "assets_used": [
+    "iron rod (near, blurred)",
+    "bulb_wire"
+   ],
+   "light_source": "bulb, side-on",
+   "light_mood": "hard, tight",
+   "fog": "low",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 102,
+    "scale_end": 107
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    5,
+    6,
+    7
+   ],
+   "motif": "",
+   "description": "Low angle on Matin's profile silhouette as he speaks the threat; the rod's straight line blurred in the near foreground.",
+   "reason": "The threat lands on the speaker's shape, not on violence."
+  },
+  {
+   "id": 4,
+   "start": 27.615,
+   "end": 39.395,
+   "duration": 11.78,
+   "sentence_ids": [
+    7,
+    8
+   ],
+   "script_text": "আমি শূন্য কাঠের চেয়ারটার দিকে তাকালাম। মাত্র দুই সপ্তাহ আগে বদলি হয়ে আসা এই শান্ত মফস্বলে আমি কীভাবে এমন মরণফাঁদে আটকা পড়লাম?",
+   "location": "shop_night",
+   "shot_type": "medium",
+   "characters_present": [],
+   "assets_used": [
+    "chair_wood",
+    "floor_planks (loose board)",
+    "bulb_wire",
+    "shelf_jars"
+   ],
+   "light_source": "bulb directly above",
+   "light_mood": "quiet pool of amber",
+   "fog": "low",
+   "particles": "dust (slow)",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 106
+   },
+   "transition_out": "dip to black",
+   "caption_mood": "calm",
+   "caption_ids": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "motif": "chair: EMPTY (the opening question)",
+   "description": "The empty wooden chair alone in the bulb's pool; the loose floorboard beneath it.",
+   "reason": "His question 'how did I get here?' needs stillness; the empty chair says someone is missing."
+  },
+  {
+   "id": 5,
+   "start": 39.395,
+   "end": 46.175,
+   "duration": 6.78,
+   "sentence_ids": [
+    9,
+    10
+   ],
+   "script_text": "শুরুটা ছিল সাধারণ। ঢাকা থেকে বদলি হয়ে শীতলগঞ্জে আসার পর থেকেই আমার স্ত্রী রাইসা অগ্নিশর্মা।",
+   "location": "quarters_night",
+   "shot_type": "medium",
+   "characters_present": [
+    "raisa"
+   ],
+   "assets_used": [
+    "window_grille",
+    "hurricane_lantern"
+   ],
+   "light_source": "hurricane lantern on the sill (load-shedding)",
+   "light_mood": "warm, small, tired",
+   "fog": "low",
+   "particles": "none",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "calm",
+   "caption_ids": [
+    11,
+    12
+   ],
+   "motif": "",
+   "description": "Flashback. Raisa in profile at a grilled window, arms tight, the lantern the only light.",
+   "reason": "Starts the ordinary world: a new town, no power, an unhappy wife."
+  },
+  {
+   "id": 6,
+   "start": 46.175,
+   "end": 51.775,
+   "duration": 5.6,
+   "sentence_ids": [
+    11
+   ],
+   "script_text": "কোয়ার্টারের ছাদ চুঁইয়ে পানি পড়ে, ঘনঘন লোডশেডিং, বাজারে ভালো কিছু মেলে না।",
+   "location": "quarters_night",
+   "shot_type": "detail",
+   "characters_present": [],
+   "assets_used": [
+    "drip from ceiling into a steel bowl",
+    "hurricane_lantern"
+   ],
+   "light_source": "lantern",
+   "light_mood": "warm, wry",
+   "fog": "none",
+   "particles": "drips",
+   "camera_motion": {
+    "type": "static",
+    "scale_start": 100,
+    "scale_end": 102
+   },
+   "transition_out": "cut",
+   "caption_mood": "calm",
+   "caption_ids": [
+    13
+   ],
+   "motif": "",
+   "description": "A drip falls from the ceiling into a steel bowl on the floor, catching the lantern light.",
+   "reason": "One small, wry image for the list of complaints."
+  },
+  {
+   "id": 7,
+   "start": 51.775,
+   "end": 62.72,
+   "duration": 10.95,
+   "sentence_ids": [
+    12,
+    13
+   ],
+   "script_text": "প্রথম রাতেই প্রেশার কুকারের রাবার ছিঁড়ে গেলে রাইসা ঝাঁঝিয়ে উঠল, \"তানভীর, তোমার এই অজপাড়াগাঁয়ে না আছে গ্যাস, না আছে একটা রাবার! কালই আমি আম্মুর বাসায় চলে যাব।\"",
+   "location": "quarters_night",
+   "shot_type": "medium",
+   "characters_present": [
+    "raisa",
+    "tanvir"
+   ],
+   "assets_used": [
+    "hurricane_lantern",
+    "window_grille"
+   ],
+   "light_source": "lantern between them",
+   "light_mood": "warm but sharp",
+   "fog": "low",
+   "particles": "none",
+   "camera_motion": {
+    "type": "pan",
+    "scale_start": 100,
+    "scale_end": 103
+   },
+   "transition_out": "cut",
+   "caption_mood": "calm",
+   "caption_ids": [
+    14,
+    15,
+    16
+   ],
+   "motif": "",
+   "description": "Two-shot: Raisa (facing in) and Tanvir across the room, the lantern between them throwing two shadows on the wall.",
+   "reason": "Her outburst is about distance; the gap between their silhouettes shows it."
+  },
+  {
+   "id": 8,
+   "start": 62.72,
+   "end": 66.995,
+   "duration": 4.28,
+   "sentence_ids": [
+    14
+   ],
+   "script_text": "আমি হেসে বললাম, \"রাগ করো না, কালই জোগাড় করে আনব।\"",
+   "location": "quarters_night",
+   "shot_type": "over-the-shoulder",
+   "characters_present": [
+    "tanvir",
+    "raisa"
+   ],
+   "assets_used": [
+    "window_grille",
+    "hurricane_lantern"
+   ],
+   "light_source": "lantern",
+   "light_mood": "softening",
+   "fog": "low",
+   "particles": "none",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 103
+   },
+   "transition_out": "dip to black",
+   "caption_mood": "calm",
+   "caption_ids": [
+    17
+   ],
+   "motif": "",
+   "description": "Over Tanvir's shoulder (near, soft) toward Raisa at the window; she turns her head a little.",
+   "reason": "His light reply eases the scene before the next day."
+  },
+  {
+   "id": 9,
+   "start": 66.995,
+   "end": 72.65,
+   "duration": 5.66,
+   "sentence_ids": [
+    15
+   ],
+   "script_text": "পরদিন বিকেলে পুরনো বাজারের শেষ মাথায় আবছা আলোর এক অদ্ভুত দোকানে ঢুকলাম।",
+   "location": "bazaar_lane_day",
+   "shot_type": "wide",
+   "characters_present": [
+    "tanvir"
+   ],
+   "assets_used": [
+    "lane_houses",
+    "tin awnings",
+    "electric wires"
+   ],
+   "light_source": "hazy afternoon sky at the lane's end",
+   "light_mood": "dusty, mysterious",
+   "fog": "medium",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 105
+   },
+   "transition_out": "cut",
+   "caption_mood": "calm",
+   "caption_ids": [
+    18
+   ],
+   "motif": "",
+   "description": "The old bazaar lane in afternoon haze; Tanvir small from behind, walking toward a dim doorway at the end.",
+   "reason": "The odd shop is found at the far end of something old."
+  },
+  {
+   "id": 10,
+   "start": 72.65,
+   "end": 80.43,
+   "duration": 7.78,
+   "sentence_ids": [
+    16
+   ],
+   "script_text": "ষাটোর্ধ্ব করিম চাচা ধুলোমাখা তাক থেকে ঠিক সেই কুকারের রাবার আর রাইসার শ্বাসকষ্টের ইনহেলার বের করে দিলেন।",
+   "location": "shop_day",
+   "shot_type": "medium",
+   "characters_present": [
+    "karim",
+    "tanvir"
+   ],
+   "assets_used": [
+    "shelf_jars",
+    "counter",
+    "bulb_wire"
+   ],
+   "light_source": "dusty bulb + doorway daylight",
+   "light_mood": "warm, curious",
+   "fog": "medium",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "pan",
+    "scale_start": 101,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "calm",
+   "caption_ids": [
+    19,
+    20
+   ],
+   "motif": "",
+   "description": "Karim, stooped, reaches up to a dusty shelf; Tanvir waits at the counter.",
+   "reason": "Introduces Karim by his posture and his patient hands."
+  },
+  {
+   "id": 11,
+   "start": 80.43,
+   "end": 90.015,
+   "duration": 9.58,
+   "sentence_ids": [
+    17,
+    18
+   ],
+   "script_text": "অবাক হয়ে বললাম, \"পুরো বাজারে যা নেই, তা এখানে পেলেন কীভাবে?\" উনি হেসে বললেন, \"পুরনো মানুষ তো বাবা, দরকারি জিনিস জমিয়ে রাখি।\"",
+   "location": "shop_day",
+   "shot_type": "wide",
+   "characters_present": [
+    "karim",
+    "tanvir"
+   ],
+   "assets_used": [
+    "chair_wood",
+    "counter",
+    "shelf_jars"
+   ],
+   "light_source": "bulb",
+   "light_mood": "warm",
+   "fog": "low",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 103
+   },
+   "transition_out": "cut",
+   "caption_mood": "calm",
+   "caption_ids": [
+    21,
+    22
+   ],
+   "motif": "chair: OCCUPIED (Karim sits)",
+   "description": "Karim settles into his wooden chair behind the counter, Tanvir across from him.",
+   "reason": "The chair with its owner in it, so its emptiness later hurts."
+  },
+  {
+   "id": 12,
+   "start": 90.015,
+   "end": 94.63,
+   "duration": 4.61,
+   "sentence_ids": [
+    19
+   ],
+   "script_text": "তারপর পিতলের তালা খুলে একটা লাল খাতায় আমার নাম টুকে রাখলেন।",
+   "location": "shop_day",
+   "shot_type": "detail",
+   "characters_present": [
+    "karim (hands)"
+   ],
+   "assets_used": [
+    "ledger (open)",
+    "padlock (open)",
+    "pen"
+   ],
+   "light_source": "bulb",
+   "light_mood": "warm, intimate",
+   "fog": "none",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 106
+   },
+   "transition_out": "cut",
+   "caption_mood": "calm",
+   "caption_ids": [
+    23
+   ],
+   "motif": "ledger: unlocked, opened, a name written",
+   "description": "Old hands open the brass padlock and write in the red ledger (no legible text).",
+   "reason": "First look inside the ledger; it is a record, a promise."
+  },
+  {
+   "id": 13,
+   "start": 94.63,
+   "end": 107.055,
+   "duration": 12.43,
+   "sentence_ids": [
+    20,
+    21,
+    22,
+    23
+   ],
+   "script_text": "কয়েক দিনেই চাচার ওপর আমাদের ভরসা জমে গেল। টাটকা দুধ থেকে নষ্ট ফিউজ, সব ঝামেলার সমাধান ওই দোকান। রাইসার রাগও গলে গেল। এক সন্ধ্যায় ও গরুর মাংস ভুনা করে চাচার জন্য পাঠাল।",
+   "location": "shop_evening",
+   "shot_type": "wide",
+   "characters_present": [
+    "tanvir",
+    "karim"
+   ],
+   "assets_used": [
+    "shop front glow",
+    "tiffin carrier"
+   ],
+   "light_source": "warm shop window at dusk",
+   "light_mood": "warm, easy",
+   "fog": "low",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "pull-out",
+    "scale_start": 106,
+    "scale_end": 100
+   },
+   "transition_out": "crossfade",
+   "caption_mood": "calm",
+   "caption_ids": [
+    24,
+    25,
+    26
+   ],
+   "motif": "",
+   "description": "Days pass: the shop's warm doorway at dusk from the lane; a covered tiffin carrier set on the counter.",
+   "reason": "Trust builds in a montage, not in words."
+  },
+  {
+   "id": 14,
+   "start": 107.055,
+   "end": 115.92,
+   "duration": 8.86,
+   "sentence_ids": [
+    24
+   ],
+   "script_text": "দোকানে গিয়ে দেখি, করিম চাচা কাঁপা হাতে লাল খাতায় ব্যাংকের সিল মারা কাগজ ভরে চেয়ারের নিচের আলগা তক্তায় লুকাচ্ছেন।",
+   "location": "shop_evening",
+   "shot_type": "close-up",
+   "characters_present": [
+    "karim"
+   ],
+   "assets_used": [
+    "chair_wood",
+    "floor_planks (loose board)",
+    "ledger",
+    "bank-stamped papers"
+   ],
+   "light_source": "bulb, low",
+   "light_mood": "tense, shaky",
+   "fog": "low",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 102,
+    "scale_end": 107
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    27,
+    28
+   ],
+   "motif": "ledger: being hidden under the floorboard",
+   "description": "Low angle: Karim's trembling hands slide the red ledger, stuffed with stamped papers, under the loose board beneath his chair.",
+   "reason": "The secret and its hiding place in one image."
+  },
+  {
+   "id": 15,
+   "start": 115.92,
+   "end": 120.735,
+   "duration": 4.81,
+   "sentence_ids": [
+    25
+   ],
+   "script_text": "আর উল্টো দিকের টং দোকান থেকে তাকিয়ে আছে হাজি মতিন।",
+   "location": "bazaar_lane_evening",
+   "shot_type": "medium",
+   "characters_present": [
+    "matin"
+   ],
+   "assets_used": [
+    "tong_stall",
+    "kettle steam"
+   ],
+   "light_source": "tea stall lamp across the lane",
+   "light_mood": "cold, watching",
+   "fog": "medium",
+   "particles": "steam",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "dip to black",
+   "caption_mood": "tension",
+   "caption_ids": [
+    29
+   ],
+   "motif": "",
+   "description": "Across the lane, at the tea stall, a heavy silhouette sits still, facing the shop.",
+   "reason": "The watcher; the reveal of Matin as a shape in the dark."
+  },
+  {
+   "id": 16,
+   "start": 120.735,
+   "end": 128.125,
+   "duration": 7.39,
+   "sentence_ids": [
+    26
+   ],
+   "script_text": "গল্পটা ভালো লাগলে চ্যানেলটা সাবস্ক্রাইব করে রাখুন, কারণ এই লাল খাতার ভেতরেই পাতা আছে সবচেয়ে বড় ফাঁদ।",
+   "location": "void",
+   "shot_type": "detail",
+   "characters_present": [],
+   "assets_used": [
+    "ledger (closed, locked)"
+   ],
+   "light_source": "single top light",
+   "light_mood": "mysterious, still",
+   "fog": "low",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 105
+   },
+   "transition_out": "dip to black",
+   "caption_mood": "calm",
+   "caption_ids": [
+    30,
+    31
+   ],
+   "motif": "ledger: locked, waiting",
+   "description": "The red ledger alone on black, its brass lock catching the light (narrator's aside).",
+   "reason": "Holds the story's object while the narrator steps out of the story."
+  },
+  {
+   "id": 17,
+   "start": 128.125,
+   "end": 132.445,
+   "duration": 4.32,
+   "sentence_ids": [
+    27
+   ],
+   "script_text": "পরদিন সকালে দোকানে গিয়ে দেখি ঝাঁপ আধখোলা, করিম চাচা নেই।",
+   "location": "shop_morning",
+   "shot_type": "wide",
+   "characters_present": [],
+   "assets_used": [
+    "tin_door (half-open shutter)",
+    "chair_wood"
+   ],
+   "light_source": "grey morning light under the shutter",
+   "light_mood": "cold, empty",
+   "fog": "low",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "static",
+    "scale_start": 100,
+    "scale_end": 102
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    32
+   ],
+   "motif": "door: HALF OPEN; chair: EMPTY",
+   "description": "Morning. The shutter is half open; inside, the chair stands empty.",
+   "reason": "Absence shown, not told."
+  },
+  {
+   "id": 18,
+   "start": 132.445,
+   "end": 139.18,
+   "duration": 6.74,
+   "sentence_ids": [
+    28
+   ],
+   "script_text": "চেয়ারের নিচের আলগা তক্তা সরাতেই হাতে এল পিতলের তালা লাগানো লাল খাতাটা, সাথে ফিতায় বাঁধা চাবি।",
+   "location": "shop_morning",
+   "shot_type": "detail",
+   "characters_present": [
+    "tanvir (hand)"
+   ],
+   "assets_used": [
+    "floor_planks (loose board)",
+    "ledger",
+    "key on a ribbon"
+   ],
+   "light_source": "grey daylight",
+   "light_mood": "tense",
+   "fog": "none",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 106
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    33,
+    34
+   ],
+   "motif": "ledger: found",
+   "description": "A hand lifts the loose board: the red ledger and a key on a ribbon.",
+   "reason": "The hand-off of responsibility."
+  },
+  {
+   "id": 19,
+   "start": 139.18,
+   "end": 142.795,
+   "duration": 3.61,
+   "sentence_ids": [
+    29
+   ],
+   "script_text": "ব্যাংকে গিয়ে খাতাটা খুলতেই আমার হাত কাঁপতে লাগল।",
+   "location": "bank_office",
+   "shot_type": "medium",
+   "characters_present": [
+    "tanvir"
+   ],
+   "assets_used": [
+    "desk",
+    "desk_lamp",
+    "ceiling_fan",
+    "ledger"
+   ],
+   "light_source": "desk lamp",
+   "light_mood": "focused, uneasy",
+   "fog": "low",
+   "particles": "none",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "calm",
+   "caption_ids": [
+    35
+   ],
+   "motif": "ledger: opened under bank light",
+   "description": "Tanvir at a bank desk under the lamp, the ledger open; the fan turns above.",
+   "reason": "From the shop's world into his own institution."
+  },
+  {
+   "id": 20,
+   "start": 142.795,
+   "end": 149.665,
+   "duration": 6.87,
+   "sentence_ids": [
+    30
+   ],
+   "script_text": "পুরনো আর্কাইভ ফাইল মিলিয়ে জানলাম, দশ বছর আগে করিম চাচাই ছিলেন বাজারের বড় পাইকারি ব্যবসায়ী।",
+   "location": "bank_archive",
+   "shot_type": "wide",
+   "characters_present": [
+    "tanvir"
+   ],
+   "assets_used": [
+    "file_rack",
+    "window_grille"
+   ],
+   "light_source": "daylight shafts through a grilled window",
+   "light_mood": "grave, dusty",
+   "fog": "medium",
+   "particles": "dust in shafts",
+   "camera_motion": {
+    "type": "pan",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "calm",
+   "caption_ids": [
+    36,
+    37
+   ],
+   "motif": "",
+   "description": "Tall file racks; Tanvir small between them, light shafts falling through the grille.",
+   "reason": "The weight of old records."
+  },
+  {
+   "id": 21,
+   "start": 149.665,
+   "end": 158.22,
+   "duration": 8.56,
+   "sentence_ids": [
+    31
+   ],
+   "script_text": "আগের এক দুর্নীতিবাজ ম্যানেজারের সাথে মিলে হাজি মতিন চল্লিশ লাখ টাকার ভুয়া ঋণের কাগজে চাচার পুরো আড়ত দখল করে নেয়।",
+   "location": "bank_office_past",
+   "shot_type": "medium",
+   "characters_present": [
+    "matin",
+    "manager"
+   ],
+   "assets_used": [
+    "desk",
+    "stamp",
+    "papers"
+   ],
+   "light_source": "desk lamp, hard",
+   "light_mood": "grave, corrupt",
+   "fog": "low",
+   "particles": "none",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 105
+   },
+   "transition_out": "cut",
+   "caption_mood": "calm",
+   "caption_ids": [
+    37,
+    38,
+    39,
+    40
+   ],
+   "motif": "",
+   "description": "Ten years ago: on the wall, two shadows lean over one desk, one hand stamping papers.",
+   "reason": "The fraud implied through shadows only."
+  },
+  {
+   "id": 22,
+   "start": 158.22,
+   "end": 166.03,
+   "duration": 7.81,
+   "sentence_ids": [
+    32
+   ],
+   "script_text": "সেই থেকে চাচা কোণার ওই ছোট্ট দোকানে বসে পুরনো চালান আর চাষিদের সই করা প্রমাণ খাতায় জমিয়ে রাখছিলেন।",
+   "location": "shop_night_past",
+   "shot_type": "medium",
+   "characters_present": [
+    "karim"
+   ],
+   "assets_used": [
+    "chair_wood",
+    "ledger",
+    "bulb_wire"
+   ],
+   "light_source": "bulb",
+   "light_mood": "sad, lonely",
+   "fog": "low",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "calm",
+   "caption_ids": [
+    41,
+    42
+   ],
+   "motif": "chair: occupied by a bowed man",
+   "description": "Karim alone in his small shop at night, head bowed in his chair, writing in the ledger.",
+   "reason": "Years of patient grief."
+  },
+  {
+   "id": 23,
+   "start": 166.03,
+   "end": 172.41,
+   "duration": 6.38,
+   "sentence_ids": [
+    33
+   ],
+   "script_text": "টেবিলে রাখা ব্যাংকের খালি ভাউচারের বান্ডিলটা দেখে হঠাৎ আমার মাথায় একটা বুদ্ধি খেলে গেল।",
+   "location": "bank_office",
+   "shot_type": "detail",
+   "characters_present": [
+    "tanvir (hand)"
+   ],
+   "assets_used": [
+    "blank vouchers bundle",
+    "desk_lamp"
+   ],
+   "light_source": "desk lamp",
+   "light_mood": "a spark, quiet",
+   "fog": "none",
+   "particles": "none",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 106
+   },
+   "transition_out": "dip to black",
+   "caption_mood": "calm",
+   "caption_ids": [
+    43
+   ],
+   "motif": "",
+   "description": "His hand stops on a bundle of blank bank vouchers.",
+   "reason": "The idea, planted without explaining it."
+  },
+  {
+   "id": 24,
+   "start": 172.41,
+   "end": 179.76,
+   "duration": 7.35,
+   "sentence_ids": [
+    34,
+    35
+   ],
+   "script_text": "বিকেলে বাসায় ঢুকেই থমকে গেলাম। সোফায় পা তুলে চা খাচ্ছে হাজি মতিন, আর রাইসা ভয়ে ফ্যাকাশে মুখে দাঁড়িয়ে।",
+   "location": "quarters_day",
+   "shot_type": "wide",
+   "characters_present": [
+    "matin",
+    "raisa",
+    "tanvir"
+   ],
+   "assets_used": [
+    "sofa",
+    "ceiling_fan",
+    "window_grille",
+    "teacups"
+   ],
+   "light_source": "afternoon window through the grille",
+   "light_mood": "tense, invaded",
+   "fog": "low",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    44,
+    45
+   ],
+   "motif": "",
+   "description": "Matin sprawled on their sofa with tea; Raisa frozen by the wall; Tanvir in the doorway, near and dark.",
+   "reason": "An intruder in the home, told by placement."
+  },
+  {
+   "id": 25,
+   "start": 179.76,
+   "end": 188.26,
+   "duration": 8.5,
+   "sentence_ids": [
+    36,
+    37
+   ],
+   "script_text": "মতিন বাঁকা হেসে বলল, \"জানি, খাতাটা সকালে তুই নিয়েছিস। চাচাকে নদীর ঘাটের গুদামে আটকে রেখেছি।",
+   "location": "quarters_day",
+   "shot_type": "close-up",
+   "characters_present": [
+    "matin"
+   ],
+   "assets_used": [
+    "teacup",
+    "ceiling_fan shadow"
+   ],
+   "light_source": "window light",
+   "light_mood": "tense",
+   "fog": "none",
+   "particles": "none",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 102,
+    "scale_end": 107
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    46,
+    47
+   ],
+   "motif": "",
+   "description": "Matin's profile with the teacup; the fan's shadow sweeps across the wall behind him.",
+   "reason": "Calm menace; the turning fan as a clock."
+  },
+  {
+   "id": 26,
+   "start": 188.26,
+   "end": 195.955,
+   "duration": 7.7,
+   "sentence_ids": [
+    38,
+    39
+   ],
+   "script_text": "রাত নয়টায় দোকানে এসে খাতাটা দিবি, আর আমার নতুন ঋণের ফাইলে সই করবি। চালাকি করলে তোর বউয়ের খবর আছে!\"",
+   "location": "quarters_day",
+   "shot_type": "over-the-shoulder",
+   "characters_present": [
+    "matin",
+    "raisa"
+   ],
+   "assets_used": [
+    "sofa",
+    "window_grille"
+   ],
+   "light_source": "window light",
+   "light_mood": "tense, cold",
+   "fog": "low",
+   "particles": "none",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    48,
+    49
+   ],
+   "motif": "",
+   "description": "Over Matin's heavy shoulder toward Raisa, small and bowed by the window.",
+   "reason": "The threat is about her; we see her through his bulk."
+  },
+  {
+   "id": 27,
+   "start": 195.955,
+   "end": 205.35,
+   "duration": 9.39,
+   "sentence_ids": [
+    40
+   ],
+   "script_text": "রাইসা কাঁপা হাতে পানির গ্লাস দিতে এলে গ্লাস নেওয়ার ছলে আমি ওর হাতে ভাঁজ করা একটা বাদামি খাম গুঁজে দিলাম, আর ফিসফিসিয়ে একটা ঠিকানা বলে দিলাম।",
+   "location": "quarters_day",
+   "shot_type": "detail",
+   "characters_present": [
+    "raisa (hand)",
+    "tanvir (hand)"
+   ],
+   "assets_used": [
+    "hand_envelope",
+    "glass of water"
+   ],
+   "light_source": "soft window light",
+   "light_mood": "hushed, intimate",
+   "fog": "none",
+   "particles": "none",
+   "camera_motion": {
+    "type": "static",
+    "scale_start": 100,
+    "scale_end": 102
+   },
+   "transition_out": "dip to black",
+   "caption_mood": "whisper",
+   "caption_ids": [
+    50,
+    51,
+    52
+   ],
+   "motif": "envelope (match cut later: shot 39)",
+   "description": "Extreme close: as the glass passes, a folded brown envelope slips into her hand.",
+   "reason": "The secret move, small and still."
+  },
+  {
+   "id": 28,
+   "start": 205.35,
+   "end": 209.67,
+   "duration": 4.32,
+   "sentence_ids": [
+    41,
+    42
+   ],
+   "script_text": "রাত নয়টা। ঝড়-বৃষ্টির মধ্যেই করিম চাচার দোকানে ঢুকলাম।",
+   "location": "bazaar_lane_night",
+   "shot_type": "wide",
+   "characters_present": [
+    "tanvir"
+   ],
+   "assets_used": [
+    "lane_houses",
+    "street_light",
+    "rain",
+    "tin_door glow"
+   ],
+   "light_source": "street light in rain",
+   "light_mood": "cold, wet",
+   "fog": "high",
+   "particles": "rain",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 105
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    53
+   ],
+   "motif": "door: ahead, glowing",
+   "description": "9 PM. The lane in a storm; Tanvir from behind walking to the shop's glowing tin door.",
+   "reason": "Back to the cold open; we now know what he carries."
+  },
+  {
+   "id": 29,
+   "start": 209.67,
+   "end": 214.425,
+   "duration": 4.76,
+   "sentence_ids": [
+    43
+   ],
+   "script_text": "পেছন পেছন হাজি মতিন আর তার দুই সাগরেদ ঢুকে টিনের দরজা আটকে দিল।",
+   "location": "shop_night",
+   "shot_type": "medium",
+   "characters_present": [
+    "henchman",
+    "matin"
+   ],
+   "assets_used": [
+    "tin_door",
+    "bolt"
+   ],
+   "light_source": "bulb",
+   "light_mood": "tense",
+   "fog": "medium",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    54
+   ],
+   "motif": "door: SHUT on them (trap)",
+   "description": "A henchman's silhouette slams the tin door's bolt; Matin's shape beside it.",
+   "reason": "The trap closes."
+  },
+  {
+   "id": 30,
+   "start": 214.425,
+   "end": 224.19,
+   "duration": 9.76,
+   "sentence_ids": [
+    44,
+    45
+   ],
+   "script_text": "মতিন ধমকে বলল, \"অনেক নাটক হয়েছে, খাতাটা দে!\" আমি শক্ত গলায় বললাম, \"আগে করিম চাচাকে ছাড়ুন, তারপর খাতা পাবেন।\"",
+   "location": "shop_night",
+   "shot_type": "wide",
+   "characters_present": [
+    "matin",
+    "tanvir"
+   ],
+   "assets_used": [
+    "bulb_wire",
+    "chair_wood"
+   ],
+   "light_source": "bulb between them",
+   "light_mood": "tense, balanced",
+   "fog": "medium",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "pan",
+    "scale_start": 100,
+    "scale_end": 103
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    55,
+    56
+   ],
+   "motif": "",
+   "description": "Standoff in profile: Matin (left) and Tanvir (right) face each other, the bulb hanging between them.",
+   "reason": "Equal weight in the frame: the confrontation."
+  },
+  {
+   "id": 31,
+   "start": 224.19,
+   "end": 234.08,
+   "duration": 9.89,
+   "sentence_ids": [
+    46,
+    47
+   ],
+   "script_text": "মতিন অট্টহাসি দিয়ে বলল, \"নতুন এসেছিস, তাই সাহস বেশি! বুড়ো বেঁচে আছে, খাতা না দিলে আজ দুজনকেই নদীতে ভাসাব।\"",
+   "location": "shop_night",
+   "shot_type": "close-up",
+   "characters_present": [
+    "matin",
+    "henchman (rod)"
+   ],
+   "assets_used": [
+    "iron rod (near)",
+    "bulb_wire"
+   ],
+   "light_source": "flickering bulb",
+   "light_mood": "tense, mocking",
+   "fog": "low",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 102,
+    "scale_end": 108
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    57,
+    58
+   ],
+   "motif": "",
+   "description": "Matin's profile, head tipped back in laughter; the rod's line in the near foreground.",
+   "reason": "Mockery before the fall."
+  },
+  {
+   "id": 32,
+   "start": 234.08,
+   "end": 238.85,
+   "duration": 4.77,
+   "sentence_ids": [
+    48
+   ],
+   "script_text": "আমি চুপচাপ পিতলের তালা লাগানো লাল খাতাটা ওর দিকে বাড়িয়ে দিলাম।",
+   "location": "shop_night",
+   "shot_type": "medium",
+   "characters_present": [
+    "tanvir",
+    "matin"
+   ],
+   "assets_used": [
+    "ledger (offered)"
+   ],
+   "light_source": "bulb",
+   "light_mood": "restrained, still",
+   "fog": "low",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "static",
+    "scale_start": 100,
+    "scale_end": 102
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    59
+   ],
+   "motif": "ledger: handed over",
+   "description": "Tanvir holds the ledger out at arm's length; it hangs in the light between them.",
+   "reason": "Calm surrender that is really a move."
+  },
+  {
+   "id": 33,
+   "start": 238.85,
+   "end": 244.085,
+   "duration": 5.24,
+   "sentence_ids": [
+    49
+   ],
+   "script_text": "মতিন ছোঁ মেরে নিয়ে লোহার রডের এক বাড়িতে তালাটা ভেঙে ফেলল।",
+   "location": "shop_night",
+   "shot_type": "medium",
+   "characters_present": [
+    "henchman (rod)"
+   ],
+   "assets_used": [
+    "tin_door",
+    "rod shadow"
+   ],
+   "light_source": "bulb",
+   "light_mood": "violent, implied",
+   "fog": "low",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "static",
+    "scale_start": 100,
+    "scale_end": 101
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    60
+   ],
+   "motif": "",
+   "description": "On the tin door: the shadow of a raised rod (the blow itself never shown).",
+   "reason": "Violence implied by shadow only."
+  },
+  {
+   "id": 34,
+   "start": 244.085,
+   "end": 249.705,
+   "duration": 5.62,
+   "sentence_ids": [
+    50,
+    51
+   ],
+   "script_text": "পাতা উল্টেই ওর মুখের হাসি মিলিয়ে গেল। চিৎকার করে উঠল, \"এসব কী!",
+   "location": "shop_night",
+   "shot_type": "detail",
+   "characters_present": [
+    "matin (hand)"
+   ],
+   "assets_used": [
+    "ledger_open_vouchers",
+    "padlock_broken"
+   ],
+   "light_source": "bulb, overhead",
+   "light_mood": "tense, deflating",
+   "fog": "none",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 105
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    61,
+    62
+   ],
+   "motif": "ledger: opened by force, the lock broken; blank vouchers",
+   "description": "The ledger torn open under the bulb: blank vouchers; the broken lock beside it.",
+   "reason": "The bait revealed to the audience and to Matin at once."
+  },
+  {
+   "id": 35,
+   "start": 249.705,
+   "end": 253.555,
+   "duration": 3.85,
+   "sentence_ids": [
+    52,
+    53
+   ],
+   "script_text": "এর ভেতর তো ব্যাংকের খালি ভাউচার! আসল কাগজ কই?\"",
+   "location": "shop_night",
+   "shot_type": "close-up",
+   "characters_present": [
+    "matin"
+   ],
+   "assets_used": [
+    "bulb_wire"
+   ],
+   "light_source": "bulb, harsh",
+   "light_mood": "tense, cracking",
+   "fog": "low",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 103,
+    "scale_end": 107
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    63
+   ],
+   "motif": "",
+   "description": "Matin's silhouette turning sharply toward Tanvir.",
+   "reason": "His control breaks; then silence."
+  },
+  {
+   "id": 36,
+   "start": 253.555,
+   "end": 260.76,
+   "duration": 7.2,
+   "sentence_ids": [
+    54
+   ],
+   "script_text": "আমি স্থির চোখে বললাম, \"আসল কাগজগুলো এখন ইউএনও আর ওসি সাহেবের টেবিলে।\"",
+   "location": "shop_night",
+   "shot_type": "close-up",
+   "characters_present": [
+    "tanvir"
+   ],
+   "assets_used": [],
+   "light_source": "thin rim of bulb light",
+   "light_mood": "REVEAL: still, quiet",
+   "fog": "low",
+   "particles": "none",
+   "camera_motion": {
+    "type": "static",
+    "scale_start": 100,
+    "scale_end": 101
+   },
+   "transition_out": "cut",
+   "caption_mood": "reveal",
+   "caption_ids": [
+    64,
+    65
+   ],
+   "motif": "",
+   "description": "Tanvir's still profile against darkness, a thin amber rim. Almost no motion.",
+   "reason": "The key reveal lands on a simple, quiet image."
+  },
+  {
+   "id": 37,
+   "start": 260.76,
+   "end": 264.895,
+   "duration": 4.13,
+   "sentence_ids": [
+    55,
+    56
+   ],
+   "script_text": "মতিন চমকে উঠে বলল, \"অসম্ভব! তুই তো বাসা থেকে কোথাও যাসনি!\"",
+   "location": "shop_night",
+   "shot_type": "medium",
+   "characters_present": [
+    "matin"
+   ],
+   "assets_used": [
+    "bulb_wire"
+   ],
+   "light_source": "bulb swinging",
+   "light_mood": "shocked",
+   "fog": "low",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    66
+   ],
+   "motif": "",
+   "description": "Matin steps back, the bulb swinging and throwing his shadow around the walls.",
+   "reason": "Disorientation after the reveal."
+  },
+  {
+   "id": 38,
+   "start": 264.895,
+   "end": 271.52,
+   "duration": 6.62,
+   "sentence_ids": [
+    57
+   ],
+   "script_text": "আমি হেসে বললাম, \"আমি যাইনি, গেছে আমার বউ রাইসা।",
+   "location": "road_rain_dusk",
+   "shot_type": "wide",
+   "characters_present": [
+    "raisa"
+   ],
+   "assets_used": [
+    "cng auto-rickshaw",
+    "rain"
+   ],
+   "light_source": "dusk sky + CNG's headlamp",
+   "light_mood": "quiet, brave",
+   "fog": "medium",
+   "particles": "rain",
+   "camera_motion": {
+    "type": "pan",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "reveal",
+   "caption_ids": [
+    67
+   ],
+   "motif": "",
+   "description": "Earlier that afternoon: a small CNG auto-rickshaw on a wet road, Raisa's silhouette inside.",
+   "reason": "Shows who really went."
+  },
+  {
+   "id": 39,
+   "start": 271.52,
+   "end": 277.27,
+   "duration": 5.75,
+   "sentence_ids": [
+    58
+   ],
+   "script_text": "বিকেলে পানির গ্লাস নেওয়ার সময় ওই বাদামি খামেই আসল প্রমাণগুলো ওকে দিয়েছিলাম।",
+   "location": "quarters_day",
+   "shot_type": "detail",
+   "characters_present": [
+    "raisa (hand)",
+    "tanvir (hand)"
+   ],
+   "assets_used": [
+    "hand_envelope",
+    "glass of water"
+   ],
+   "light_source": "soft window light",
+   "light_mood": "quiet, understood",
+   "fog": "none",
+   "particles": "none",
+   "camera_motion": {
+    "type": "static",
+    "scale_start": 100,
+    "scale_end": 102
+   },
+   "transition_out": "match cut",
+   "caption_mood": "reveal",
+   "caption_ids": [
+    68
+   ],
+   "motif": "envelope (match cut back to shot 27)",
+   "description": "The same handover image as before, now understood.",
+   "reason": "Match cut: the earlier gesture gains its meaning."
+  },
+  {
+   "id": 40,
+   "start": 277.27,
+   "end": 283.545,
+   "duration": 6.28,
+   "sentence_ids": [
+    59
+   ],
+   "script_text": "আপনারা যাকে ভীতু ভেবেছিলেন, সেই মেয়েই সিএনজি নিয়ে সোজা থানায় চলে গেছে।\"",
+   "location": "thana_night",
+   "shot_type": "wide",
+   "characters_present": [
+    "raisa"
+   ],
+   "assets_used": [
+    "police station doorway",
+    "rain"
+   ],
+   "light_source": "lit doorway of the police station",
+   "light_mood": "emotional peak, quiet courage",
+   "fog": "medium",
+   "particles": "rain",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "reveal",
+   "caption_ids": [
+    69
+   ],
+   "motif": "",
+   "description": "Raisa, small, from behind, walking up the steps into a lit police-station doorway in the rain.",
+   "reason": "The emotional peak: the timid one went."
+  },
+  {
+   "id": 41,
+   "start": 283.545,
+   "end": 288.89,
+   "duration": 5.34,
+   "sentence_ids": [
+    60
+   ],
+   "script_text": "কথা শেষ হতেই বাইরে পুলিশের গাড়ির সাইরেন আর হেডলাইটের আলো গলিতে আছড়ে পড়ল।",
+   "location": "shop_night",
+   "shot_type": "medium",
+   "characters_present": [
+    "matin",
+    "henchman x2"
+   ],
+   "assets_used": [
+    "tin_door",
+    "headlight beams"
+   ],
+   "light_source": "headlights flooding through the door's gaps (cool white)",
+   "light_mood": "urgent",
+   "fog": "medium",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    70
+   ],
+   "motif": "door: lit from outside",
+   "description": "Headlights blaze through every gap of the tin door; the silhouettes inside turn.",
+   "reason": "Help arrives as light."
+  },
+  {
+   "id": 42,
+   "start": 288.89,
+   "end": 296.89,
+   "duration": 8.0,
+   "sentence_ids": [
+    61,
+    62
+   ],
+   "script_text": "মতিন ক্ষেপে গিয়ে লোহার রড তুলে আমার দিকে তেড়ে এল। আমি এক পাশে সরে ভারী কাঠের তাকটা ওর গায়ের ওপর ঠেলে দিলাম।",
+   "location": "shop_night",
+   "shot_type": "medium",
+   "characters_present": [
+    "matin",
+    "tanvir"
+   ],
+   "assets_used": [
+    "shelf_jars (tipping)",
+    "rod shadow"
+   ],
+   "light_source": "headlights + bulb",
+   "light_mood": "urgent, implied",
+   "fog": "medium",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "pan",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "tension",
+   "caption_ids": [
+    71,
+    72
+   ],
+   "motif": "",
+   "description": "Matin's shadow lunges across the wall with the rod; the heavy shelf tips into his path.",
+   "reason": "Action through shadow and objects, no contact shown."
+  },
+  {
+   "id": 43,
+   "start": 296.89,
+   "end": 304.785,
+   "duration": 7.9,
+   "sentence_ids": [
+    63,
+    64
+   ],
+   "script_text": "তাকের নিচে চাপা পড়ে মতিন আর নড়তে পারল না। পরক্ষণেই টিনের দরজা ভেঙে পুলিশ, রাইসা আর বাজারের দোকানদাররা ভেতরে ঢুকে পড়ল।",
+   "location": "shop_night",
+   "shot_type": "wide",
+   "characters_present": [
+    "police",
+    "raisa",
+    "shopkeepers"
+   ],
+   "assets_used": [
+    "toppled shelf",
+    "scattered tins",
+    "broken tin door"
+   ],
+   "light_source": "headlights pouring through the broken door",
+   "light_mood": "release beginning",
+   "fog": "high",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "pull-out",
+    "scale_start": 106,
+    "scale_end": 100
+   },
+   "transition_out": "crossfade",
+   "caption_mood": "tension",
+   "caption_ids": [
+    73,
+    74
+   ],
+   "motif": "door: BURST OPEN, light floods in",
+   "description": "Dust hangs over the toppled shelf; silhouettes of police, Raisa and shopkeepers fill the broken doorway, backlit.",
+   "reason": "The world rushes in; the trap is broken."
+  },
+  {
+   "id": 44,
+   "start": 304.785,
+   "end": 316.655,
+   "duration": 11.87,
+   "sentence_ids": [
+    65
+   ],
+   "script_text": "সে রাতেই মতিনের এক সাগরেদের জবানবন্দি নিয়ে নদীর ঘাটের পরিত্যক্ত গুদাম থেকে অক্ষত অবস্থায় উদ্ধার করা হলো করিম চাচাকে।",
+   "location": "river_godown_night",
+   "shot_type": "medium",
+   "characters_present": [
+    "karim",
+    "police"
+   ],
+   "assets_used": [
+    "godown_door",
+    "torch beam",
+    "light rain"
+   ],
+   "light_source": "torch beam + easing rain",
+   "light_mood": "relief",
+   "fog": "medium",
+   "particles": "rain (light)",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "dip to black",
+   "caption_mood": "release",
+   "caption_ids": [
+    75,
+    76,
+    77
+   ],
+   "motif": "",
+   "description": "A rusted godown door by the river opens; in a torch beam, Karim's stooped silhouette steps out unharmed.",
+   "reason": "Relief: the missing man returns."
+  },
+  {
+   "id": 45,
+   "start": 316.655,
+   "end": 328.03,
+   "duration": 11.38,
+   "sentence_ids": [
+    66,
+    67
+   ],
+   "script_text": "পরের এক মাসে শীতলগঞ্জের চেহারাই বদলে গেল। চল্লিশ লাখ টাকার জালিয়াতি আর অপহরণের অকাট্য প্রমাণে হাজি মতিন আর সেই সাবেক ম্যানেজারের জেল হলো।",
+   "location": "town_dawn",
+   "shot_type": "wide",
+   "characters_present": [],
+   "assets_used": [
+    "tin rooftops",
+    "dawn sky"
+   ],
+   "light_source": "dawn breaking over wet tin roofs",
+   "light_mood": "release",
+   "fog": "medium",
+   "particles": "none",
+   "camera_motion": {
+    "type": "pan",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "crossfade",
+   "caption_mood": "release",
+   "caption_ids": [
+    78,
+    79
+   ],
+   "motif": "",
+   "description": "Dawn over Shitolganj's wet tin rooftops.",
+   "reason": "Time passes; the town is washed clean."
+  },
+  {
+   "id": 46,
+   "start": 328.03,
+   "end": 333.1,
+   "duration": 5.07,
+   "sentence_ids": [
+    68
+   ],
+   "script_text": "আদালত মতিনের অবৈধ সম্পত্তি বাজেয়াপ্ত করে করিম চাচার পুরনো আড়ত ফিরিয়ে দেওয়ার রায় দিলেন।",
+   "location": "old_warehouse_morning",
+   "shot_type": "medium",
+   "characters_present": [
+    "karim"
+   ],
+   "assets_used": [
+    "warehouse shutter (rising)"
+   ],
+   "light_source": "morning sun under a rising shutter",
+   "light_mood": "release",
+   "fog": "low",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "release",
+   "caption_ids": [
+    80
+   ],
+   "motif": "door: OPENING by its owner",
+   "description": "A big warehouse shutter rises; Karim's silhouette stands in the morning light.",
+   "reason": "Restitution shown as a door opening."
+  },
+  {
+   "id": 47,
+   "start": 333.1,
+   "end": 341.315,
+   "duration": 8.21,
+   "sentence_ids": [
+    69,
+    70
+   ],
+   "script_text": "এক শুক্রবার বিকেলে বাজারের মূল সড়কে নতুন করে সাজানো করিম চাচার দোকানে গেলাম। নতুন পিতলের তালা লাগানো সেই লাল খাতাটা আজও কাউন্টারে রাখা।",
+   "location": "new_shop_day",
+   "shot_type": "wide",
+   "characters_present": [
+    "karim",
+    "tanvir"
+   ],
+   "assets_used": [
+    "counter",
+    "chair_wood",
+    "glass_frame"
+   ],
+   "light_source": "Friday afternoon daylight, open shop front",
+   "light_mood": "warm, open",
+   "fog": "low",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "release",
+   "caption_ids": [
+    81,
+    82
+   ],
+   "motif": "chair: FILLED again; no door at all",
+   "description": "The new shop on the main road, open to the street; Karim in his chair, Tanvir arriving.",
+   "reason": "The chair is filled again in daylight."
+  },
+  {
+   "id": 48,
+   "start": 341.315,
+   "end": 350.98,
+   "duration": 9.67,
+   "sentence_ids": [
+    71,
+    72
+   ],
+   "script_text": "তবে ভয়ে লুকানোর জন্য নয়, গরিব চাষিদের সৎ হিসাব রাখার জন্য। আর দোকানের কাচের ফ্রেমে বাঁধানো আছে আমার প্রথম কেনা কুকারের রাবারের রসিদটা।",
+   "location": "new_shop_day",
+   "shot_type": "detail",
+   "characters_present": [],
+   "assets_used": [
+    "ledger (open, new lock)",
+    "glass_frame (receipt)"
+   ],
+   "light_source": "daylight",
+   "light_mood": "warm accent",
+   "fog": "none",
+   "particles": "dust",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 105
+   },
+   "transition_out": "match cut",
+   "caption_mood": "release",
+   "caption_ids": [
+    82,
+    83,
+    84
+   ],
+   "motif": "ledger: open in daylight; match cut to shot 1",
+   "description": "The red ledger lying open on the counter, a new lock beside it; the framed receipt on the wall behind.",
+   "reason": "Matches the opening image, transformed."
+  },
+  {
+   "id": 49,
+   "start": 350.98,
+   "end": 361.105,
+   "duration": 10.12,
+   "sentence_ids": [
+    73,
+    74
+   ],
+   "script_text": "সন্ধ্যায় কোয়ার্টারের বারান্দায় সোনালি রোদ মেখে রাইসা দুকাপ গরম চা আর পেঁয়াজু নিয়ে এল। কাপটা বাড়িয়ে দিয়ে হেসে বলল, \"তুমি নাকি ঢাকায় বদলির আবেদন করবে?",
+   "location": "veranda_dusk",
+   "shot_type": "wide",
+   "characters_present": [
+    "raisa",
+    "tanvir"
+   ],
+   "assets_used": [
+    "veranda_railing",
+    "teacups_plate"
+   ],
+   "light_source": "low golden sun",
+   "light_mood": "release, tender",
+   "fog": "low",
+   "particles": "none",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "release",
+   "caption_ids": [
+    85,
+    86
+   ],
+   "motif": "",
+   "description": "On the quarters' veranda at golden dusk, Raisa brings two cups of tea and piyaju to Tanvir.",
+   "reason": "Home, finally."
+  },
+  {
+   "id": 50,
+   "start": 361.105,
+   "end": 369.34,
+   "duration": 8.23,
+   "sentence_ids": [
+    75,
+    76,
+    77
+   ],
+   "script_text": "খবরদার করো না! শীতলগঞ্জের এই বাসাটা আমার দারুণ পছন্দ হয়ে গেছে।\" আমি চায়ের কাপে চুমুক দিয়ে হেসে উঠলাম।",
+   "location": "veranda_dusk",
+   "shot_type": "close-up",
+   "characters_present": [
+    "tanvir (hands)",
+    "raisa"
+   ],
+   "assets_used": [
+    "hands_cup"
+   ],
+   "light_source": "low sun",
+   "light_mood": "warm, smiling",
+   "fog": "none",
+   "particles": "steam",
+   "camera_motion": {
+    "type": "push-in",
+    "scale_start": 100,
+    "scale_end": 104
+   },
+   "transition_out": "cut",
+   "caption_mood": "release",
+   "caption_ids": [
+    86,
+    87,
+    88
+   ],
+   "motif": "",
+   "description": "Close: his hands around the tea cup, her silhouette beside him against the gold.",
+   "reason": "Small warmth, human scale."
+  },
+  {
+   "id": 51,
+   "start": 369.34,
+   "end": 380.01,
+   "duration": 10.67,
+   "sentence_ids": [
+    78
+   ],
+   "script_text": "যে মেয়ে প্রথম রাতেই ঢাকায় ফেরার ব্যাগ গুছিয়েছিল, সেই আজ শীতলগঞ্জের বারান্দায় বসে সন্ধ্যার আকাশ দেখছে।",
+   "location": "veranda_dusk",
+   "shot_type": "wide",
+   "characters_present": [
+    "raisa"
+   ],
+   "assets_used": [
+    "veranda_railing",
+    "town skyline"
+   ],
+   "light_source": "sunset",
+   "light_mood": "reflective",
+   "fog": "low",
+   "particles": "none",
+   "camera_motion": {
+    "type": "pull-out",
+    "scale_start": 105,
+    "scale_end": 100
+   },
+   "transition_out": "crossfade",
+   "caption_mood": "release",
+   "caption_ids": [
+    89,
+    90
+   ],
+   "motif": "",
+   "description": "Raisa in profile in her chair, watching the evening sky over the town.",
+   "reason": "The woman who wanted to leave, now staying."
+  },
+  {
+   "id": 52,
+   "start": 380.01,
+   "end": 397.53,
+   "duration": 17.52,
+   "sentence_ids": [
+    79,
+    80,
+    81
+   ],
+   "script_text": "আপনার পরিবার হুমকির মুখে পড়লে আপনি কি হাজি মতিনের শর্ত মেনে নিতেন, নাকি তানভীরের মতো ঝুঁকি নিয়ে সত্যটা সামনে আনতেন? কমেন্টে জানান। আর মনমোচনের পরের রোমাঞ্চকর গল্পটা মিস করতে না চাইলে চ্যানেলটা সাবস্ক্রাইব করে রাখুন।",
+   "location": "town_dusk",
+   "shot_type": "wide",
+   "characters_present": [],
+   "assets_used": [
+    "town skyline",
+    "first lights"
+   ],
+   "light_source": "dusk afterglow",
+   "light_mood": "calm",
+   "fog": "low",
+   "particles": "none",
+   "camera_motion": {
+    "type": "pull-out",
+    "scale_start": 106,
+    "scale_end": 100
+   },
+   "transition_out": "dip to black",
+   "caption_mood": "calm",
+   "caption_ids": [
+    91,
+    92,
+    93,
+    94
+   ],
+   "motif": "",
+   "description": "The town at dusk, a few windows lighting up; slow pull-out to the end.",
+   "reason": "A quiet frame under the question to the audience."
+  }
+ ]
+}

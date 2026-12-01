@@ -1,0 +1,128 @@
+{
+ "final": {
+  "integrated_lufs": -16.0,
+  "lra_lu": 8.0,
+  "true_peak_dbtp": -1.0
+ },
+ "voice_to_bed_db_during_speech": {
+  "music": 27.2,
+  "ambience": 26.5
+ },
+ "targets": {
+  "integrated_lufs": -16.0,
+  "true_peak_max_dbtp": -1.0,
+  "voice_over_music_db": 15,
+  "voice_over_ambience_db": 20
+ },
+ "voice_lufs_source": -20.5,
+ "master_gain_db": 4.7,
+ "limiter_max_reduction_db": 6.0,
+ "samples": 19081440,
+ "duration_s": 397.53,
+ "silent_cues": [
+  "A09_bazaar_street_day",
+  "X03_tin_door_shut",
+  "X04_lock_smash",
+  "X05_page_flip",
+  "X06_police_siren",
+  "X07_shelf_crash",
+  "X08_tin_door_burst"
+ ],
+ "sources": [
+  {
+   "cue": "A01_storm_shop",
+   "source": "sounds/generated/storm_rain_a.wav",
+   "how": "generated/storm_rain_a"
+  },
+  {
+   "cue": "A02_quarters_night",
+   "source": "sounds/generated/night_powercut_a.wav",
+   "how": "generated/night_powercut_a"
+  },
+  {
+   "cue": "A03_old_shop",
+   "source": "sounds/generated/shop_roomtone_a.wav",
+   "how": "generated/shop_roomtone_a"
+  },
+  {
+   "cue": "A04_morning_shop",
+   "source": "sounds/generated/morning_air_a.wav",
+   "how": "generated/morning_air_a"
+  },
+  {
+   "cue": "A05_bank_office",
+   "source": "sounds/generated/fan_bank_a.wav",
+   "how": "generated/fan_bank_a"
+  },
+  {
+   "cue": "A06_quarters_day",
+   "source": "sounds/generated/fan_home_a.wav",
+   "how": "generated/fan_home_a"
+  },
+  {
+   "cue": "A07a_storm_shop_9pm",
+   "source": "sounds/generated/storm_rain_a.wav",
+   "how": "generated/storm_rain_a"
+  },
+  {
+   "cue": "A07b_storm_shop_after_reveal",
+   "source": "sounds/generated/storm_rain_a.wav",
+   "how": "generated/storm_rain_a"
+  },
+  {
+   "cue": "A08_rain_easing",
+   "source": "sounds/generated/rain_easing_a.wav",
+   "how": "generated/rain_easing_a"
+  },
+  {
+   "cue": "A10_veranda_dusk",
+   "source": "sounds/generated/dusk_veranda_a.wav",
+   "how": "generated/dusk_veranda_a"
+  },
+  {
+   "cue": "X01_thunder_far",
+   "source": "sounds/generated/thunder_a.wav",
+   "how": "generated/thunder_a"
+  },
+  {
+   "cue": "X02_thunder_9pm",
+   "source": "sounds/generated/thunder_b.wav",
+   "how": "generated/thunder_b"
+  },
+  {
+   "cue": "M01_cold_open_drone",
+   "source": "sounds/generated/M01_a.wav",
+   "how": "generated/M01_a"
+  },
+  {
+   "cue": "M02_unease_pulse",
+   "source": "sounds/generated/M02_a.wav",
+   "how": "generated/M02_a"
+  },
+  {
+   "cue": "M03_grave_pad",
+   "source": "sounds/generated/M03_a.wav",
+   "how": "generated/M03_a"
+  },
+  {
+   "cue": "M04_menace_drone",
+   "source": "sounds/generated/M04_a.wav",
+   "how": "generated/M04_a"
+  },
+  {
+   "cue": "M05_standoff_build",
+   "source": "sounds/generated/M05_a.wav",
+   "how": "generated/M05_a"
+  },
+  {
+   "cue": "M06_resolution_warm",
+   "source": "sounds/generated/M06_a.wav",
+   "how": "generated/M06_a"
+  },
+  {
+   "cue": "M07_tender_dusk",
+   "source": "sounds/generated/M07_a.wav",
+   "how": "generated/M07_a"
+  }
+ ]
+}

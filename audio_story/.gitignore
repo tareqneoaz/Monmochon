@@ -9,3 +9,5 @@ captions/clips/
 captions/frames/
 captions/png/
 sounds/generated/*.wav
+final/*.wav
+final/stems/

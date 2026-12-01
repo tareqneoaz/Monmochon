@@ -1,0 +1,49 @@
+LICENSES - every sound used in final/story_final.wav
+
+Voice: voice.wav - provided by the user (owner of the recording).
+
+sounds/generated/storm_rain_a.wav  [cues: A01_storm_shop, A07a_storm_shop_9pm, A07b_storm_shop_after_reveal]
+    source: synthesized (numpy/scipy) by sounds/synth.py, this project; license: own work (synthesized for this project, no third-party material)
+sounds/generated/night_powercut_a.wav  [cues: A02_quarters_night]
+    source: synthesized (numpy/scipy) by sounds/synth.py, this project; license: own work (synthesized for this project, no third-party material)
+sounds/generated/shop_roomtone_a.wav  [cues: A03_old_shop]
+    source: synthesized (numpy/scipy) by sounds/synth.py, this project; license: own work (synthesized for this project, no third-party material)
+sounds/generated/morning_air_a.wav  [cues: A04_morning_shop]
+    source: synthesized (numpy/scipy) by sounds/synth.py, this project; license: own work (synthesized for this project, no third-party material)
+sounds/generated/fan_bank_a.wav  [cues: A05_bank_office]
+    source: synthesized (numpy/scipy) by sounds/synth.py, this project; license: own work (synthesized for this project, no third-party material)
+sounds/generated/fan_home_a.wav  [cues: A06_quarters_day]
+    source: synthesized (numpy/scipy) by sounds/synth.py, this project; license: own work (synthesized for this project, no third-party material)
+sounds/generated/rain_easing_a.wav  [cues: A08_rain_easing]
+    source: synthesized (numpy/scipy) by sounds/synth.py, this project; license: own work (synthesized for this project, no third-party material)
+sounds/generated/dusk_veranda_a.wav  [cues: A10_veranda_dusk]
+    source: synthesized (numpy/scipy) by sounds/synth.py, this project; license: own work (synthesized for this project, no third-party material)
+sounds/generated/thunder_a.wav  [cues: X01_thunder_far]
+    source: synthesized (numpy/scipy) by sounds/synth.py, this project; license: own work (synthesized for this project, no third-party material)
+sounds/generated/thunder_b.wav  [cues: X02_thunder_9pm]
+    source: synthesized (numpy/scipy) by sounds/synth.py, this project; license: own work (synthesized for this project, no third-party material)
+sounds/generated/M01_a.wav  [cues: M01_cold_open_drone]
+    source: synthesized (numpy/scipy) by sounds/synth.py, this project; license: own work (synthesized for this project, no third-party material)
+sounds/generated/M02_a.wav  [cues: M02_unease_pulse]
+    source: synthesized (numpy/scipy) by sounds/synth.py, this project; license: own work (synthesized for this project, no third-party material)
+sounds/generated/M03_a.wav  [cues: M03_grave_pad]
+    source: synthesized (numpy/scipy) by sounds/synth.py, this project; license: own work (synthesized for this project, no third-party material)
+sounds/generated/M04_a.wav  [cues: M04_menace_drone]
+    source: synthesized (numpy/scipy) by sounds/synth.py, this project; license: own work (synthesized for this project, no third-party material)
+sounds/generated/M05_a.wav  [cues: M05_standoff_build]
+    source: synthesized (numpy/scipy) by sounds/synth.py, this project; license: own work (synthesized for this project, no third-party material)
+sounds/generated/M06_a.wav  [cues: M06_resolution_warm]
+    source: synthesized (numpy/scipy) by sounds/synth.py, this project; license: own work (synthesized for this project, no third-party material)
+sounds/generated/M07_a.wav  [cues: M07_tender_dusk]
+    source: synthesized (numpy/scipy) by sounds/synth.py, this project; license: own work (synthesized for this project, no third-party material)
+
+Not used yet (silent until a real recording is added - see needs_real_sound.md):
+    A09_bazaar_street_day
+    X03_tin_door_shut
+    X04_lock_smash
+    X05_page_flip
+    X06_police_siren
+    X07_shelf_crash
+    X08_tin_door_burst
+
+Fonts used by the video: Hind Siliguri (Indian Type Foundry), SIL Open Font License 1.1 - fonts/OFL.txt
