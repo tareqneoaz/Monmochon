@@ -1,0 +1,7 @@
+{
+ "_note": "Hand fixes applied after automatic alignment. Each entry says why.",
+ "sentences": {
+  "64": {"end": 304.38, "why": "Whisper's last heard word of #64 (dhuke) ends 304.01; pause 304.38-305.19 is the sentence break"},
+  "65": {"start": 305.19, "why": "same pause; Whisper did not hear the first half of #65"}
+ }
+}

@@ -1,0 +1,863 @@
+{
+ "source_script": "script.txt",
+ "voice": "voice.wav",
+ "duration": 397.53,
+ "whisper_model": "large-v3",
+ "method": "per-clip (<= 14.0s at pauses); char diff to script; pause-snapped boundaries",
+ "flag_legend": {
+  "low_confidence": "under 60% of letters matched Whisper's hearing",
+  "estimated": "a boundary was interpolated by text length",
+  "no_pause": "no pause near a boundary; raw estimate used",
+  "drift": "boundary snapped more than 0.5s from its estimate",
+  "bad_span": "end <= start; needs manual fix",
+  "manual": "set by hand in alignment_overrides.json"
+ },
+ "sentences": [
+  {
+   "id": 1,
+   "paragraph": 1,
+   "text": "বাইরে মুষলধারে বৃষ্টি, আর শীতলগঞ্জ বাজারের অন্ধকার গলির ভেতর করিম চাচার ছোট দোকানটায় আমি কোণঠাসা।",
+   "start": 0.0,
+   "end": 6.91,
+   "text_match": 0.9,
+   "mean_word_prob": 0.95,
+   "flags": []
+  },
+  {
+   "id": 2,
+   "paragraph": 1,
+   "text": "বুকের সাথে আঁকড়ে ধরে আছি পিতলের তালা লাগানো একটা লাল খাতা।",
+   "start": 8.0,
+   "end": 11.02,
+   "text_match": 0.83,
+   "mean_word_prob": 0.95,
+   "flags": []
+  },
+  {
+   "id": 3,
+   "paragraph": 1,
+   "text": "টিনের দরজা আগলে দাঁড়িয়ে আছে বাজারের প্রভাবশালী হাজি মতিন আর তার দুই সাগরেদ।",
+   "start": 12.38,
+   "end": 16.92,
+   "text_match": 0.81,
+   "mean_word_prob": 0.94,
+   "flags": []
+  },
+  {
+   "id": 4,
+   "paragraph": 1,
+   "text": "একজনের হাতে ভারী লোহার রড।",
+   "start": 17.71,
+   "end": 19.24,
+   "text_match": 0.95,
+   "mean_word_prob": 0.97,
+   "flags": []
+  },
+  {
+   "id": 5,
+   "paragraph": 1,
+   "text": "মতিন শীতল গলায় বলল, \"ব্যাংকের নতুন অফিসার, ভদ্রভাবে খাতাটা দে।",
+   "start": 20.21,
+   "end": 24.75,
+   "text_match": 0.84,
+   "mean_word_prob": 0.92,
+   "flags": []
+  },
+  {
+   "id": 6,
+   "paragraph": 1,
+   "text": "নইলে তোর বউ নিয়ে আর ঢাকায় ফিরতে পারবি না!\"",
+   "start": 25.5,
+   "end": 27.2,
+   "text_match": 0.65,
+   "mean_word_prob": 0.89,
+   "flags": []
+  },
+  {
+   "id": 7,
+   "paragraph": 1,
+   "text": "আমি শূন্য কাঠের চেয়ারটার দিকে তাকালাম।",
+   "start": 28.03,
+   "end": 31.1,
+   "text_match": 0.85,
+   "mean_word_prob": 0.94,
+   "flags": []
+  },
+  {
+   "id": 8,
+   "paragraph": 1,
+   "text": "মাত্র দুই সপ্তাহ আগে বদলি হয়ে আসা এই শান্ত মফস্বলে আমি কীভাবে এমন মরণফাঁদে আটকা পড়লাম?",
+   "start": 32.02,
+   "end": 38.92,
+   "text_match": 0.83,
+   "mean_word_prob": 0.93,
+   "flags": []
+  },
+  {
+   "id": 9,
+   "paragraph": 2,
+   "text": "শুরুটা ছিল সাধারণ।",
+   "start": 39.87,
+   "end": 40.84,
+   "text_match": 0.93,
+   "mean_word_prob": 0.96,
+   "flags": []
+  },
+  {
+   "id": 10,
+   "paragraph": 2,
+   "text": "ঢাকা থেকে বদলি হয়ে শীতলগঞ্জে আসার পর থেকেই আমার স্ত্রী রাইসা অগ্নিশর্মা।",
+   "start": 41.72,
+   "end": 45.91,
+   "text_match": 0.84,
+   "mean_word_prob": 0.91,
+   "flags": [
+    "estimated"
+   ]
+  },
+  {
+   "id": 11,
+   "paragraph": 2,
+   "text": "কোয়ার্টারের ছাদ চুঁইয়ে পানি পড়ে, ঘনঘন লোডশেডিং, বাজারে ভালো কিছু মেলে না।",
+   "start": 46.44,
+   "end": 51.35,
+   "text_match": 0.23,
+   "mean_word_prob": 0.92,
+   "flags": [
+    "low_confidence",
+    "estimated"
+   ]
+  },
+  {
+   "id": 12,
+   "paragraph": 2,
+   "text": "প্রথম রাতেই প্রেশার কুকারের রাবার ছিঁড়ে গেলে রাইসা ঝাঁঝিয়ে উঠল, \"তানভীর, তোমার এই অজপাড়াগাঁয়ে না আছে গ্যাস, না আছে একটা রাবার!",
+   "start": 52.2,
+   "end": 60.39,
+   "text_match": 0.79,
+   "mean_word_prob": 0.96,
+   "flags": [
+    "estimated"
+   ]
+  },
+  {
+   "id": 13,
+   "paragraph": 2,
+   "text": "কালই আমি আম্মুর বাসায় চলে যাব।\"",
+   "start": 60.91,
+   "end": 62.22,
+   "text_match": 0.6,
+   "mean_word_prob": 0.92,
+   "flags": []
+  },
+  {
+   "id": 14,
+   "paragraph": 2,
+   "text": "আমি হেসে বললাম, \"রাগ করো না, কালই জোগাড় করে আনব।\"",
+   "start": 63.22,
+   "end": 66.55,
+   "text_match": 0.86,
+   "mean_word_prob": 0.94,
+   "flags": []
+  },
+  {
+   "id": 15,
+   "paragraph": 3,
+   "text": "পরদিন বিকেলে পুরনো বাজারের শেষ মাথায় আবছা আলোর এক অদ্ভুত দোকানে ঢুকলাম।",
+   "start": 67.44,
+   "end": 72.28,
+   "text_match": 0.92,
+   "mean_word_prob": 0.95,
+   "flags": []
+  },
+  {
+   "id": 16,
+   "paragraph": 3,
+   "text": "ষাটোর্ধ্ব করিম চাচা ধুলোমাখা তাক থেকে ঠিক সেই কুকারের রাবার আর রাইসার শ্বাসকষ্টের ইনহেলার বের করে দিলেন।",
+   "start": 73.02,
+   "end": 80.03,
+   "text_match": 0.84,
+   "mean_word_prob": 0.94,
+   "flags": [
+    "estimated"
+   ]
+  },
+  {
+   "id": 17,
+   "paragraph": 3,
+   "text": "অবাক হয়ে বললাম, \"পুরো বাজারে যা নেই, তা এখানে পেলেন কীভাবে?\"",
+   "start": 80.83,
+   "end": 84.37,
+   "text_match": 0.0,
+   "mean_word_prob": 0.0,
+   "flags": [
+    "low_confidence",
+    "estimated"
+   ]
+  },
+  {
+   "id": 18,
+   "paragraph": 3,
+   "text": "উনি হেসে বললেন, \"পুরনো মানুষ তো বাবা, দরকারি জিনিস জমিয়ে রাখি।\"",
+   "start": 85.24,
+   "end": 89.58,
+   "text_match": 0.67,
+   "mean_word_prob": 0.93,
+   "flags": [
+    "estimated"
+   ]
+  },
+  {
+   "id": 19,
+   "paragraph": 3,
+   "text": "তারপর পিতলের তালা খুলে একটা লাল খাতায় আমার নাম টুকে রাখলেন।",
+   "start": 90.45,
+   "end": 94.33,
+   "text_match": 0.98,
+   "mean_word_prob": 0.97,
+   "flags": []
+  },
+  {
+   "id": 20,
+   "paragraph": 4,
+   "text": "কয়েক দিনেই চাচার ওপর আমাদের ভরসা জমে গেল।",
+   "start": 94.93,
+   "end": 97.33,
+   "text_match": 0.76,
+   "mean_word_prob": 0.93,
+   "flags": []
+  },
+  {
+   "id": 21,
+   "paragraph": 4,
+   "text": "টাটকা দুধ থেকে নষ্ট ফিউজ, সব ঝামেলার সমাধান ওই দোকান।",
+   "start": 98.03,
+   "end": 101.69,
+   "text_match": 0.9,
+   "mean_word_prob": 0.95,
+   "flags": []
+  },
+  {
+   "id": 22,
+   "paragraph": 4,
+   "text": "রাইসার রাগও গলে গেল।",
+   "start": 102.28,
+   "end": 103.31,
+   "text_match": 0.75,
+   "mean_word_prob": 0.94,
+   "flags": []
+  },
+  {
+   "id": 23,
+   "paragraph": 4,
+   "text": "এক সন্ধ্যায় ও গরুর মাংস ভুনা করে চাচার জন্য পাঠাল।",
+   "start": 104.07,
+   "end": 106.84,
+   "text_match": 0.8,
+   "mean_word_prob": 0.95,
+   "flags": []
+  },
+  {
+   "id": 24,
+   "paragraph": 4,
+   "text": "দোকানে গিয়ে দেখি, করিম চাচা কাঁপা হাতে লাল খাতায় ব্যাংকের সিল মারা কাগজ ভরে চেয়ারের নিচের আলগা তক্তায় লুকাচ্ছেন।",
+   "start": 107.27,
+   "end": 115.43,
+   "text_match": 0.9,
+   "mean_word_prob": 0.95,
+   "flags": []
+  },
+  {
+   "id": 25,
+   "paragraph": 4,
+   "text": "আর উল্টো দিকের টং দোকান থেকে তাকিয়ে আছে হাজি মতিন।",
+   "start": 116.41,
+   "end": 120.16,
+   "text_match": 0.51,
+   "mean_word_prob": 0.91,
+   "flags": [
+    "low_confidence"
+   ]
+  },
+  {
+   "id": 26,
+   "paragraph": 5,
+   "text": "গল্পটা ভালো লাগলে চ্যানেলটা সাবস্ক্রাইব করে রাখুন, কারণ এই লাল খাতার ভেতরেই পাতা আছে সবচেয়ে বড় ফাঁদ।",
+   "start": 121.31,
+   "end": 127.76,
+   "text_match": 0.76,
+   "mean_word_prob": 0.94,
+   "flags": []
+  },
+  {
+   "id": 27,
+   "paragraph": 6,
+   "text": "পরদিন সকালে দোকানে গিয়ে দেখি ঝাঁপ আধখোলা, করিম চাচা নেই।",
+   "start": 128.49,
+   "end": 132.15,
+   "text_match": 0.91,
+   "mean_word_prob": 0.94,
+   "flags": []
+  },
+  {
+   "id": 28,
+   "paragraph": 6,
+   "text": "চেয়ারের নিচের আলগা তক্তা সরাতেই হাতে এল পিতলের তালা লাগানো লাল খাতাটা, সাথে ফিতায় বাঁধা চাবি।",
+   "start": 132.74,
+   "end": 139.09,
+   "text_match": 0.92,
+   "mean_word_prob": 0.95,
+   "flags": [
+    "estimated"
+   ]
+  },
+  {
+   "id": 29,
+   "paragraph": 6,
+   "text": "ব্যাংকে গিয়ে খাতাটা খুলতেই আমার হাত কাঁপতে লাগল।",
+   "start": 139.33,
+   "end": 142.31,
+   "text_match": 0.39,
+   "mean_word_prob": 0.96,
+   "flags": [
+    "low_confidence",
+    "estimated"
+   ]
+  },
+  {
+   "id": 30,
+   "paragraph": 6,
+   "text": "পুরনো আর্কাইভ ফাইল মিলিয়ে জানলাম, দশ বছর আগে করিম চাচাই ছিলেন বাজারের বড় পাইকারি ব্যবসায়ী।",
+   "start": 143.28,
+   "end": 149.48,
+   "text_match": 0.51,
+   "mean_word_prob": 0.95,
+   "flags": [
+    "low_confidence",
+    "estimated"
+   ]
+  },
+  {
+   "id": 31,
+   "paragraph": 6,
+   "text": "আগের এক দুর্নীতিবাজ ম্যানেজারের সাথে মিলে হাজি মতিন চল্লিশ লাখ টাকার ভুয়া ঋণের কাগজে চাচার পুরো আড়ত দখল করে নেয়।",
+   "start": 149.85,
+   "end": 158.0,
+   "text_match": 0.8,
+   "mean_word_prob": 0.95,
+   "flags": []
+  },
+  {
+   "id": 32,
+   "paragraph": 6,
+   "text": "সেই থেকে চাচা কোণার ওই ছোট্ট দোকানে বসে পুরনো চালান আর চাষিদের সই করা প্রমাণ খাতায় জমিয়ে রাখছিলেন।",
+   "start": 158.44,
+   "end": 165.66,
+   "text_match": 0.88,
+   "mean_word_prob": 0.93,
+   "flags": []
+  },
+  {
+   "id": 33,
+   "paragraph": 6,
+   "text": "টেবিলে রাখা ব্যাংকের খালি ভাউচারের বান্ডিলটা দেখে হঠাৎ আমার মাথায় একটা বুদ্ধি খেলে গেল।",
+   "start": 166.4,
+   "end": 171.91,
+   "text_match": 0.88,
+   "mean_word_prob": 0.95,
+   "flags": []
+  },
+  {
+   "id": 34,
+   "paragraph": 7,
+   "text": "বিকেলে বাসায় ঢুকেই থমকে গেলাম।",
+   "start": 172.91,
+   "end": 174.32,
+   "text_match": 0.77,
+   "mean_word_prob": 0.93,
+   "flags": []
+  },
+  {
+   "id": 35,
+   "paragraph": 7,
+   "text": "সোফায় পা তুলে চা খাচ্ছে হাজি মতিন, আর রাইসা ভয়ে ফ্যাকাশে মুখে দাঁড়িয়ে।",
+   "start": 174.73,
+   "end": 179.43,
+   "text_match": 0.8,
+   "mean_word_prob": 0.95,
+   "flags": []
+  },
+  {
+   "id": 36,
+   "paragraph": 7,
+   "text": "মতিন বাঁকা হেসে বলল, \"জানি, খাতাটা সকালে তুই নিয়েছিস।",
+   "start": 180.09,
+   "end": 185.36,
+   "text_match": 0.93,
+   "mean_word_prob": 0.95,
+   "flags": []
+  },
+  {
+   "id": 37,
+   "paragraph": 7,
+   "text": "চাচাকে নদীর ঘাটের গুদামে আটকে রেখেছি।",
+   "start": 185.65,
+   "end": 187.97,
+   "text_match": 0.97,
+   "mean_word_prob": 0.94,
+   "flags": []
+  },
+  {
+   "id": 38,
+   "paragraph": 7,
+   "text": "রাত নয়টায় দোকানে এসে খাতাটা দিবি, আর আমার নতুন ঋণের ফাইলে সই করবি।",
+   "start": 188.55,
+   "end": 192.86,
+   "text_match": 0.85,
+   "mean_word_prob": 0.96,
+   "flags": [
+    "estimated"
+   ]
+  },
+  {
+   "id": 39,
+   "paragraph": 7,
+   "text": "চালাকি করলে তোর বউয়ের খবর আছে!\"",
+   "start": 193.32,
+   "end": 195.3,
+   "text_match": 0.36,
+   "mean_word_prob": 0.91,
+   "flags": [
+    "low_confidence",
+    "estimated"
+   ]
+  },
+  {
+   "id": 40,
+   "paragraph": 7,
+   "text": "রাইসা কাঁপা হাতে পানির গ্লাস দিতে এলে গ্লাস নেওয়ার ছলে আমি ওর হাতে ভাঁজ করা একটা বাদামি খাম গুঁজে দিলাম, আর ফিসফিসিয়ে একটা ঠিকানা বলে দিলাম।",
+   "start": 196.61,
+   "end": 204.66,
+   "text_match": 0.85,
+   "mean_word_prob": 0.95,
+   "flags": [
+    "estimated"
+   ]
+  },
+  {
+   "id": 41,
+   "paragraph": 8,
+   "text": "রাত নয়টা।",
+   "start": 206.04,
+   "end": 206.62,
+   "text_match": 0.75,
+   "mean_word_prob": 0.89,
+   "flags": []
+  },
+  {
+   "id": 42,
+   "paragraph": 8,
+   "text": "ঝড়-বৃষ্টির মধ্যেই করিম চাচার দোকানে ঢুকলাম।",
+   "start": 207.33,
+   "end": 209.35,
+   "text_match": 0.78,
+   "mean_word_prob": 0.92,
+   "flags": []
+  },
+  {
+   "id": 43,
+   "paragraph": 8,
+   "text": "পেছন পেছন হাজি মতিন আর তার দুই সাগরেদ ঢুকে টিনের দরজা আটকে দিল।",
+   "start": 209.99,
+   "end": 214.01,
+   "text_match": 0.92,
+   "mean_word_prob": 0.95,
+   "flags": []
+  },
+  {
+   "id": 44,
+   "paragraph": 8,
+   "text": "মতিন ধমকে বলল, \"অনেক নাটক হয়েছে, খাতাটা দে!\"",
+   "start": 214.84,
+   "end": 218.39,
+   "text_match": 0.97,
+   "mean_word_prob": 0.95,
+   "flags": []
+  },
+  {
+   "id": 45,
+   "paragraph": 8,
+   "text": "আমি শক্ত গলায় বললাম, \"আগে করিম চাচাকে ছাড়ুন, তারপর খাতা পাবেন।\"",
+   "start": 219.48,
+   "end": 223.62,
+   "text_match": 0.68,
+   "mean_word_prob": 0.93,
+   "flags": []
+  },
+  {
+   "id": 46,
+   "paragraph": 8,
+   "text": "মতিন অট্টহাসি দিয়ে বলল, \"নতুন এসেছিস, তাই সাহস বেশি!",
+   "start": 224.76,
+   "end": 229.0,
+   "text_match": 0.93,
+   "mean_word_prob": 0.92,
+   "flags": []
+  },
+  {
+   "id": 47,
+   "paragraph": 8,
+   "text": "বুড়ো বেঁচে আছে, খাতা না দিলে আজ দুজনকেই নদীতে ভাসাব।\"",
+   "start": 229.86,
+   "end": 233.52,
+   "text_match": 0.62,
+   "mean_word_prob": 0.98,
+   "flags": []
+  },
+  {
+   "id": 48,
+   "paragraph": 9,
+   "text": "আমি চুপচাপ পিতলের তালা লাগানো লাল খাতাটা ওর দিকে বাড়িয়ে দিলাম।",
+   "start": 234.64,
+   "end": 238.19,
+   "text_match": 0.96,
+   "mean_word_prob": 0.95,
+   "flags": []
+  },
+  {
+   "id": 49,
+   "paragraph": 9,
+   "text": "মতিন ছোঁ মেরে নিয়ে লোহার রডের এক বাড়িতে তালাটা ভেঙে ফেলল।",
+   "start": 239.51,
+   "end": 243.47,
+   "text_match": 0.9,
+   "mean_word_prob": 0.95,
+   "flags": []
+  },
+  {
+   "id": 50,
+   "paragraph": 9,
+   "text": "পাতা উল্টেই ওর মুখের হাসি মিলিয়ে গেল।",
+   "start": 244.7,
+   "end": 246.61,
+   "text_match": 0.9,
+   "mean_word_prob": 0.94,
+   "flags": []
+  },
+  {
+   "id": 51,
+   "paragraph": 9,
+   "text": "চিৎকার করে উঠল, \"এসব কী!",
+   "start": 247.74,
+   "end": 249.26,
+   "text_match": 0.88,
+   "mean_word_prob": 0.91,
+   "flags": []
+  },
+  {
+   "id": 52,
+   "paragraph": 9,
+   "text": "এর ভেতর তো ব্যাংকের খালি ভাউচার!",
+   "start": 250.15,
+   "end": 251.72,
+   "text_match": 0.88,
+   "mean_word_prob": 0.93,
+   "flags": []
+  },
+  {
+   "id": 53,
+   "paragraph": 9,
+   "text": "আসল কাগজ কই?\"",
+   "start": 252.33,
+   "end": 253.0,
+   "text_match": 0.67,
+   "mean_word_prob": 0.89,
+   "flags": []
+  },
+  {
+   "id": 54,
+   "paragraph": 9,
+   "text": "আমি স্থির চোখে বললাম, \"আসল কাগজগুলো এখন ইউএনও আর ওসি সাহেবের টেবিলে।\"",
+   "start": 254.11,
+   "end": 260.12,
+   "text_match": 0.76,
+   "mean_word_prob": 0.93,
+   "flags": []
+  },
+  {
+   "id": 55,
+   "paragraph": 9,
+   "text": "মতিন চমকে উঠে বলল, \"অসম্ভব!",
+   "start": 261.4,
+   "end": 263.15,
+   "text_match": 1.0,
+   "mean_word_prob": 0.91,
+   "flags": []
+  },
+  {
+   "id": 56,
+   "paragraph": 9,
+   "text": "তুই তো বাসা থেকে কোথাও যাসনি!\"",
+   "start": 263.5,
+   "end": 264.69,
+   "text_match": 0.91,
+   "mean_word_prob": 0.93,
+   "flags": []
+  },
+  {
+   "id": 57,
+   "paragraph": 9,
+   "text": "আমি হেসে বললাম, \"আমি যাইনি, গেছে আমার বউ রাইসা।",
+   "start": 265.1,
+   "end": 271.18,
+   "text_match": 0.91,
+   "mean_word_prob": 0.96,
+   "flags": []
+  },
+  {
+   "id": 58,
+   "paragraph": 9,
+   "text": "বিকেলে পানির গ্লাস নেওয়ার সময় ওই বাদামি খামেই আসল প্রমাণগুলো ওকে দিয়েছিলাম।",
+   "start": 271.86,
+   "end": 276.8,
+   "text_match": 0.68,
+   "mean_word_prob": 0.96,
+   "flags": []
+  },
+  {
+   "id": 59,
+   "paragraph": 9,
+   "text": "আপনারা যাকে ভীতু ভেবেছিলেন, সেই মেয়েই সিএনজি নিয়ে সোজা থানায় চলে গেছে।\"",
+   "start": 277.74,
+   "end": 283.16,
+   "text_match": 0.87,
+   "mean_word_prob": 0.95,
+   "flags": []
+  },
+  {
+   "id": 60,
+   "paragraph": 10,
+   "text": "কথা শেষ হতেই বাইরে পুলিশের গাড়ির সাইরেন আর হেডলাইটের আলো গলিতে আছড়ে পড়ল।",
+   "start": 283.93,
+   "end": 288.49,
+   "text_match": 0.87,
+   "mean_word_prob": 0.96,
+   "flags": []
+  },
+  {
+   "id": 61,
+   "paragraph": 10,
+   "text": "মতিন ক্ষেপে গিয়ে লোহার রড তুলে আমার দিকে তেড়ে এল।",
+   "start": 289.29,
+   "end": 292.64,
+   "text_match": 0.85,
+   "mean_word_prob": 0.97,
+   "flags": []
+  },
+  {
+   "id": 62,
+   "paragraph": 10,
+   "text": "আমি এক পাশে সরে ভারী কাঠের তাকটা ওর গায়ের ওপর ঠেলে দিলাম।",
+   "start": 293.08,
+   "end": 296.54,
+   "text_match": 0.85,
+   "mean_word_prob": 0.94,
+   "flags": []
+  },
+  {
+   "id": 63,
+   "paragraph": 10,
+   "text": "তাকের নিচে চাপা পড়ে মতিন আর নড়তে পারল না।",
+   "start": 297.24,
+   "end": 299.36,
+   "text_match": 0.74,
+   "mean_word_prob": 0.96,
+   "flags": []
+  },
+  {
+   "id": 64,
+   "paragraph": 10,
+   "text": "পরক্ষণেই টিনের দরজা ভেঙে পুলিশ, রাইসা আর বাজারের দোকানদাররা ভেতরে ঢুকে পড়ল।",
+   "start": 300.01,
+   "end": 304.38,
+   "text_match": 0.81,
+   "mean_word_prob": 0.94,
+   "flags": [
+    "manual"
+   ]
+  },
+  {
+   "id": 65,
+   "paragraph": 10,
+   "text": "সে রাতেই মতিনের এক সাগরেদের জবানবন্দি নিয়ে নদীর ঘাটের পরিত্যক্ত গুদাম থেকে অক্ষত অবস্থায় উদ্ধার করা হলো করিম চাচাকে।",
+   "start": 305.19,
+   "end": 315.93,
+   "text_match": 0.57,
+   "mean_word_prob": 0.94,
+   "flags": [
+    "manual",
+    "low_confidence"
+   ]
+  },
+  {
+   "id": 66,
+   "paragraph": 11,
+   "text": "পরের এক মাসে শীতলগঞ্জের চেহারাই বদলে গেল।",
+   "start": 317.38,
+   "end": 321.52,
+   "text_match": 0.79,
+   "mean_word_prob": 0.92,
+   "flags": []
+  },
+  {
+   "id": 67,
+   "paragraph": 11,
+   "text": "চল্লিশ লাখ টাকার জালিয়াতি আর অপহরণের অকাট্য প্রমাণে হাজি মতিন আর সেই সাবেক ম্যানেজারের জেল হলো।",
+   "start": 322.7,
+   "end": 327.88,
+   "text_match": 0.85,
+   "mean_word_prob": 0.94,
+   "flags": []
+  },
+  {
+   "id": 68,
+   "paragraph": 11,
+   "text": "আদালত মতিনের অবৈধ সম্পত্তি বাজেয়াপ্ত করে করিম চাচার পুরনো আড়ত ফিরিয়ে দেওয়ার রায় দিলেন।",
+   "start": 328.18,
+   "end": 332.8,
+   "text_match": 0.84,
+   "mean_word_prob": 0.94,
+   "flags": []
+  },
+  {
+   "id": 69,
+   "paragraph": 12,
+   "text": "এক শুক্রবার বিকেলে বাজারের মূল সড়কে নতুন করে সাজানো করিম চাচার দোকানে গেলাম।",
+   "start": 333.4,
+   "end": 337.68,
+   "text_match": 0.92,
+   "mean_word_prob": 0.94,
+   "flags": []
+  },
+  {
+   "id": 70,
+   "paragraph": 12,
+   "text": "নতুন পিতলের তালা লাগানো সেই লাল খাতাটা আজও কাউন্টারে রাখা।",
+   "start": 338.27,
+   "end": 341.13,
+   "text_match": 0.98,
+   "mean_word_prob": 0.96,
+   "flags": []
+  },
+  {
+   "id": 71,
+   "paragraph": 12,
+   "text": "তবে ভয়ে লুকানোর জন্য নয়, গরিব চাষিদের সৎ হিসাব রাখার জন্য।",
+   "start": 341.5,
+   "end": 345.64,
+   "text_match": 0.73,
+   "mean_word_prob": 0.92,
+   "flags": []
+  },
+  {
+   "id": 72,
+   "paragraph": 12,
+   "text": "আর দোকানের কাচের ফ্রেমে বাঁধানো আছে আমার প্রথম কেনা কুকারের রাবারের রসিদটা।",
+   "start": 346.39,
+   "end": 350.35,
+   "text_match": 0.9,
+   "mean_word_prob": 0.97,
+   "flags": []
+  },
+  {
+   "id": 73,
+   "paragraph": 13,
+   "text": "সন্ধ্যায় কোয়ার্টারের বারান্দায় সোনালি রোদ মেখে রাইসা দুকাপ গরম চা আর পেঁয়াজু নিয়ে এল।",
+   "start": 351.61,
+   "end": 356.19,
+   "text_match": 0.8,
+   "mean_word_prob": 0.94,
+   "flags": []
+  },
+  {
+   "id": 74,
+   "paragraph": 13,
+   "text": "কাপটা বাড়িয়ে দিয়ে হেসে বলল, \"তুমি নাকি ঢাকায় বদলির আবেদন করবে?",
+   "start": 356.88,
+   "end": 360.84,
+   "text_match": 0.85,
+   "mean_word_prob": 0.94,
+   "flags": []
+  },
+  {
+   "id": 75,
+   "paragraph": 13,
+   "text": "খবরদার করো না!",
+   "start": 361.37,
+   "end": 362.05,
+   "text_match": 1.0,
+   "mean_word_prob": 0.92,
+   "flags": []
+  },
+  {
+   "id": 76,
+   "paragraph": 13,
+   "text": "শীতলগঞ্জের এই বাসাটা আমার দারুণ পছন্দ হয়ে গেছে।\"",
+   "start": 362.58,
+   "end": 364.75,
+   "text_match": 0.8,
+   "mean_word_prob": 0.94,
+   "flags": []
+  },
+  {
+   "id": 77,
+   "paragraph": 13,
+   "text": "আমি চায়ের কাপে চুমুক দিয়ে হেসে উঠলাম।",
+   "start": 365.42,
+   "end": 369.03,
+   "text_match": 0.81,
+   "mean_word_prob": 0.93,
+   "flags": []
+  },
+  {
+   "id": 78,
+   "paragraph": 13,
+   "text": "যে মেয়ে প্রথম রাতেই ঢাকায় ফেরার ব্যাগ গুছিয়েছিল, সেই আজ শীতলগঞ্জের বারান্দায় বসে সন্ধ্যার আকাশ দেখছে।",
+   "start": 369.65,
+   "end": 379.52,
+   "text_match": 0.78,
+   "mean_word_prob": 0.94,
+   "flags": []
+  },
+  {
+   "id": 79,
+   "paragraph": 14,
+   "text": "আপনার পরিবার হুমকির মুখে পড়লে আপনি কি হাজি মতিনের শর্ত মেনে নিতেন, নাকি তানভীরের মতো ঝুঁকি নিয়ে সত্যটা সামনে আনতেন?",
+   "start": 380.5,
+   "end": 389.4,
+   "text_match": 0.85,
+   "mean_word_prob": 0.95,
+   "flags": []
+  },
+  {
+   "id": 80,
+   "paragraph": 14,
+   "text": "কমেন্টে জানান।",
+   "start": 390.03,
+   "end": 390.74,
+   "text_match": 0.83,
+   "mean_word_prob": 0.97,
+   "flags": []
+  },
+  {
+   "id": 81,
+   "paragraph": 14,
+   "text": "আর মনমোচনের পরের রোমাঞ্চকর গল্পটা মিস করতে না চাইলে চ্যানেলটা সাবস্ক্রাইব করে রাখুন।",
+   "start": 391.25,
+   "end": 397.24,
+   "text_match": 0.83,
+   "mean_word_prob": 0.92,
+   "flags": []
+  }
+ ]
+}
