@@ -21,6 +21,9 @@ CHARS = {
     "karim":    dict(h=960, build=0.95, neck=27, hair="bald_beard", top="shawl", bottom="lungi", stoop=16),
     "matin":    dict(h=1010, build=1.38, neck=44, hair="cropped_beard", top="panjabi", bottom="pajama", stoop=0),
     "henchman": dict(h=985, build=0.95, neck=31, hair="cropped", top="vest", bottom="lungi", stoop=5),
+    "manager":  dict(h=975, build=1.22, neck=34, hair="balding", top="shirt", bottom="trousers", stoop=3),
+    "police":   dict(h=1005, build=1.05, neck=31, hair="cap", top="shirt", bottom="trousers", stoop=0),
+    "shopkeeper": dict(h=965, build=1.0, neck=29, hair="cropped", top="shirt", bottom="lungi", stoop=2),
 }
 
 # ---------------------------------------------------------------- poses
@@ -71,6 +74,9 @@ HAIR = {
     "bald_beard": [], "cropped_beard": None,
 }
 HAIR["cropped_beard"] = HAIR["cropped"]
+HAIR["balding"] = [(-60, 6), (-60, -36), (-48, -58), (-30, -62), (-40, -40), (-52, -10)]
+HAIR["cap"] = [(-62, -30), (-60, -70), (-30, -98), (10, -104), (46, -92), (60, -70), (96, -60), (98, -50),
+               (60, -46), (40, -50), (0, -56), (-40, -46)]
 BEARD = {
     "bald_beard":    [(60, 34), (61, 50), (50, 74), (28, 86), (6, 78), (2, 60), (30, 60)],
     "cropped_beard": [(62, 30), (66, 52), (54, 86), (24, 100), (-4, 88), (-8, 62), (30, 60)],
@@ -292,8 +298,10 @@ def build_back(char: str, pose: str) -> str:
     hip_y = G - 536 * s
     sh_y = hip_y - 268 * s + c["stoop"] * 2.2 * s
     shapes = []
-    sw = {"tanvir": 112, "raisa": 92, "karim": 110, "matin": 158, "henchman": 106}[char] * s
-    ww = {"tanvir": 78, "raisa": 62, "karim": 82, "matin": 128, "henchman": 72}[char] * s
+    sw = {"tanvir": 112, "raisa": 92, "karim": 110, "matin": 158, "henchman": 106, "manager": 130,
+          "police": 118, "shopkeeper": 108}[char] * s
+    ww = {"tanvir": 78, "raisa": 62, "karim": 82, "matin": 128, "henchman": 72, "manager": 100,
+          "police": 82, "shopkeeper": 78}[char] * s
     # legs / lower garment
     if c["bottom"] in ("trousers", "pajama"):
         for sg in (-1, 1):
@@ -354,6 +362,8 @@ def build_back(char: str, pose: str) -> str:
         shapes.append(("E", hc[0], hc[1] - 10 * hs, 63 * hs, 76 * hs))
     if c["hair"] == "cropped_beard":
         shapes.append(("E", hc[0], hc[1] + 40 * hs, 56 * hs, 46 * hs))   # beard shows past the jaw
+    if c["hair"] == "cap":   # peaked police cap: crown wider than the head
+        shapes.append(("E", hc[0], hc[1] - 46 * hs, 70 * hs, 34 * hs))
     # garments over everything
     if c["top"] == "shawl":
         shapes.append(smooth([(cx, sh_y - 54 * s + stoop_drop), (cx + sw * 0.8, sh_y - 20 * s), (cx + sw * 1.22, sh_y + 60 * s),
@@ -383,15 +393,23 @@ def render(shapes) -> str:
     return "".join(out)
 
 
+POSES["torch"] = dict(arm_n=(66, 10), arm_f=(6, 20), lean=4, head=4)
+POSES["laugh"] = dict(arm_n=(8, 20), arm_f=(-6, 16), lean=-6, head=-20)
+POSES["stamp"] = dict(arm_n=(40, 70), arm_f=(30, 50), lean=16, head=18)
+
 PROFILE_SET = {
     "tanvir": ["stand", "walk", "head_bowed", "sit", "clutch", "offer_ledger", "reach", "write"],
     "raisa": ["stand", "walk", "head_bowed", "sit", "glass_offer", "cup"],
     "karim": ["stand", "walk", "head_bowed", "sit", "write"],
-    "matin": ["stand", "walk", "sofa_sprawl", "reach"],
-    "henchman": ["stand", "rod", "rod_raised"],
+    "matin": ["stand", "walk", "sofa_sprawl", "reach", "laugh", "rod_raised"],
+    "henchman": ["stand", "rod", "rod_raised", "reach"],
+    "manager": ["stand", "stamp"],
+    "police": ["stand", "walk", "torch"],
+    "shopkeeper": ["stand", "walk"],
 }
 BACK_SET = {"tanvir": ["stand", "clutch", "head_bowed"], "raisa": ["stand", "head_bowed"],
-            "karim": ["stand"], "matin": ["stand"], "henchman": ["stand"]}
+            "karim": ["stand"], "matin": ["stand"], "henchman": ["stand"], "police": ["stand"],
+            "shopkeeper": ["stand"]}
 
 
 def main() -> None:

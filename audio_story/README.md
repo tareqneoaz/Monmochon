@@ -32,4 +32,8 @@ Master: -16 LUFS integrated, true peak below -1 dBTP. Music ducks 7 dB and ambie
 | Style test | `python tools/style_test.py` | `build/style_test/` |
 | Preview a scene | `python tools/preview.py <recipe>` | `build/prev_<recipe>.png` |
 
-Later steps (shot list, layers, full render) add their commands here as they are built. Progress and decisions are tracked in `progress.json`.
+| Shot list | `python tools/make_shot_list.py` (keeps `shot_list_vN.json`) | `shot_list.json` |
+| Layers | `python render_layers.py [ids] [--force] -j 4` | `layers/NN/*.png` (16-bit) + `meta.json`, cached per shot |
+| Self-review | `python tools/review.py [ids]` | `build/review/`, `contact_sheet.jpg`; notes in `review_report.md` |
+| Test render | `python build_video.py --range 230 320` | `build/test_render_230-320.mp4` |
+| Full render | `python build_video.py` | `final/story_1080p.mp4`, `story_1080p_nocaptions.mp4`, `captions.srt`, thumbnails, `video_report.json` | Progress and decisions are tracked in `progress.json`.

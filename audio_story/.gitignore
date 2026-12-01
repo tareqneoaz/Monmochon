@@ -11,3 +11,5 @@ captions/png/
 sounds/generated/*.wav
 final/*.wav
 final/stems/
+layers/
+final/*.mp4

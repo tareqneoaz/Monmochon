@@ -368,6 +368,163 @@ def godown_door():
     return 1400, 1600, b
 
 
+# ------------------------------------------------------------------ added for the shot list
+def desk_table():
+    b = P(poly([(0, 0), (1600, 0), (1600, 46), (0, 46)]))
+    for x in (40, 1500):
+        b += P(poly([(x, 46), (x + 50, 46), (x + 50, 700), (x, 700)]))
+    b += P(poly([(100, 46), (1500, 46), (1500, 260), (100, 260)]), "#120E0B")
+    return 1600, 700, g(WOOD, b)
+
+
+def bowl():
+    b = P(smooth([(0, 40), (400, 40), (370, 150), (300, 190), (100, 190), (30, 150)], tension=0.3), "#3A3F46")
+    b += P(smooth([(10, 40), (390, 40), (380, 62), (20, 62)], tension=0.2), "#5A626C")
+    return 400, 200, b
+
+
+def tiffin():
+    b = ""
+    for k in range(3):
+        y = 120 + k * 150
+        b += P(smooth([(20, y), (300, y), (300, y + 140), (20, y + 140)], tension=0.1), "#4C525A")
+        b += P(poly([(14, y + 2), (306, y + 2), (306, y + 14), (14, y + 14)]), "#6A7179")
+    b += P(poly([(0, 90), (320, 90), (320, 120), (0, 120)]), "#5A6068")
+    b += P(smooth([(60, 92), (60, 20), (160, 0), (260, 20), (260, 92), (236, 92), (236, 34), (160, 22), (84, 34), (84, 92)], tension=0.3), "#3E444B")
+    return 320, 580, b
+
+
+def cng():
+    """CNG auto-rickshaw in profile, facing right, 1500 x 1000: rounded hood, open rear sides with
+    a grille door (see-through), one wheel each end in profile."""
+    outer = smooth([(160, 830), (150, 420), (220, 230), (420, 120), (900, 110), (1120, 160), (1260, 300),
+                    (1350, 520), (1420, 700), (1420, 830)], tension=0.25)
+    opening = poly([(330, 300), (900, 290), (905, 720), (330, 720)])
+    screen = poly([(1040, 250), (1190, 320), (1280, 520), (1040, 520)])
+    b = f'<path d="{outer} {opening} {screen}" fill="#1B2A22" fill-rule="evenodd"/>'
+    for k in range(8):                                                                                     # grille door
+        x = 360 + k * 72
+        b += P(poly([(x, 300), (x + 8, 300), (x + 8, 720), (x, 720)]), INK)
+    b += P(poly([(330, 500), (905, 500), (905, 512), (330, 512)]), INK)
+    b += f'<circle cx="420" cy="860" r="120" fill="{INK}"/><circle cx="1260" cy="870" r="100" fill="{INK}"/>'
+    b += P(poly([(1380, 640), (1424, 640), (1424, 676), (1380, 676)]), "#E9D8A8")                          # headlamp
+    return 1500, 1000, b
+
+
+def thana_front():
+    """Police-station front: steps, a lit doorway with a grille gate, a covered porch. 2000 x 1400."""
+    b = P(poly([(0, 300), (2000, 300), (2000, 1400), (0, 1400)]), "#1C1F24")
+    b += P(poly([(-50, 220), (2050, 220), (2050, 320), (-50, 320)]), "#121418")
+    b += P(poly([(820, 560), (1180, 560), (1180, 1180), (820, 1180)]), "#E9C98C")                          # lit doorway
+    for k in range(1, 6):
+        x = 820 + k * 60
+        b += P(poly([(x - 5, 560), (x + 5, 560), (x + 5, 1180), (x - 5, 1180)]), INK)
+    for k in range(5):                                                                                     # steps
+        y = 1180 + k * 44
+        b += P(poly([(700 - k * 40, y), (1300 + k * 40, y), (1300 + k * 40, y + 44), (700 - k * 40, y + 44)]), "#24282E")
+    for x in (560, 1400):
+        b += P(poly([(x, 320), (x + 50, 320), (x + 50, 1180), (x, 1180)]), "#15171B")
+    for x in (200, 1650):
+        b += P(poly([(x, 600), (x + 160, 600), (x + 160, 860), (x, 860)]), "#0C0E11")                      # dark windows
+    return 2000, 1400, b
+
+
+def warehouse_shutter():
+    """Big rolling shutter in a brick-frame opening, 1800 x 1500 (the shutter is a separate panel)."""
+    b = P(poly([(0, 0), (1800, 0), (1800, 1500), (0, 1500)]), "#1E1A17")
+    b += P(poly([(200, 260), (1600, 260), (1600, 1500), (200, 1500)]), "#050505")
+    return 1800, 1500, b
+
+
+def shutter_panel():
+    b = P(poly([(0, 0), (1400, 0), (1400, 1240), (0, 1240)]), TIN)
+    for y in range(0, 1240, 34):
+        b += P(poly([(0, y), (1400, y), (1400, y + 8), (0, y + 8)]), "#1D2126")
+    b += P(poly([(0, 1200), (1400, 1200), (1400, 1240), (0, 1240)]), "#3A3F46")
+    return 1400, 1240, b
+
+
+def key_ribbon():
+    b = f'<path d="M40,20 C120,120 60,240 150,320" fill="none" stroke="#7A1E1C" stroke-width="10"/>'
+    b += f'<circle cx="160" cy="340" r="34" fill="none" stroke="{BRASS}" stroke-width="12"/>'
+    b += P(poly([(180, 360), (196, 350), (300, 470), (284, 480)]), BRASS)
+    b += P(poly([(256, 440), (280, 420), (296, 440), (272, 460)]), BRASS)
+    return 320, 500, b
+
+
+def glass():
+    b = P(poly([(0, 0), (160, 0), (146, 260), (14, 260)]), "#6E8090")
+    b += P(poly([(10, 90), (150, 90), (146, 250), (14, 250)]), "#8DA4B5")
+    b += P(poly([(20, 10), (44, 10), (40, 240), (26, 240)]), "#C8D6E0")
+    return 160, 260, b
+
+
+def stamp_desk():
+    """Ten-years-ago desk detail: a rubber stamp and a stack of papers (no text). 1200 x 600."""
+    b = P(poly([(0, 420), (1200, 420), (1200, 600), (0, 600)]), WOOD)
+    b += P(poly([(200, 380), (760, 360), (780, 420), (210, 430)]), PAPER)
+    b += P(poly([(220, 360), (770, 342), (776, 362), (226, 378)]), "#BDB39E")
+    b += P(smooth([(900, 120), (980, 120), (990, 300), (890, 300)], tension=0.2), "#2A2018")
+    b += P(poly([(860, 300), (1020, 300), (1020, 360), (860, 360)]), "#1A1410")
+    return 1200, 600, b
+
+
+def voucher_bundle():
+    b = ""
+    for k in range(7):
+        y = 300 - k * 22
+        b += P(poly([(60 + k * 3, y), (900 + k * 2, y - 8), (910 + k * 2, y + 16), (64 + k * 3, y + 24)]),
+               PAPER if k % 2 else "#BFB6A2")
+    b += P(poly([(420, 120), (470, 120), (480, 330), (430, 330)]), "#7A1E1C")                              # band
+    return 960, 360, b
+
+
+def hand_lift_board():
+    """Detail: a hand lifting a loose floorboard; the ledger and its key underneath. 1600 x 900.
+    No background: the floor comes from the scene so there is never an edge."""
+    b = P(poly([(460, 320), (1140, 320), (1140, 760), (460, 760)]), "#030303")                             # cavity
+    b += f'<g transform="translate(560,360) scale(0.5)">{ledger_front()[2]}</g>'
+    b += f'<g transform="translate(900,420) scale(0.55)">{key_ribbon()[2]}</g>'
+    b += P(poly([(440, 330), (1160, 300), (1180, 120), (460, 150)]), "#2B241E")                            # board, raised
+    b += g(INK, P(smooth([(1120, 160), (1300, 120), (1600, 150), (1600, 330), (1320, 300), (1180, 260)], tension=0.35))
+           + P(smooth([(1120, 160), (1060, 180), (1040, 230), (1100, 250), (1180, 260)], tension=0.35)))
+    return 1600, 900, b
+
+
+def hand_rest():
+    """A hand coming in from the right and resting flat, fingers forward (seen from above). 1200 x 500."""
+    pts = [(1200, 120), (900, 150), (700, 170), (610, 190)] + finger_stack(600, 170, -230, 4, 52, 6, 0) + \
+          [(640, 400), (760, 400), (950, 380), (1200, 400)]
+    return 1200, 500, g(INK, P(smooth(pts, tension=0.38)))
+
+
+def hands_write_ledger():
+    """Old hands writing in the open red ledger (no legible text), 1400 x 900."""
+    w, h, led = ledger_open_vouchers()
+    b = f'<g transform="translate(100,80)">{led}</g>'
+    pen = P(poly([(860, 300), (880, 292), (1040, 560), (1022, 570)]), "#2A2A2A")
+    hand = P(smooth([(990, 430), (1060, 420), (1180, 470), (1400, 520), (1400, 720), (1200, 700), (1050, 600), (980, 520)], tension=0.35))
+    hand += P(smooth([(980, 520), (940, 470), (960, 430), (1010, 440)], tension=0.35))
+    left = P(smooth([(0, 620), (180, 560), (330, 600), (360, 680), (300, 740), (0, 800)], tension=0.35))
+    return 1400, 900, b + pen + g(INK, hand + left)
+
+
+def rooftops():
+    """Wet tin rooftops of a small town, 3000 x 900 (ridges catch the dawn light)."""
+    import random
+    rnd = random.Random(12)
+    b = ""
+    x = -60
+    while x < 3000:
+        w, h = rnd.randint(180, 380), rnd.randint(120, 360)
+        y0 = 900 - h
+        b += P(poly([(x, 900), (x, y0 + 60), (x + w / 2, y0), (x + w, y0 + 60), (x + w, 900)]), "#101318")
+        b += P(poly([(x, y0 + 60), (x + w / 2, y0), (x + w / 2 + 8, y0 + 4), (x + 10, y0 + 66)]), "#3A4652")
+        x += w - rnd.randint(10, 60)
+    b += P(poly([(1400, 300), (1420, 300), (1420, 900), (1400, 900)]), "#101318")                         # a pole
+    return 3000, 900, b
+
+
 OBJECTS = {
     "ledger_front": ledger_front, "padlock": padlock_detail,
     "padlock_broken": lambda: padlock_detail(True), "ledger_open_vouchers": ledger_open_vouchers,
@@ -378,6 +535,10 @@ OBJECTS = {
     "teacups_plate": teacups_plate, "file_rack": file_rack, "desk_lamp": desk_lamp, "sofa": sofa,
     "tong_stall": tong_stall, "street_light": street_light, "lane_houses": lane_houses,
     "glass_frame": glass_frame, "veranda_railing": veranda_railing, "godown_door": godown_door,
+    "desk_table": desk_table, "bowl": bowl, "tiffin": tiffin, "cng": cng, "thana_front": thana_front,
+    "warehouse_shutter": warehouse_shutter, "shutter_panel": shutter_panel, "key_ribbon": key_ribbon,
+    "glass": glass, "stamp_desk": stamp_desk, "voucher_bundle": voucher_bundle,
+    "hand_lift_board": hand_lift_board, "hand_rest": hand_rest, "hands_write_ledger": hands_write_ledger, "rooftops": rooftops,
 }
 
 

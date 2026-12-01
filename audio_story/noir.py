@@ -374,3 +374,69 @@ def overlay_rgba(frame8: np.ndarray, rgba8: np.ndarray, y: int, opacity=1.0) -> 
     reg = frame8[y:y + h].astype(np.float32)
     frame8[y:y + h] = np.clip(rgba8[..., :3].astype(np.float32) * a + reg * (1 - a) + 0.5, 0, 255).astype(np.uint8)
     return frame8
+
+
+# ------------------------------------------------------------------ rain + layer animation
+@dataclass
+class Rain:
+    n: int = 420
+    angle: float = 12.0              # degrees from vertical (+ = falling to the right)
+    length: tuple = (26.0, 60.0)
+    speed: float = 1500.0            # px / s
+    region: tuple = (0, 0, LW, LH)
+    color: tuple = (0.62, 0.70, 0.80)
+    alpha: float = 0.35
+    seed: int = 7
+
+    def __post_init__(self):
+        r = np.random.default_rng(self.seed)
+        x0, y0, x1, y1 = self.region
+        self.p = np.c_[r.uniform(x0, x1, self.n), r.uniform(y0, y1, self.n)].astype(np.float32)
+        self.L = r.uniform(*self.length, self.n).astype(np.float32)
+        self.a = r.uniform(0.35, 1.0, self.n).astype(np.float32)
+        self.v = r.uniform(0.85, 1.15, self.n).astype(np.float32)
+
+    def draw(self, t: float, field_: np.ndarray | None = None) -> np.ndarray:
+        """Straight RGBA layer of rain streaks (lit by the light field when given)."""
+        x0, y0, x1, y1 = self.region
+        ang = math.radians(self.angle)
+        dx, dy = math.sin(ang), math.cos(ang)
+        out = np.zeros((LH, LW), np.float32)
+        h = y1 - y0
+        for (px, py), L, a, v in zip(self.p, self.L, self.a, self.v):
+            d = (py - y0 + self.speed * v * t) % h
+            y = y0 + d
+            x = x0 + (px - x0 + d * dx / max(dy, 1e-3)) % (x1 - x0)
+            cv2.line(out, (int(x * 4), int(y * 4)), (int((x - dx * L) * 4), int((y - dy * L) * 4)),
+                     float(a), 1, cv2.LINE_AA, 2)
+        col = np.broadcast_to(np.array(self.color, np.float32), (LH, LW, 3)).copy()
+        if field_ is not None:
+            col = col * np.clip(0.35 + field_ * 1.2, 0, 2.5)
+        return np.dstack([col, np.clip(out * self.alpha, 0, 1)]).astype(np.float32)
+
+
+def animate_layer(rgba: np.ndarray, spec: dict, t: float) -> np.ndarray:
+    """Apply a data-driven transform to a layer canvas at shot time t.
+    kinds: rotate {center, a0, a1, t0, t1} | translate {d0, d1, t0, t1} |
+           spin {center, deg_per_s} | pendulum {center, amp, period} | loop_translate {d0, d1, period}"""
+    k = spec["kind"]
+    if k in ("rotate", "translate"):
+        u = smootherstep((t - spec["t0"]) / max(spec["t1"] - spec["t0"], 1e-6))
+    if k == "rotate":
+        ang = spec["a0"] + (spec["a1"] - spec["a0"]) * u
+        M = cv2.getRotationMatrix2D(tuple(spec["center"]), ang, 1.0)
+    elif k == "spin":
+        M = cv2.getRotationMatrix2D(tuple(spec["center"]), spec["deg_per_s"] * t, 1.0)
+    elif k == "pendulum":
+        M = cv2.getRotationMatrix2D(tuple(spec["center"]), spec["amp"] * math.sin(2 * math.pi * t / spec["period"]), 1.0)
+    elif k == "translate":
+        d = [spec["d0"][i] + (spec["d1"][i] - spec["d0"][i]) * u for i in (0, 1)]
+        M = np.float32([[1, 0, d[0]], [0, 1, d[1]]])
+    elif k == "loop_translate":
+        u = (t % spec["period"]) / spec["period"]
+        d = [spec["d0"][i] + (spec["d1"][i] - spec["d0"][i]) * u for i in (0, 1)]
+        M = np.float32([[1, 0, d[0]], [0, 1, d[1]]])
+    else:
+        return rgba
+    return cv2.warpAffine(rgba, np.float32(M), (rgba.shape[1], rgba.shape[0]), flags=cv2.INTER_LINEAR,
+                          borderMode=cv2.BORDER_CONSTANT)
