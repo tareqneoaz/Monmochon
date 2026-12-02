@@ -318,5 +318,125 @@
   "peak_dbfs": -11.2,
   "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
   "license": "own work"
+ },
+ "tin_door_shut_a.wav": {
+  "key": "tin_door_shut",
+  "variant": "a",
+  "seconds": 1.65,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -7.6,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "tin_door_shut_b.wav": {
+  "key": "tin_door_shut",
+  "variant": "b",
+  "seconds": 1.65,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -7.0,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "lock_smash_a.wav": {
+  "key": "lock_smash",
+  "variant": "a",
+  "seconds": 1.25,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -1.1,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "lock_smash_b.wav": {
+  "key": "lock_smash",
+  "variant": "b",
+  "seconds": 1.25,
+  "loop": false,
+  "lufs": -23.1,
+  "peak_dbfs": -1.0,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "page_flip_a.wav": {
+  "key": "page_flip",
+  "variant": "a",
+  "seconds": 0.95,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -10.3,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "page_flip_b.wav": {
+  "key": "page_flip",
+  "variant": "b",
+  "seconds": 0.95,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -11.1,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "police_siren_a.wav": {
+  "key": "police_siren",
+  "variant": "a",
+  "seconds": 22.4,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -9.6,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "police_siren_b.wav": {
+  "key": "police_siren",
+  "variant": "b",
+  "seconds": 22.4,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -10.4,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "shelf_crash_a.wav": {
+  "key": "shelf_crash",
+  "variant": "a",
+  "seconds": 2.4,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -7.8,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "shelf_crash_b.wav": {
+  "key": "shelf_crash",
+  "variant": "b",
+  "seconds": 2.4,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -7.0,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "tin_door_burst_a.wav": {
+  "key": "tin_door_burst",
+  "variant": "a",
+  "seconds": 1.8,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -3.3,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "tin_door_burst_b.wav": {
+  "key": "tin_door_burst",
+  "variant": "b",
+  "seconds": 1.8,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -2.8,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
  }
 }

@@ -1,5 +1,9 @@
 # Sounds that need a real recording
 
+**Status (Dec 2):** at your request the six action sounds (X03-X08) are now **synthesized** and in
+the mix. A real recording dropped into `sounds/library/<cue_id>.wav` still replaces any of them
+automatically. Only `A09_bazaar_street_day` is still silent.
+
 These can't be made convincingly with synthesis, so they stay **silent** until a file exists.
 To add one, save it in `sounds/library/` named exactly after its cue (for example
 `X03_tin_door_shut.wav`; wav, flac, mp3 or ogg all work), then run `python mix.py`. A library

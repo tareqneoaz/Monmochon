@@ -17,5 +17,11 @@
  "M04_menace_drone": "M04",
  "M05_standoff_build": "M05",
  "M06_resolution_warm": "M06",
- "M07_tender_dusk": "M07"
+ "M07_tender_dusk": "M07",
+ "X03_tin_door_shut": "tin_door_shut",
+ "X04_lock_smash": "lock_smash",
+ "X05_page_flip": "page_flip",
+ "X06_police_siren": "police_siren",
+ "X07_shelf_crash": "shelf_crash",
+ "X08_tin_door_burst": "tin_door_burst"
 }

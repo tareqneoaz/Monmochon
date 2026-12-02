@@ -20,13 +20,7 @@
  "samples": 19081440,
  "duration_s": 397.53,
  "silent_cues": [
-  "A09_bazaar_street_day",
-  "X03_tin_door_shut",
-  "X04_lock_smash",
-  "X05_page_flip",
-  "X06_police_siren",
-  "X07_shelf_crash",
-  "X08_tin_door_burst"
+  "A09_bazaar_street_day"
  ],
  "sources": [
   {
@@ -88,6 +82,36 @@
    "cue": "X02_thunder_9pm",
    "source": "sounds/generated/thunder_b.wav",
    "how": "generated/thunder_b"
+  },
+  {
+   "cue": "X03_tin_door_shut",
+   "source": "sounds/generated/tin_door_shut_a.wav",
+   "how": "generated/tin_door_shut_a"
+  },
+  {
+   "cue": "X04_lock_smash",
+   "source": "sounds/generated/lock_smash_a.wav",
+   "how": "generated/lock_smash_a"
+  },
+  {
+   "cue": "X05_page_flip",
+   "source": "sounds/generated/page_flip_a.wav",
+   "how": "generated/page_flip_a"
+  },
+  {
+   "cue": "X06_police_siren",
+   "source": "sounds/generated/police_siren_a.wav",
+   "how": "generated/police_siren_a"
+  },
+  {
+   "cue": "X07_shelf_crash",
+   "source": "sounds/generated/shelf_crash_a.wav",
+   "how": "generated/shelf_crash_a"
+  },
+  {
+   "cue": "X08_tin_door_burst",
+   "source": "sounds/generated/tin_door_burst_a.wav",
+   "how": "generated/tin_door_burst_a"
   },
   {
    "cue": "M01_cold_open_drone",

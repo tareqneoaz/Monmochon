@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 3,
  "voice": "voice.wav",
  "timeline": "identical to voice.wav (0-397.53 s); no intro/outro/offset",
  "gain_reference": "gain_db = cue loudness (LUFS over its active span) minus voice integrated loudness (-20.4 LUFS). For music and ambience it is the unducked level in pauses.",
@@ -272,7 +272,7 @@
    "fade_out": 0.4,
    "loop": false,
    "reason": "The trap closes - they are locked in.",
-   "source_plan": "needs_real_sound"
+   "source_plan": "synth (user chose synthesis on Dec 2; a real recording in sounds/library/ still overrides)"
   },
   {
    "id": "X04_lock_smash",
@@ -286,12 +286,12 @@
     "iron bar strike metal",
     "lock break"
    ],
-   "gain_db": -17,
+   "gain_db": -16,
    "fade_in": 0.0,
    "fade_out": 0.3,
    "loop": false,
    "reason": "Matin breaks the ledger open - the bait is taken.",
-   "source_plan": "needs_real_sound"
+   "source_plan": "synth (user chose synthesis on Dec 2; a real recording in sounds/library/ still overrides)"
   },
   {
    "id": "X05_page_flip",
@@ -309,7 +309,7 @@
    "fade_out": 0.2,
    "loop": false,
    "reason": "The moment he sees blank vouchers.",
-   "source_plan": "needs_real_sound"
+   "source_plan": "synth (user chose synthesis on Dec 2; a real recording in sounds/library/ still overrides)"
   },
   {
    "id": "X06_police_siren",
@@ -323,12 +323,12 @@
     "siren distant rain",
     "police car arrive"
    ],
-   "gain_db": -20,
+   "gain_db": -16,
    "fade_in": 1.5,
    "fade_out": 3.0,
    "loop": false,
    "reason": "Rescue arrives; raises urgency through the fight.",
-   "source_plan": "needs_real_sound"
+   "source_plan": "synth (user chose synthesis on Dec 2; a real recording in sounds/library/ still overrides)"
   },
   {
    "id": "X07_shelf_crash",
@@ -346,7 +346,7 @@
    "fade_out": 0.6,
    "loop": false,
    "reason": "Tanvir's one physical act of defense - the climax action.",
-   "source_plan": "needs_real_sound"
+   "source_plan": "synth (user chose synthesis on Dec 2; a real recording in sounds/library/ still overrides)"
   },
   {
    "id": "X08_tin_door_burst",
@@ -364,7 +364,7 @@
    "fade_out": 0.5,
    "loop": false,
    "reason": "Police, Raisa and the shopkeepers break in - the turn to safety.",
-   "source_plan": "needs_real_sound"
+   "source_plan": "synth (user chose synthesis on Dec 2; a real recording in sounds/library/ still overrides)"
   },
   {
    "id": "M01_cold_open_drone",

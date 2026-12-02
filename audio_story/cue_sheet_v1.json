@@ -1,0 +1,496 @@
+{
+ "version": 1,
+ "voice": "voice.wav",
+ "timeline": "identical to voice.wav (0-397.53 s); no intro/outro/offset",
+ "gain_reference": "gain_db = cue loudness (LUFS over its active span) minus voice integrated loudness (-20.4 LUFS). For music and ambience it is the unducked level in pauses.",
+ "ducking": {
+  "music_db": 7,
+  "ambience_db": 3,
+  "attack_s": 0.15,
+  "release_s": 0.6,
+  "note": "voice-driven; applied in mix.py"
+ },
+ "max_simultaneous_sfx": 2,
+ "cues": [
+  {
+   "id": "A01_storm_shop",
+   "start": 0.0,
+   "end": 39.4,
+   "layer": "ambience",
+   "description": "Heavy monsoon rain on a corrugated tin roof, heard from inside a small shop: dense patter, occasional heavier gusts, no thunder in the bed. Close but not harsh; roll off highs above ~9 kHz. Avoid white-noise hiss and obvious loop points.",
+   "library_keywords": [
+    "rain tin roof",
+    "heavy rain interior",
+    "monsoon rain shed",
+    "rain corrugated metal"
+   ],
+   "gain_db": -26,
+   "fade_in": 0.3,
+   "fade_out": 1.2,
+   "loop": true,
+   "reason": "Cold open: the storm traps him in the shop.",
+   "source_plan": "synth"
+  },
+  {
+   "id": "A02_quarters_night",
+   "start": 39.4,
+   "end": 66.95,
+   "layer": "ambience",
+   "description": "Mofussil night through an open window during a power cut: sparse crickets and frogs far off, faint still air, no fan (load-shedding). Very sparse; nothing rhythmic.",
+   "library_keywords": [
+    "night crickets village",
+    "rural night ambience",
+    "frogs crickets distant",
+    "bangladesh village night"
+   ],
+   "gain_db": -30,
+   "fade_in": 1.2,
+   "fade_out": 1.0,
+   "loop": true,
+   "reason": "First night in Shitolganj: quiet, powerless, why Raisa is fed up.",
+   "source_plan": "synth"
+  },
+  {
+   "id": "A03_old_shop",
+   "start": 66.95,
+   "end": 120.7,
+   "layer": "ambience",
+   "description": "Dim cramped shop interior in an old bazaar: low room tone, very faint distant street murmur low-passed below ~1.5 kHz (no intelligible voices). Stays the same through the montage and the evening.",
+   "library_keywords": [
+    "small shop room tone",
+    "bazaar distant murmur",
+    "indoor shop ambience",
+    "market far background"
+   ],
+   "gain_db": -30,
+   "fade_in": 1.0,
+   "fade_out": 0.8,
+   "loop": true,
+   "reason": "Karim's shop becomes the story's center; quiet so the dialogue stays intimate.",
+   "source_plan": "synth"
+  },
+  {
+   "id": "A04_morning_shop",
+   "start": 127.9,
+   "end": 139.2,
+   "layer": "ambience",
+   "description": "Early morning outside a half-shuttered shop: soft open air, very light breeze, quiet. (Optional real upgrade: a few distant crows.)",
+   "library_keywords": [
+    "morning air quiet",
+    "early morning outdoor",
+    "crows distant morning",
+    "quiet street dawn"
+   ],
+   "gain_db": -30,
+   "fade_in": 0.8,
+   "fade_out": 0.8,
+   "loop": true,
+   "reason": "Next morning: emptiness - Karim is missing.",
+   "source_plan": "synth"
+  },
+  {
+   "id": "A05_bank_office",
+   "start": 139.0,
+   "end": 172.6,
+   "layer": "ambience",
+   "description": "Small-town bank office: ceiling fan hum and gentle air movement, faint electrical hum, light room reverb. No typing, no phones.",
+   "library_keywords": [
+    "ceiling fan hum",
+    "office room tone fan",
+    "bank office ambience",
+    "fan whir indoor"
+   ],
+   "gain_db": -29,
+   "fade_in": 1.0,
+   "fade_out": 0.8,
+   "loop": true,
+   "reason": "Bank archive: the fraud is uncovered under a plain office fan.",
+   "source_plan": "synth"
+  },
+  {
+   "id": "A06_quarters_day",
+   "start": 172.6,
+   "end": 205.4,
+   "layer": "ambience",
+   "description": "Quarters living room in the afternoon: ceiling fan (slower, older than the bank's), soft room tone. Keeps running quietly under the whisper.",
+   "library_keywords": [
+    "ceiling fan slow",
+    "living room fan hum",
+    "home room tone afternoon",
+    "indoor fan ambience"
+   ],
+   "gain_db": -29,
+   "fade_in": 0.8,
+   "fade_out": 1.0,
+   "loop": true,
+   "reason": "Matin in their home: the ordinary fan makes the intrusion feel worse.",
+   "source_plan": "synth"
+  },
+  {
+   "id": "A07a_storm_shop_9pm",
+   "start": 205.6,
+   "end": 253.0,
+   "layer": "ambience",
+   "description": "Same storm-on-tin-roof bed as A01 (same location), slightly heavier. Fades out fast over the last 0.6 s.",
+   "library_keywords": [
+    "rain tin roof",
+    "heavy rain interior",
+    "storm rain shed",
+    "rain corrugated metal"
+   ],
+   "gain_db": -26,
+   "fade_in": 1.0,
+   "fade_out": 0.6,
+   "loop": true,
+   "reason": "9 PM: we are back in the cold-open scene.",
+   "source_plan": "synth (reuse A01 sound)"
+  },
+  {
+   "id": "A07b_storm_shop_after_reveal",
+   "start": 254.0,
+   "end": 305.2,
+   "layer": "ambience",
+   "description": "Same storm bed returning after the reveal's silence, rising back over ~2.5 s. Continues under the siren and the fight; ends as police burst in.",
+   "library_keywords": [
+    "rain tin roof",
+    "heavy rain interior",
+    "storm rain shed"
+   ],
+   "gain_db": -26,
+   "fade_in": 2.5,
+   "fade_out": 0.8,
+   "loop": true,
+   "reason": "The world comes back after the reveal; the storm carries the action.",
+   "source_plan": "synth (reuse A01 sound)"
+  },
+  {
+   "id": "A08_rain_easing",
+   "start": 304.8,
+   "end": 317.3,
+   "layer": "ambience",
+   "description": "Lighter, thinning rain with drips off the eaves; calmer, less dense than A01.",
+   "library_keywords": [
+    "light rain drips",
+    "rain easing",
+    "after rain drips eaves",
+    "gentle rain"
+   ],
+   "gain_db": -30,
+   "fade_in": 1.0,
+   "fade_out": 1.5,
+   "loop": true,
+   "reason": "Rescue: the storm is passing.",
+   "source_plan": "synth"
+  },
+  {
+   "id": "A09_bazaar_street_day",
+   "start": 333.2,
+   "end": 351.0,
+   "layer": "ambience",
+   "description": "Daytime Bangladeshi market road, medium distance: indistinct chatter, a few rickshaw bells, an occasional distant horn. Nothing close or loud; no music from shops.",
+   "library_keywords": [
+    "bangladesh market street",
+    "rickshaw bell street",
+    "dhaka bazaar ambience",
+    "south asia market crowd"
+   ],
+   "gain_db": -28,
+   "fade_in": 1.0,
+   "fade_out": 1.0,
+   "loop": true,
+   "reason": "The shop now stands on the main road, open and alive.",
+   "source_plan": "needs_real_sound (fallback: no ambience)"
+  },
+  {
+   "id": "A10_veranda_dusk",
+   "start": 351.3,
+   "end": 380.3,
+   "layer": "ambience",
+   "description": "Evening on a small-town veranda: soft breeze, first crickets starting, very sparse. (Optional real upgrade: distant crows settling.) No azan - the script does not mention it.",
+   "library_keywords": [
+    "dusk ambience veranda",
+    "evening crickets breeze",
+    "village evening",
+    "crows evening distant"
+   ],
+   "gain_db": -30,
+   "fade_in": 1.2,
+   "fade_out": 1.5,
+   "loop": true,
+   "reason": "Peaceful ending at home; the town has become theirs.",
+   "source_plan": "synth"
+  },
+  {
+   "id": "X01_thunder_far",
+   "start": 6.95,
+   "end": 13.0,
+   "layer": "sfx",
+   "description": "Distant thunder roll, low and long, no sharp crack. Sits in the pause after #1 and decays under #2.",
+   "library_keywords": [
+    "distant thunder roll",
+    "thunder rumble far",
+    "low thunder"
+   ],
+   "gain_db": -22,
+   "fade_in": 0.05,
+   "fade_out": 2.5,
+   "loop": false,
+   "reason": "Seals the storm in the first seconds and the danger outside.",
+   "source_plan": "synth (real preferred)"
+  },
+  {
+   "id": "X02_thunder_9pm",
+   "start": 206.65,
+   "end": 212.0,
+   "layer": "sfx",
+   "description": "Same distant thunder (variant b) in the pause after 'রাত নয়টা।'.",
+   "library_keywords": [
+    "distant thunder roll",
+    "thunder rumble far"
+   ],
+   "gain_db": -21,
+   "fade_in": 0.05,
+   "fade_out": 2.5,
+   "loop": false,
+   "reason": "Echoes the cold open: this is that night.",
+   "source_plan": "synth (real preferred)"
+  },
+  {
+   "id": "X03_tin_door_shut",
+   "start": 213.35,
+   "end": 215.0,
+   "layer": "sfx",
+   "description": "Corrugated tin shop door pulled shut and a bolt slid: metallic rattle and clank, close, in the room. On 'আটকে দিল'.",
+   "library_keywords": [
+    "tin door slam",
+    "corrugated metal door shut",
+    "shop shutter close",
+    "metal latch bolt"
+   ],
+   "gain_db": -18,
+   "fade_in": 0.0,
+   "fade_out": 0.4,
+   "loop": false,
+   "reason": "The trap closes - they are locked in.",
+   "source_plan": "needs_real_sound"
+  },
+  {
+   "id": "X04_lock_smash",
+   "start": 241.75,
+   "end": 243.0,
+   "layer": "sfx",
+   "description": "One heavy iron-rod blow on a small brass padlock: hard metal hit, lock snapping, short. On 'বাড়িতে'.",
+   "library_keywords": [
+    "padlock smash",
+    "metal hit lock break",
+    "iron bar strike metal",
+    "lock break"
+   ],
+   "gain_db": -17,
+   "fade_in": 0.0,
+   "fade_out": 0.3,
+   "loop": false,
+   "reason": "Matin breaks the ledger open - the bait is taken.",
+   "source_plan": "needs_real_sound"
+  },
+  {
+   "id": "X05_page_flip",
+   "start": 244.25,
+   "end": 245.2,
+   "layer": "sfx",
+   "description": "Quick flip of several old paper pages in a thick ledger, close. Just before 'পাতা উল্টেই'.",
+   "library_keywords": [
+    "page flip book",
+    "paper pages turning",
+    "ledger page turn"
+   ],
+   "gain_db": -22,
+   "fade_in": 0.0,
+   "fade_out": 0.2,
+   "loop": false,
+   "reason": "The moment he sees blank vouchers.",
+   "source_plan": "needs_real_sound"
+  },
+  {
+   "id": "X06_police_siren",
+   "start": 285.6,
+   "end": 308.0,
+   "layer": "sfx",
+   "description": "Bangladeshi police vehicle siren approaching from a distance through rain, muffled by walls, getting closer; engine idle at the end. Starts on 'সাইরেন'.",
+   "library_keywords": [
+    "police siren approaching",
+    "bangladesh police siren",
+    "siren distant rain",
+    "police car arrive"
+   ],
+   "gain_db": -20,
+   "fade_in": 1.5,
+   "fade_out": 3.0,
+   "loop": false,
+   "reason": "Rescue arrives; raises urgency through the fight.",
+   "source_plan": "needs_real_sound"
+  },
+  {
+   "id": "X07_shelf_crash",
+   "start": 296.1,
+   "end": 298.5,
+   "layer": "sfx",
+   "description": "Heavy wooden shop shelf toppling onto a person: wood crash, small items scattering, a dull body thud. On 'ঠেলে দিলাম'.",
+   "library_keywords": [
+    "wooden shelf crash",
+    "furniture fall crash",
+    "wood shelf topple items"
+   ],
+   "gain_db": -16,
+   "fade_in": 0.0,
+   "fade_out": 0.6,
+   "loop": false,
+   "reason": "Tanvir's one physical act of defense - the climax action.",
+   "source_plan": "needs_real_sound"
+  },
+  {
+   "id": "X08_tin_door_burst",
+   "start": 301.2,
+   "end": 303.0,
+   "layer": "sfx",
+   "description": "Tin door forced open from outside: violent metal bang and rattle, close. On 'দরজা ভেঙে'.",
+   "library_keywords": [
+    "metal door kicked open",
+    "tin door break",
+    "door burst bang metal"
+   ],
+   "gain_db": -17,
+   "fade_in": 0.0,
+   "fade_out": 0.5,
+   "loop": false,
+   "reason": "Police, Raisa and the shopkeepers break in - the turn to safety.",
+   "source_plan": "needs_real_sound"
+  },
+  {
+   "id": "M01_cold_open_drone",
+   "start": 11.4,
+   "end": 28.0,
+   "layer": "music",
+   "description": "Low sustained drone (cello-like, ~55-70 Hz root, slow beating), no melody, no percussion. Rises slowly. Exits in the pause before 'আমি শূন্য কাঠের চেয়ারটার...'.",
+   "library_keywords": [
+    "dark drone low",
+    "tension drone cinematic",
+    "suspense pad low"
+   ],
+   "gain_db": -24,
+   "fade_in": 2.5,
+   "fade_out": 0.8,
+   "loop": true,
+   "reason": "Matin appears; underscores the threat without melodrama.",
+   "source_plan": "synth"
+  },
+  {
+   "id": "M02_unease_pulse",
+   "start": 106.9,
+   "end": 120.9,
+   "layer": "music",
+   "description": "Very quiet pad with a slow, soft low pulse (~50 bpm heartbeat feel), dissonant second on top. Exits before the subscribe aside.",
+   "library_keywords": [
+    "unease pad pulse",
+    "suspense heartbeat low",
+    "dark ambient pulse"
+   ],
+   "gain_db": -25,
+   "fade_in": 2.0,
+   "fade_out": 0.8,
+   "loop": true,
+   "reason": "First sign of danger: the hidden papers and Matin watching.",
+   "source_plan": "synth"
+  },
+  {
+   "id": "M03_grave_pad",
+   "start": 149.5,
+   "end": 172.4,
+   "layer": "music",
+   "description": "Somber minor pad, slow movement, warm low strings feel. No hits.",
+   "library_keywords": [
+    "sad minor pad",
+    "somber ambient strings",
+    "grief drone"
+   ],
+   "gain_db": -24,
+   "fade_in": 2.5,
+   "fade_out": 1.0,
+   "loop": true,
+   "reason": "The injustice done to Karim is revealed.",
+   "source_plan": "synth"
+  },
+  {
+   "id": "M04_menace_drone",
+   "start": 179.7,
+   "end": 196.0,
+   "layer": "music",
+   "description": "Thin, low menace drone with slight detune; quieter than M01. Exits before the whispered handover.",
+   "library_keywords": [
+    "menace drone",
+    "dark tension low",
+    "sinister pad"
+   ],
+   "gain_db": -25,
+   "fade_in": 1.5,
+   "fade_out": 1.0,
+   "loop": true,
+   "reason": "Matin's threat in their own living room.",
+   "source_plan": "synth"
+  },
+  {
+   "id": "M05_standoff_build",
+   "start": 214.4,
+   "end": 253.0,
+   "layer": "music",
+   "description": "Slow-building tension drone: low root plus a rising high harmonic and slow tremolo, crescendo of ~4 dB across the cue. Cuts out fast (0.4 s) at the end of 'আসল কাগজ কই?'.",
+   "library_keywords": [
+    "tension build drone",
+    "suspense rise",
+    "cinematic tension crescendo"
+   ],
+   "gain_db": -24,
+   "fade_in": 2.0,
+   "fade_out": 0.4,
+   "loop": true,
+   "reason": "Builds the standoff, then drops away to make the silence before the reveal.",
+   "source_plan": "synth"
+  },
+  {
+   "id": "M06_resolution_warm",
+   "start": 316.6,
+   "end": 350.9,
+   "layer": "music",
+   "description": "Warm major pad (open fifths, soft), slow chord changes every ~8 s. Calm, not triumphant.",
+   "library_keywords": [
+    "warm ambient pad",
+    "hopeful pad soft",
+    "gentle resolution music"
+   ],
+   "gain_db": -24,
+   "fade_in": 3.0,
+   "fade_out": 1.2,
+   "loop": true,
+   "reason": "Justice and restoration, after the narration has earned it.",
+   "source_plan": "synth"
+  },
+  {
+   "id": "M07_tender_dusk",
+   "start": 351.0,
+   "end": 397.5,
+   "layer": "music",
+   "description": "Tender, sparse pad continuing the M06 palette, a little brighter; gentle and slow. Fades out to the file's end.",
+   "library_keywords": [
+    "tender ambient pad",
+    "soft evening music",
+    "gentle warm pad"
+   ],
+   "gain_db": -25,
+   "fade_in": 1.5,
+   "fade_out": 3.5,
+   "loop": true,
+   "reason": "The veranda ending and the outro.",
+   "source_plan": "synth"
+  }
+ ]
+}

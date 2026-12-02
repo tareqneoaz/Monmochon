@@ -399,6 +399,150 @@ def tender(dur, seed):
     return y * np.clip((dur - t) / 3.0, 0, 1)[:, None]
 
 
+# ------------------------------------------------------------------ action sfx (user approved synthesis)
+def modes(n, freqs, decays, amps, t0=0.0, rng=None):
+    """Sum of exponentially decaying sinusoids (a struck object) starting at t0."""
+    t = np.arange(n) / SR
+    y = np.zeros(n)
+    for f, d, a in zip(freqs, decays, amps):
+        ph = 0 if rng is None else rng.uniform(0, 2 * np.pi)
+        tt = np.maximum(t - t0, 0)
+        y += a * np.sin(2 * np.pi * f * tt + ph) * np.exp(-tt / d) * (t >= t0)
+    return y
+
+
+def burst(n, t0, dur, lo, hi, rng, amp=1.0, shape=0.004):
+    """Band-limited noise burst with a fast attack and exponential decay."""
+    t = np.arange(n) / SR
+    tt = t - t0
+    env = np.where(tt < 0, 0, np.where(tt < shape, tt / shape, np.exp(-(tt - shape) / dur)))
+    return filt(white(n, rng) * env, "bandpass", [lo, hi], 2) * amp
+
+
+def small_room(y, rng, mix=0.22):
+    return reverb(y, rng, 0.7, mix, 6.0, 6000)
+
+
+def metal_hit(n, t0, rng, base=180, count=14, spread=(1.0, 18.0), decay=(0.05, 0.6), amp=1.0):
+    f = base * rng.uniform(*spread, count)
+    return modes(n, f, rng.uniform(*decay, count) * (300 / np.maximum(f, 300)) ** 0.5,
+                 rng.uniform(0.2, 1.0, count) * amp / count * 3, t0, rng)
+
+
+def wood_hit(n, t0, rng, amp=1.0):
+    f = rng.uniform(110, 700, 6)
+    return modes(n, f, rng.uniform(0.03, 0.12, 6), rng.uniform(0.3, 1.0, 6) * amp / 2, t0, rng) + \
+        burst(n, t0, 0.03, 200, 2500, rng, 0.5 * amp)
+
+
+def tin_door_shut(dur, seed):
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR)
+    y = metal_hit(n, 0.02, rng, base=140, count=22, decay=(0.08, 0.7), amp=1.2)
+    y += burst(n, 0.02, 0.05, 60, 400, rng, 1.4)                       # thump of the sheet
+    for k in range(14):                                                 # corrugated rattle
+        tk = 0.06 + k * rng.uniform(0.035, 0.06)
+        y += metal_hit(n, tk, rng, base=400, count=5, decay=(0.01, 0.06), amp=0.5 * np.exp(-k / 5))
+    tb = 0.85
+    t = np.arange(n) / SR
+    slide = (t > tb) & (t < tb + 0.22)
+    y += filt(white(n, rng) * slide * 0.25, "bandpass", [1500, 5000], 2)   # bolt slides
+    y += metal_hit(n, tb + 0.22, rng, base=900, count=6, decay=(0.02, 0.12), amp=0.8)  # clank home
+    y = small_room(y, rng)
+    return stereo(y, np.roll(y, 40))
+
+
+def lock_smash(dur, seed):
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR)
+    y = burst(n, 0.01, 0.004, 2000, 12000, rng, 2.0)                    # hard transient
+    y += metal_hit(n, 0.01, rng, base=1100, count=12, spread=(1.0, 5.5), decay=(0.05, 0.45), amp=1.4)  # brass ring
+    y += burst(n, 0.01, 0.06, 50, 300, rng, 1.0)                        # rod thud
+    for tk in (0.17, 0.26, 0.31, 0.44):                                 # lock snaps, falls
+        y += metal_hit(n, tk, rng, base=1600, count=5, spread=(1.0, 3.0), decay=(0.01, 0.08), amp=0.6)
+    y = small_room(y, rng, 0.18)
+    return stereo(y, np.roll(y, 25))
+
+
+def page_flip(dur, seed):
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    y = np.zeros(n)
+    tk = 0.03
+    for _ in range(int(rng.integers(3, 5))):      # 3-4 distinct flips, small gaps between them
+        if tk > dur - 0.12:
+            break
+        L = rng.uniform(0.09, 0.14)
+        env = np.clip((t - tk) / L, 0, 1)
+        env = np.sin(np.pi * env) ** 2 * ((t >= tk) & (t <= tk + L))
+        y += filt(white(n, rng) * env, "bandpass", [900, 9000], 2) * rng.uniform(0.6, 1.0)
+        crinkle = (rng.random(n) < 0.002) * ((t >= tk) & (t <= tk + L)) * rng.uniform(0.5, 1.5, n)
+        y += filt(crinkle, "highpass", 3000, 2) * 0.6
+        tk += L + rng.uniform(0.06, 0.12)
+    y = small_room(y, rng, 0.12)
+    return stereo(y, np.roll(y, 18))
+
+
+def police_siren(dur, seed):
+    """Two-tone wail approaching from a distance, muffled by walls and rain; engine idle at the end."""
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    period = 2.8 if seed % 2 else 3.4
+    f = 700 + 550 * (0.5 - 0.5 * np.cos(2 * np.pi * t / period))      # wail sweep
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    tone = np.sign(np.sin(ph)) * 0.35 + np.sin(ph) * 0.65               # square-ish horn timbre
+    tone += 0.3 * np.sin(2 * ph)
+    u = np.clip(t / (dur * 0.6), 0, 1)                                   # approaches, then waits outside
+    near = filt(tone, "lowpass", 2600, 2)
+    far = filt(tone, "lowpass", 1200, 4)
+    y = far * (1 - u) + near * u
+    y *= (0.55 + 0.45 * u)                    # audible from the first second (on the word), louder as it nears
+    idle = filt(brown(n, rng), "lowpass", 90, 2) * (np.clip((t - dur * 0.55) / 2.0, 0, 1)) * 0.6
+    y = reverb(y + idle, rng, 1.6, 0.35, 2.2, 3500)
+    return stereo(y, np.roll(y, int(0.004 * SR)))
+
+
+def shelf_crash(dur, seed):
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR)
+    y = burst(n, 0.04, 0.12, 40, 220, rng, 1.6)                          # body thud / heavy fall
+    for tk in (0.04, 0.09, 0.16, 0.30):                                  # wood frame impacts
+        y += wood_hit(n, tk, rng, amp=1.2)
+    for _ in range(26):                                                  # tins and jars scatter
+        tk = 0.12 + rng.exponential(0.35)
+        if tk < dur - 0.1:
+            if rng.random() < 0.6:
+                y += metal_hit(n, tk, rng, base=rng.uniform(500, 1400), count=5, spread=(1.0, 3.5), decay=(0.02, 0.15), amp=rng.uniform(0.2, 0.6))
+            else:
+                y += wood_hit(n, tk, rng, amp=rng.uniform(0.2, 0.5))
+    t = np.arange(n) / SR
+    y += filt(white(n, rng), "bandpass", [300, 3000], 2) * np.exp(-np.maximum(t - 0.3, 0) / 0.6) * (t > 0.3) * 0.06  # settling
+    y = small_room(y, rng, 0.2)
+    return stereo(y, np.roll(y, 30))
+
+
+def tin_door_burst(dur, seed):
+    rng = np.random.default_rng(seed)
+    n = int(dur * SR)
+    y = burst(n, 0.01, 0.05, 2000, 10000, rng, 1.2)
+    y += metal_hit(n, 0.01, rng, base=120, count=26, decay=(0.1, 0.9), amp=1.6)
+    y += burst(n, 0.01, 0.09, 40, 300, rng, 1.8)
+    y += wood_hit(n, 0.03, rng, amp=1.0)                                 # frame cracks
+    for k in range(20):
+        tk = 0.05 + k * rng.uniform(0.03, 0.055)
+        y += metal_hit(n, tk, rng, base=380, count=5, decay=(0.01, 0.07), amp=0.7 * np.exp(-k / 7))
+    y = small_room(y, rng, 0.2)
+    return stereo(y, np.roll(y, 35))
+
+
+ACTION = {"tin_door_shut": tin_door_shut, "lock_smash": lock_smash, "page_flip": page_flip,
+          "police_siren": police_siren, "shelf_crash": shelf_crash, "tin_door_burst": tin_door_burst}
+ACTION_CUES = {"X03_tin_door_shut": "tin_door_shut", "X04_lock_smash": "lock_smash", "X05_page_flip": "page_flip",
+               "X06_police_siren": "police_siren", "X07_shelf_crash": "shelf_crash", "X08_tin_door_burst": "tin_door_burst"}
+
+
 # ------------------------------------------------------------------ registry
 # key: (generator, length seconds or None for cue length, loop?)
 SOUNDS = {
@@ -419,6 +563,8 @@ SOUNDS = {
     "M06":            (resolution, None, False),
     "M07":            (tender, None, False),
 }
+for _k, _fn in ACTION.items():
+    SOUNDS[_k] = (_fn, None, False)          # length = the cue's length
 CUE_SOUND = {"A01_storm_shop": "storm_rain", "A07a_storm_shop_9pm": "storm_rain",
              "A07b_storm_shop_after_reveal": "storm_rain", "A02_quarters_night": "night_powercut",
              "A03_old_shop": "shop_roomtone", "A04_morning_shop": "morning_air", "A05_bank_office": "fan_bank",
@@ -438,6 +584,7 @@ def main():
     for cid in cues:
         if cid.startswith("M0"):
             CUE_SOUND[cid] = cid[:3]
+    CUE_SOUND.update(ACTION_CUES)
     OUT.mkdir(parents=True, exist_ok=True)
     manifest_p = OUT / "manifest.json"
     manifest = json.loads(manifest_p.read_text()) if manifest_p.exists() else {}
