@@ -1,12 +1,12 @@
 {
  "final": {
   "integrated_lufs": -16.0,
-  "lra_lu": 8.0,
+  "lra_lu": 7.9,
   "true_peak_dbtp": -1.0
  },
  "voice_to_bed_db_during_speech": {
-  "music": 27.2,
-  "ambience": 26.5
+  "music": 23.2,
+  "ambience": 26.0
  },
  "targets": {
   "integrated_lufs": -16.0,
@@ -15,7 +15,7 @@
   "voice_over_ambience_db": 20
  },
  "voice_lufs_source": -20.5,
- "master_gain_db": 4.7,
+ "master_gain_db": 4.8,
  "limiter_max_reduction_db": 6.0,
  "samples": 19081440,
  "duration_s": 397.53,
@@ -114,39 +114,149 @@
    "how": "generated/tin_door_burst_a"
   },
   {
-   "cue": "M01_cold_open_drone",
-   "source": "sounds/generated/M01_a.wav",
-   "how": "generated/M01_a"
+   "cue": "AW1_storm_wind",
+   "source": "sounds/generated/A_storm_wind_a.wav",
+   "how": "generated/A_storm_wind_a"
   },
   {
-   "cue": "M02_unease_pulse",
-   "source": "sounds/generated/M02_a.wav",
-   "how": "generated/M02_a"
+   "cue": "AW2_storm_wind_9pm",
+   "source": "sounds/generated/A_storm_wind_a.wav",
+   "how": "generated/A_storm_wind_a"
   },
   {
-   "cue": "M03_grave_pad",
-   "source": "sounds/generated/M03_a.wav",
-   "how": "generated/M03_a"
+   "cue": "AW3_storm_wind_after",
+   "source": "sounds/generated/A_storm_wind_a.wav",
+   "how": "generated/A_storm_wind_a"
   },
   {
-   "cue": "M04_menace_drone",
-   "source": "sounds/generated/M04_a.wav",
-   "how": "generated/M04_a"
+   "cue": "AS1_shutter_wind",
+   "source": "sounds/generated/A_shutter_a.wav",
+   "how": "generated/A_shutter_a"
   },
   {
-   "cue": "M05_standoff_build",
-   "source": "sounds/generated/M05_a.wav",
-   "how": "generated/M05_a"
+   "cue": "AC1_bank_clock",
+   "source": "sounds/generated/A_clock_a.wav",
+   "how": "generated/A_clock_a"
   },
   {
-   "cue": "M06_resolution_warm",
-   "source": "sounds/generated/M06_a.wav",
-   "how": "generated/M06_a"
+   "cue": "MS01_cold_open_strings",
+   "source": "sounds/generated/S_cold_open_a.wav",
+   "how": "generated/S_cold_open_a"
   },
   {
-   "cue": "M07_tender_dusk",
-   "source": "sounds/generated/M07_a.wav",
-   "how": "generated/M07_a"
+   "cue": "MH01_heartbeat",
+   "source": "sounds/generated/H_heart_slow_a.wav",
+   "how": "generated/H_heart_slow_a"
+  },
+  {
+   "cue": "MG01_glass",
+   "source": "sounds/generated/S_glass_a.wav",
+   "how": "generated/S_glass_a"
+  },
+  {
+   "cue": "MP01_curious_piano",
+   "source": "sounds/generated/S_curious_a.wav",
+   "how": "generated/S_curious_a"
+  },
+  {
+   "cue": "MS02_trust",
+   "source": "sounds/generated/S_trust_a.wav",
+   "how": "generated/S_trust_a"
+  },
+  {
+   "cue": "MS03_unease",
+   "source": "sounds/generated/S_unease_a.wav",
+   "how": "generated/S_unease_a"
+  },
+  {
+   "cue": "MS04_grave",
+   "source": "sounds/generated/S_grave_a.wav",
+   "how": "generated/S_grave_a"
+  },
+  {
+   "cue": "MS05_menace",
+   "source": "sounds/generated/S_menace_a.wav",
+   "how": "generated/S_menace_a"
+  },
+  {
+   "cue": "MS06_whisper",
+   "source": "sounds/generated/S_whisper_a.wav",
+   "how": "generated/S_whisper_a"
+  },
+  {
+   "cue": "MS07_standoff",
+   "source": "sounds/generated/S_standoff_a.wav",
+   "how": "generated/S_standoff_a"
+  },
+  {
+   "cue": "MH02_heartbeat_fast",
+   "source": "sounds/generated/H_heart_fast_a.wav",
+   "how": "generated/H_heart_fast_a"
+  },
+  {
+   "cue": "MR01_riser",
+   "source": "sounds/generated/H_riser_a.wav",
+   "how": "generated/H_riser_a"
+  },
+  {
+   "cue": "MS08_action",
+   "source": "sounds/generated/S_action_a.wav",
+   "how": "generated/S_action_a"
+  },
+  {
+   "cue": "MS09_resolve",
+   "source": "sounds/generated/S_resolve_a.wav",
+   "how": "generated/S_resolve_a"
+  },
+  {
+   "cue": "MS10_tender",
+   "source": "sounds/generated/S_tender_a.wav",
+   "how": "generated/S_tender_a"
+  },
+  {
+   "cue": "HS01_sting_matin",
+   "source": "sounds/generated/H_sting_matin_a.wav",
+   "how": "generated/H_sting_matin_a"
+  },
+  {
+   "cue": "HX01_rod_scrape",
+   "source": "sounds/generated/H_scrape_a.wav",
+   "how": "generated/H_scrape_a"
+  },
+  {
+   "cue": "HR01_swell_flashback",
+   "source": "sounds/generated/H_rev_swell_a.wav",
+   "how": "generated/H_rev_swell_a"
+  },
+  {
+   "cue": "HS02_sting_name",
+   "source": "sounds/generated/H_sting_name_a.wav",
+   "how": "generated/H_sting_name_a"
+  },
+  {
+   "cue": "HS03_sting_home",
+   "source": "sounds/generated/H_sting_home_a.wav",
+   "how": "generated/H_sting_home_a"
+  },
+  {
+   "cue": "HB00_thunder_weight",
+   "source": "sounds/generated/H_boom_a.wav",
+   "how": "generated/H_boom_a"
+  },
+  {
+   "cue": "HT01_tinnitus",
+   "source": "sounds/generated/H_tinnitus_a.wav",
+   "how": "generated/H_tinnitus_a"
+  },
+  {
+   "cue": "HB01_reveal_boom",
+   "source": "sounds/generated/H_boom_a.wav",
+   "how": "generated/H_boom_a"
+  },
+  {
+   "cue": "HR02_swell_dawn",
+   "source": "sounds/generated/H_rev_swell_a.wav",
+   "how": "generated/H_rev_swell_a"
   }
  ]
 }

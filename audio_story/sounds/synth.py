@@ -347,7 +347,7 @@ def chord_pad(dur, seed, chords, cutoff=1400, change=7.0, bright=0.0):
 
 def note(name):
     names = {"C": -9, "C#": -8, "Db": -8, "D": -7, "Eb": -6, "E": -5, "F": -4, "F#": -3, "Gb": -3,
-             "G": -2, "Ab": -1, "A": 0, "Bb": 1, "B": 2}
+             "G": -2, "Ab": -1, "A": 0, "Bb": 1, "B": 2, "D#": -6, "G#": -1, "A#": 1}
     m = re.match(r"([A-G][b#]?)(\d)", name)
     return 440.0 * 2 ** ((names[m.group(1)] + 12 * (int(m.group(2)) - 4)) / 12)
 
@@ -585,13 +585,21 @@ def main():
         if cid.startswith("M0"):
             CUE_SOUND[cid] = cid[:3]
     CUE_SOUND.update(ACTION_CUES)
+    import horror                                  # sound-design instruments (horror pass)
+    for k, fn in horror.SCORE.items():
+        SOUNDS[k] = (fn, horror.LOOPED.get(k), k in horror.LOOPED)
+    for cid, c in cues.items():
+        if "sound" in c:
+            CUE_SOUND[cid] = c["sound"]
     OUT.mkdir(parents=True, exist_ok=True)
     manifest_p = OUT / "manifest.json"
     manifest = json.loads(manifest_p.read_text()) if manifest_p.exists() else {}
     for key, (fn, length, loop) in SOUNDS.items():
         if length is None:
-            c = next(c for cid, c in cues.items() if CUE_SOUND.get(cid) == key)
-            length = round(c["end"] - c["start"], 2)
+            users = [c for cid, c in cues.items() if CUE_SOUND.get(cid) == key]
+            if not users:
+                continue
+            length = round(max(c["end"] - c["start"] for c in users), 2)
         for var, seed in (("a", 11), ("b", 22)):
             p = OUT / f"{key}_{var}.wav"
             if p.exists() and key not in force:

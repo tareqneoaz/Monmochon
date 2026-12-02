@@ -438,5 +438,505 @@
   "peak_dbfs": -2.8,
   "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
   "license": "own work"
+ },
+ "S_cold_open_a.wav": {
+  "key": "S_cold_open",
+  "variant": "a",
+  "seconds": 16.05,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -9.6,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_cold_open_b.wav": {
+  "key": "S_cold_open",
+  "variant": "b",
+  "seconds": 16.05,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -10.2,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_glass_a.wav": {
+  "key": "S_glass",
+  "variant": "a",
+  "seconds": 11.4,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -17.4,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_glass_b.wav": {
+  "key": "S_glass",
+  "variant": "b",
+  "seconds": 11.4,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -19.3,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_curious_a.wav": {
+  "key": "S_curious",
+  "variant": "a",
+  "seconds": 27.6,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -10.6,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_curious_b.wav": {
+  "key": "S_curious",
+  "variant": "b",
+  "seconds": 27.6,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -11.0,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_trust_a.wav": {
+  "key": "S_trust",
+  "variant": "a",
+  "seconds": 12.3,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -11.7,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_trust_b.wav": {
+  "key": "S_trust",
+  "variant": "b",
+  "seconds": 12.3,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -12.4,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_unease_a.wav": {
+  "key": "S_unease",
+  "variant": "a",
+  "seconds": 14.0,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -11.1,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_unease_b.wav": {
+  "key": "S_unease",
+  "variant": "b",
+  "seconds": 14.0,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -9.3,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_grave_a.wav": {
+  "key": "S_grave",
+  "variant": "a",
+  "seconds": 22.9,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -10.9,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_grave_b.wav": {
+  "key": "S_grave",
+  "variant": "b",
+  "seconds": 22.9,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -9.1,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_menace_a.wav": {
+  "key": "S_menace",
+  "variant": "a",
+  "seconds": 16.3,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -9.8,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_menace_b.wav": {
+  "key": "S_menace",
+  "variant": "b",
+  "seconds": 16.3,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -7.7,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_whisper_a.wav": {
+  "key": "S_whisper",
+  "variant": "a",
+  "seconds": 9.1,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -15.2,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_whisper_b.wav": {
+  "key": "S_whisper",
+  "variant": "b",
+  "seconds": 9.1,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -14.9,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_standoff_a.wav": {
+  "key": "S_standoff",
+  "variant": "a",
+  "seconds": 38.6,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -5.4,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_standoff_b.wav": {
+  "key": "S_standoff",
+  "variant": "b",
+  "seconds": 38.6,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -6.9,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_action_a.wav": {
+  "key": "S_action",
+  "variant": "a",
+  "seconds": 20.9,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -8.9,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_action_b.wav": {
+  "key": "S_action",
+  "variant": "b",
+  "seconds": 20.9,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -9.4,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_resolve_a.wav": {
+  "key": "S_resolve",
+  "variant": "a",
+  "seconds": 34.3,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -11.4,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_resolve_b.wav": {
+  "key": "S_resolve",
+  "variant": "b",
+  "seconds": 34.3,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -10.2,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_tender_a.wav": {
+  "key": "S_tender",
+  "variant": "a",
+  "seconds": 46.5,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -10.7,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "S_tender_b.wav": {
+  "key": "S_tender",
+  "variant": "b",
+  "seconds": 46.5,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -9.6,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_heart_slow_a.wav": {
+  "key": "H_heart_slow",
+  "variant": "a",
+  "seconds": 7.4,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -7.5,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_heart_slow_b.wav": {
+  "key": "H_heart_slow",
+  "variant": "b",
+  "seconds": 7.4,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -7.5,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_heart_fast_a.wav": {
+  "key": "H_heart_fast",
+  "variant": "a",
+  "seconds": 28.4,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -8.0,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_heart_fast_b.wav": {
+  "key": "H_heart_fast",
+  "variant": "b",
+  "seconds": 28.4,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -8.0,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_riser_a.wav": {
+  "key": "H_riser",
+  "variant": "a",
+  "seconds": 6.4,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -11.3,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_riser_b.wav": {
+  "key": "H_riser",
+  "variant": "b",
+  "seconds": 6.4,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -12.0,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_scrape_a.wav": {
+  "key": "H_scrape",
+  "variant": "a",
+  "seconds": 2.5,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -14.7,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_scrape_b.wav": {
+  "key": "H_scrape",
+  "variant": "b",
+  "seconds": 2.5,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -13.4,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_tinnitus_a.wav": {
+  "key": "H_tinnitus",
+  "variant": "a",
+  "seconds": 4.8,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -17.2,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_tinnitus_b.wav": {
+  "key": "H_tinnitus",
+  "variant": "b",
+  "seconds": 4.8,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -17.2,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_boom_a.wav": {
+  "key": "H_boom",
+  "variant": "a",
+  "seconds": 5.25,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -6.2,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_boom_b.wav": {
+  "key": "H_boom",
+  "variant": "b",
+  "seconds": 5.25,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -7.8,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_rev_swell_a.wav": {
+  "key": "H_rev_swell",
+  "variant": "a",
+  "seconds": 1.5,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -9.6,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_rev_swell_b.wav": {
+  "key": "H_rev_swell",
+  "variant": "b",
+  "seconds": 1.5,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -8.3,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_sting_matin_a.wav": {
+  "key": "H_sting_matin",
+  "variant": "a",
+  "seconds": 5.6,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -8.1,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_sting_matin_b.wav": {
+  "key": "H_sting_matin",
+  "variant": "b",
+  "seconds": 5.6,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -6.9,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_sting_name_a.wav": {
+  "key": "H_sting_name",
+  "variant": "a",
+  "seconds": 4.5,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -8.0,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_sting_name_b.wav": {
+  "key": "H_sting_name",
+  "variant": "b",
+  "seconds": 4.5,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -7.4,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_sting_home_a.wav": {
+  "key": "H_sting_home",
+  "variant": "a",
+  "seconds": 5.4,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -7.8,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "H_sting_home_b.wav": {
+  "key": "H_sting_home",
+  "variant": "b",
+  "seconds": 5.4,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -8.1,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "A_storm_wind_a.wav": {
+  "key": "A_storm_wind",
+  "variant": "a",
+  "seconds": 40.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -7.1,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "A_storm_wind_b.wav": {
+  "key": "A_storm_wind",
+  "variant": "b",
+  "seconds": 40.0,
+  "loop": true,
+  "lufs": -23.0,
+  "peak_dbfs": -7.2,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "A_clock_a.wav": {
+  "key": "A_clock",
+  "variant": "a",
+  "seconds": 30.0,
+  "loop": true,
+  "lufs": -25.3,
+  "peak_dbfs": -1.0,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "A_clock_b.wav": {
+  "key": "A_clock",
+  "variant": "b",
+  "seconds": 30.0,
+  "loop": true,
+  "lufs": -25.0,
+  "peak_dbfs": -1.0,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "A_shutter_a.wav": {
+  "key": "A_shutter",
+  "variant": "a",
+  "seconds": 11.3,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -10.3,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
+ },
+ "A_shutter_b.wav": {
+  "key": "A_shutter",
+  "variant": "b",
+  "seconds": 11.3,
+  "loop": false,
+  "lufs": -23.0,
+  "peak_dbfs": -9.4,
+  "source": "synthesized (numpy/scipy) by sounds/synth.py, this project",
+  "license": "own work"
  }
 }

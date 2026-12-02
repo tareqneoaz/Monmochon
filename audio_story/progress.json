@@ -26,7 +26,7 @@
   "7_self_review": "done: review_report.md, contact_sheet.jpg; shot 41 flagged",
   "8_test_render": "approved (user: go); shot 41 accepted as is",
   "9_full_render": "done: final/story_1080p.mp4 (2.9 GB), story_1080p_nocaptions.mp4 (3.1 GB), captions.srt, thumbnail_1/2.jpg, video_report.json, credits.txt; build/captionless.mkv kept (12.5 GB) for fast caption-only revisions",
-  "10_revisions": "rev 1 done: shot 52 windows moved above the caption band (frames 11385-11926 patched, both finals re-encoded and verified); rev 2: six action SFX synthesized (user choice), mix v2 (siren and lock raised to -16 dB), audio swapped into both videos (picture untouched)"
+  "10_revisions": "rev 1 done: shot 52 windows moved above the caption band (frames 11385-11926 patched, both finals re-encoded and verified); rev 2: six action SFX synthesized (user choice), mix v2 (siren and lock raised to -16 dB), audio swapped into both videos (picture untouched); rev 3: horror sound-design pass (cue sheet v5: bowed-string score, stingers, booms, risers, heartbeat, tinnitus, rod scrape, storm wind, clock, shutter wind; spectral ducking), mix v3, audio swapped into both videos"
  },
  "environment": {
   "ffmpeg": "6.1.1",
@@ -35,7 +35,7 @@
   "free_disk_gb_at_setup": 57
  },
  "open_flags": [
-  "Audio mix v2 in final/story_final.wav (v1 kept as story_final_v1). Only A09 market street still silent.",
+  "Audio mix v3 (horror pass) in final/story_final.wav; v1/v2 kept. Only A09 market street still silent.",
   "transcript.json: 15 sentences flagged (low_confidence/estimated); 152 of 878 words have estimated timing.",
   "Script has no explicit title; title card sample uses a suggested title.",
   "Mood rule: 3 moods within 10 captions at #41-51 (calm/tension/whisper) and #66-75 (reveal/tension/release) - kept because the story beats demand it",

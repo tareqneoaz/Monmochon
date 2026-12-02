@@ -16,6 +16,7 @@ Node scripts are run with `NODE_PATH` pointing at the global Playwright install 
 |---|---|---|
 | 1 Timing | `python transcribe.py` then `python align.py` | `build/whisper_raw.json` (cached), `transcript.json` with sentence and word timings and flags. Hand fixes go in `alignment_overrides.json` |
 | 3 Cues | edit `cue_sheet.json` (keep `cue_sheet_vN.json` copies) | |
+| 3b Design pass | `python tools/horror_design.py` (cue sheet v3 -> v4) | horror score + design cues; instruments in `sounds/horror.py` |
 | 4 Sounds | `python sounds/synth.py` | `sounds/generated/*.wav` (2 variants each, -23 LUFS, cached). `--force <key>` regenerates one sound |
 | | add real recordings as `sounds/library/<cue_id>.wav` | they override the cue's selection automatically (see `needs_real_sound.md`) |
 | | `selections.json` | `"a"`/`"b"` per cue, `{"file": "..."}`, or `null` for silent |

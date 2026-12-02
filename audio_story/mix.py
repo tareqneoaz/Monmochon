@@ -180,10 +180,16 @@ def build(cue_sheet: Path, selections: Path):
         g = 10 ** ((v_lufs + c["gain_db"] - f_lufs) / 20)
         seg *= (g * env(L, c["fade_in"], c["fade_out"]))[:, None]
         if c["layer"] in ("music", "ambience"):
-            d = cs["ducking"]["music_db" if c["layer"] == "music" else "ambience_db"]
+            d = c.get("duck_db", cs["ducking"]["music_db" if c["layer"] == "music" else "ambience_db"])
             seg *= (10 ** (-d * act[s0:s1] / 20))[:, None]
         stems[c["layer"]][s0:s1] += seg
         used.append({"cue": c["id"], "source": str(src.relative_to(ROOT)), "how": how})
+    # spectral ducking: carve the voice's presence band (1.5-4.5 kHz) out of the beds while it speaks
+    band_sos = signal.butter(2, [1500, 4500], btype="bandpass", fs=SR, output="sos")
+    carve = (1 - 10 ** (-4.0 * act / 20))[:, None]
+    for k in ("music", "ambience"):
+        band = signal.sosfiltfilt(band_sos, stems[k], axis=0).astype(np.float32)
+        stems[k] -= band * carve
     return stems, v_lufs, act, used, silent
 
 

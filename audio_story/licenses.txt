@@ -1,53 +1,89 @@
-LICENSES - every sound used in final/story_final.wav (mix v2, Dec 2)
+LICENSES - every sound used in final/story_final.wav (mix v3: horror sound-design pass, Dec 2)
 
 Voice: voice.wav - provided by the user (owner of the recording).
 
 sounds/generated/storm_rain_a.wav  [cues: A01_storm_shop, A07a_storm_shop_9pm, A07b_storm_shop_after_reveal]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
 sounds/generated/night_powercut_a.wav  [cues: A02_quarters_night]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
 sounds/generated/shop_roomtone_a.wav  [cues: A03_old_shop]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
 sounds/generated/morning_air_a.wav  [cues: A04_morning_shop]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
 sounds/generated/fan_bank_a.wav  [cues: A05_bank_office]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
 sounds/generated/fan_home_a.wav  [cues: A06_quarters_day]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
 sounds/generated/rain_easing_a.wav  [cues: A08_rain_easing]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
 sounds/generated/dusk_veranda_a.wav  [cues: A10_veranda_dusk]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
 sounds/generated/thunder_a.wav  [cues: X01_thunder_far]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
 sounds/generated/thunder_b.wav  [cues: X02_thunder_9pm]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
 sounds/generated/tin_door_shut_a.wav  [cues: X03_tin_door_shut]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
 sounds/generated/lock_smash_a.wav  [cues: X04_lock_smash]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
 sounds/generated/page_flip_a.wav  [cues: X05_page_flip]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
 sounds/generated/police_siren_a.wav  [cues: X06_police_siren]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
 sounds/generated/shelf_crash_a.wav  [cues: X07_shelf_crash]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
 sounds/generated/tin_door_burst_a.wav  [cues: X08_tin_door_burst]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
-sounds/generated/M01_a.wav  [cues: M01_cold_open_drone]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
-sounds/generated/M02_a.wav  [cues: M02_unease_pulse]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
-sounds/generated/M03_a.wav  [cues: M03_grave_pad]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
-sounds/generated/M04_a.wav  [cues: M04_menace_drone]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
-sounds/generated/M05_a.wav  [cues: M05_standoff_build]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
-sounds/generated/M06_a.wav  [cues: M06_resolution_warm]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
-sounds/generated/M07_a.wav  [cues: M07_tender_dusk]
-    synthesized (numpy/scipy) by sounds/synth.py for this project; license: own work, no third-party material
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/A_storm_wind_a.wav  [cues: AW1_storm_wind, AW2_storm_wind_9pm, AW3_storm_wind_after]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/A_shutter_a.wav  [cues: AS1_shutter_wind]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/A_clock_a.wav  [cues: AC1_bank_clock]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/S_cold_open_a.wav  [cues: MS01_cold_open_strings]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/H_heart_slow_a.wav  [cues: MH01_heartbeat]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/S_glass_a.wav  [cues: MG01_glass]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/S_curious_a.wav  [cues: MP01_curious_piano]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/S_trust_a.wav  [cues: MS02_trust]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/S_unease_a.wav  [cues: MS03_unease]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/S_grave_a.wav  [cues: MS04_grave]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/S_menace_a.wav  [cues: MS05_menace]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/S_whisper_a.wav  [cues: MS06_whisper]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/S_standoff_a.wav  [cues: MS07_standoff]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/H_heart_fast_a.wav  [cues: MH02_heartbeat_fast]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/H_riser_a.wav  [cues: MR01_riser]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/S_action_a.wav  [cues: MS08_action]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/S_resolve_a.wav  [cues: MS09_resolve]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/S_tender_a.wav  [cues: MS10_tender]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/H_sting_matin_a.wav  [cues: HS01_sting_matin]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/H_scrape_a.wav  [cues: HX01_rod_scrape]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/H_rev_swell_a.wav  [cues: HR01_swell_flashback, HR02_swell_dawn]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/H_sting_name_a.wav  [cues: HS02_sting_name]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/H_sting_home_a.wav  [cues: HS03_sting_home]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/H_boom_a.wav  [cues: HB00_thunder_weight, HB01_reveal_boom]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
+sounds/generated/H_tinnitus_a.wav  [cues: HT01_tinnitus]
+    synthesized (numpy/scipy) by sounds/synth.py + sounds/horror.py for this project; license: own work
 
 Silent (no sound yet): A09_bazaar_street_day
 
