@@ -26,7 +26,7 @@
    "reason": "Clock motif = 18 years of time and reputation; establishes the cold-open room.",
    "status": "proposed",
    "start": 0.0,
-   "end": 152.98,
+   "end": 150.78,
    "timing": {
     "start_sentence": 1,
     "start_basis": "interpolated",
@@ -84,14 +84,14 @@
    "ducking_behavior": "none; placed in speech gaps where possible",
    "library_keywords": "index finger tapping on paper over glass, 3 taps",
    "reason": "Jahangir's control.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
-   "start": 20.305,
-   "end": 22.805,
+   "status": "proposed",
+   "start": 22.02,
+   "end": 24.52,
    "timing": {
     "start_sentence": 5,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 5,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -115,8 +115,8 @@
    "library_keywords": "cinematic minimal cello motif",
    "reason": "Hook, then transition to past.",
    "status": "proposed",
-   "start": 127.32,
-   "end": 154.14,
+   "start": 126.18,
+   "end": 152.14,
    "timing": {
     "start_sentence": 24,
     "start_basis": "pause",
@@ -145,13 +145,13 @@
    "library_keywords": "morning birds suburb, dew drip leaves",
    "reason": "Calm, airy contrast to the cold open; dew drip is explicit in ¶19.",
    "status": "proposed",
-   "start": 152.14,
-   "end": 584.784,
+   "start": 150.14,
+   "end": 580.43,
    "timing": {
     "start_sentence": 29,
     "start_basis": "pause",
     "end_sentence": 146,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -175,8 +175,8 @@
    "library_keywords": "",
    "reason": "Breath between hook and flashback (music tail only).",
    "status": "proposed",
-   "start": 152.48,
-   "end": 153.14,
+   "start": 150.28,
+   "end": 151.14,
    "timing": {
     "start_sentence": 28,
     "start_basis": "pause",
@@ -265,13 +265,13 @@
    "library_keywords": "pen cap clicked on",
    "reason": "Character habit.",
    "status": "proposed",
-   "start": 212.406,
-   "end": 214.906,
+   "start": 211.1,
+   "end": 213.6,
    "timing": {
     "start_sentence": 42,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 42,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -294,9 +294,9 @@
    "ducking_behavior": "none; placed in speech gaps",
    "library_keywords": "",
    "reason": "Clock motif; ends the calm.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
-   "start": 257.28,
-   "end": 261.28,
+   "status": "proposed",
+   "start": 255.1,
+   "end": 259.1,
    "timing": {
     "start_sentence": 55,
     "start_basis": "pause",
@@ -324,7 +324,7 @@
    "ducking_behavior": "none; placed in speech gaps",
    "library_keywords": "",
    "reason": "Intrusion of the past.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
+   "status": "proposed",
    "start": 295.6,
    "end": 297.6,
    "timing": {
@@ -354,7 +354,7 @@
    "ducking_behavior": "none; placed in speech gaps where possible",
    "library_keywords": "two people climbing tiled stairs, approaching",
    "reason": "Nusrat's arrival.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
+   "status": "proposed",
    "start": 297.18,
    "end": 299.68,
    "timing": {
@@ -385,13 +385,13 @@
    "library_keywords": "ledger slipping, caught and pressed on table",
    "reason": "Physical shock.",
    "status": "proposed",
-   "start": 331.894,
-   "end": 334.394,
+   "start": 331.18,
+   "end": 333.68,
    "timing": {
     "start_sentence": 76,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 76,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -414,9 +414,9 @@
    "ducking_behavior": "none; placed in speech gaps where possible",
    "library_keywords": "wedding card envelope handled",
    "reason": "The card that cuts him.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
-   "start": 378.1,
-   "end": 380.6,
+   "status": "proposed",
+   "start": 376.92,
+   "end": 379.42,
    "timing": {
     "start_sentence": 92,
     "start_basis": "pause",
@@ -445,11 +445,11 @@
    "library_keywords": "",
    "reason": "Guilt surfacing at 'আব্বুর প্রিয় সহকর্মী'.",
    "status": "proposed",
-   "start": 388.372,
+   "start": 386.36,
    "end": 421.08,
    "timing": {
     "start_sentence": 94,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 101,
     "end_basis": "pause"
    }
@@ -504,12 +504,12 @@
    "ducking_behavior": "light (-3 dB) only under dense speech",
    "library_keywords": "bedroom room tone quiet",
    "reason": "Claustrophobic privacy for the secret file.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
-   "start": 583.784,
+   "status": "proposed",
+   "start": 580.81,
    "end": 666.63,
    "timing": {
     "start_sentence": 147,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 165,
     "end_basis": "pause"
    }
@@ -534,7 +534,7 @@
    "ducking_behavior": "none; placed in speech gaps where possible",
    "library_keywords": "iron door bolt slid shut",
    "reason": "Shutting the world out.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
+   "status": "proposed",
    "start": 595.09,
    "end": 597.59,
    "timing": {
@@ -654,9 +654,9 @@
    "ducking_behavior": "light (-3 dB) only under dense speech",
    "library_keywords": "empty office hall fans",
    "reason": "Signals flashback-within-flashback without music.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
+   "status": "proposed",
    "start": 667.03,
-   "end": 731.35,
+   "end": 726.17,
    "timing": {
     "start_sentence": 166,
     "start_basis": "pause",
@@ -684,14 +684,14 @@
    "ducking_behavior": "none; placed in speech gaps where possible",
    "library_keywords": "brass seal stamped on paper (memory)",
    "reason": "Seal motif — origin of the sin.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
-   "start": 707.661,
-   "end": 710.161,
+   "status": "proposed",
+   "start": 703.95,
+   "end": 706.45,
    "timing": {
     "start_sentence": 176,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 176,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -715,13 +715,13 @@
    "library_keywords": "",
    "reason": "Back to the present.",
    "status": "proposed",
-   "start": 730.89,
-   "end": 824.487,
+   "start": 725.91,
+   "end": 823.21,
    "timing": {
     "start_sentence": 180,
     "start_basis": "pause",
     "end_sentence": 201,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -745,13 +745,13 @@
    "library_keywords": "cinematic minimal cello motif",
    "reason": "His 'perfect solution' — irony; frames CTA.",
    "status": "proposed",
-   "start": 730.89,
-   "end": 835.096,
+   "start": 725.91,
+   "end": 831.81,
    "timing": {
     "start_sentence": 180,
     "start_basis": "pause",
     "end_sentence": 202,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -775,13 +775,13 @@
    "library_keywords": "almirah closed and locked",
    "reason": "Secret hidden again.",
    "status": "proposed",
-   "start": 804.97,
-   "end": 807.47,
+   "start": 803.89,
+   "end": 806.39,
    "timing": {
     "start_sentence": 199,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 199,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -804,14 +804,14 @@
    "ducking_behavior": "light (-3 dB) only under dense speech",
    "library_keywords": "narrow alley dusk, drain trickle, distant market",
    "reason": "Places the listener in Saheb Bazar.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
-   "start": 832.096,
-   "end": 848.917,
+   "status": "proposed",
+   "start": 829.53,
+   "end": 846.67,
    "timing": {
     "start_sentence": 203,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 205,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -835,42 +835,12 @@
    "library_keywords": "footsteps on wet muddy lane, splash",
    "reason": "Physical journey.",
    "status": "proposed",
-   "start": 833.596,
-   "end": 836.096,
+   "start": 831.03,
+   "end": 833.53,
    "timing": {
     "start_sentence": 203,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 203,
-    "end_basis": "interpolated"
-   }
-  },
-  {
-   "id": "A07",
-   "layer": "ambience",
-   "category": "ambience",
-   "source_description": "Damp tiny room tone; faint muffled lane outside the wooden door",
-   "material": "air",
-   "acoustic_environment": "tiny damp one-room tenement, tin trunks, low ceiling, deadened",
-   "distance": "lane behind door",
-   "perspective": "inside",
-   "movement": "static",
-   "intensity": "very low",
-   "gain_db": -24,
-   "fade_in": 1.5,
-   "fade_out": 2.0,
-   "loop": true,
-   "stereo_position": "centre-wide (mono-safe)",
-   "processing_notes": "",
-   "ducking_behavior": "light (-3 dB) only under dense speech",
-   "library_keywords": "",
-   "reason": "Poverty and dampness; contrasts Shafiqul's house.",
-   "status": "proposed",
-   "start": 848.917,
-   "end": 1071.73,
-   "timing": {
-    "start_sentence": 206,
-    "start_basis": "interpolated",
-    "end_sentence": 262,
     "end_basis": "pause"
    }
   },
@@ -894,14 +864,44 @@
    "ducking_behavior": "none; placed in speech gaps where possible",
    "library_keywords": "knocks on old wooden door; muffled cough inside",
    "reason": "Arrival at Habib's.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
-   "start": 848.917,
-   "end": 851.417,
+   "status": "proposed",
+   "start": 846.67,
+   "end": 849.17,
    "timing": {
     "start_sentence": 205,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 205,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
+   }
+  },
+  {
+   "id": "A07",
+   "layer": "ambience",
+   "category": "ambience",
+   "source_description": "Damp tiny room tone; faint muffled lane outside the wooden door",
+   "material": "air",
+   "acoustic_environment": "tiny damp one-room tenement, tin trunks, low ceiling, deadened",
+   "distance": "lane behind door",
+   "perspective": "inside",
+   "movement": "static",
+   "intensity": "very low",
+   "gain_db": -24,
+   "fade_in": 1.5,
+   "fade_out": 2.0,
+   "loop": true,
+   "stereo_position": "centre-wide (mono-safe)",
+   "processing_notes": "",
+   "ducking_behavior": "light (-3 dB) only under dense speech",
+   "library_keywords": "",
+   "reason": "Poverty and dampness; contrasts Shafiqul's house.",
+   "status": "proposed",
+   "start": 847.21,
+   "end": 1067.51,
+   "timing": {
+    "start_sentence": 206,
+    "start_basis": "pause",
+    "end_sentence": 262,
+    "end_basis": "pause"
    }
   },
   {
@@ -1016,7 +1016,7 @@
    "reason": "Narrator's foreshadowed mistake.",
    "status": "proposed",
    "start": 1040.35,
-   "end": 1071.73,
+   "end": 1067.51,
    "timing": {
     "start_sentence": 259,
     "start_basis": "pause",
@@ -1045,8 +1045,8 @@
    "library_keywords": "rubber seal stamped on paper (same motif, softer)",
    "reason": "The new forgery.",
    "status": "proposed",
-   "start": 1046.89,
-   "end": 1049.39,
+   "start": 1045.83,
+   "end": 1048.33,
    "timing": {
     "start_sentence": 260,
     "start_basis": "pause",
@@ -1075,7 +1075,7 @@
    "library_keywords": "",
    "reason": "Relief scene — warmth through quiet, not music.",
    "status": "proposed",
-   "start": 1070.65,
+   "start": 1067.17,
    "end": 1115.05,
    "timing": {
     "start_sentence": 263,
@@ -1105,8 +1105,8 @@
    "library_keywords": "plates, rice being served",
    "reason": "Relief.",
    "status": "proposed",
-   "start": 1071.65,
-   "end": 1074.15,
+   "start": 1068.17,
+   "end": 1070.67,
    "timing": {
     "start_sentence": 263,
     "start_basis": "pause",
@@ -1196,12 +1196,12 @@
    "reason": "Returns to the cold-open room; continuity with A01.",
    "status": "proposed",
    "start": 1119.45,
-   "end": 1391.617,
+   "end": 1387.57,
    "timing": {
     "start_sentence": 278,
     "start_basis": "pause",
     "end_sentence": 345,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -1284,7 +1284,7 @@
    "ducking_behavior": "none; placed in speech gaps where possible",
    "library_keywords": "two people climbing stairs",
    "reason": "Approach to the confrontation.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
+   "status": "proposed",
    "start": 1161.53,
    "end": 1164.03,
    "timing": {
@@ -1315,13 +1315,13 @@
    "library_keywords": "folded paper thrown onto glass table (f01 asset)",
    "reason": "Cold-open moment replayed in sync.",
    "status": "proposed",
-   "start": 1176.631,
-   "end": 1179.131,
+   "start": 1175.77,
+   "end": 1178.27,
    "timing": {
     "start_sentence": 293,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 293,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -1374,12 +1374,12 @@
    "ducking_behavior": "speech-aware sidechain, ~4 dB",
    "library_keywords": "",
    "reason": "Cold shiver down the spine (¶153) and the date reveal.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
-   "start": 1245.625,
-   "end": 1285.27,
+   "status": "proposed",
+   "start": 1240.31,
+   "end": 1280.77,
    "timing": {
     "start_sentence": 309,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 318,
     "end_basis": "pause"
    }
@@ -1405,8 +1405,8 @@
    "library_keywords": "",
    "reason": "Script states the fan sounds deafening.",
    "status": "proposed",
-   "start": 1284.85,
-   "end": 1294.13,
+   "start": 1281.13,
+   "end": 1292.19,
    "timing": {
     "start_sentence": 319,
     "start_basis": "pause",
@@ -1435,13 +1435,13 @@
    "library_keywords": "chair taken again",
    "reason": "He returns, closer.",
    "status": "proposed",
-   "start": 1299.766,
-   "end": 1302.266,
+   "start": 1299.07,
+   "end": 1301.57,
    "timing": {
     "start_sentence": 324,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 324,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -1464,7 +1464,7 @@
    "ducking_behavior": "none; placed in speech gaps where possible",
    "library_keywords": "paper folded, slid into pocket; chair; footsteps away",
    "reason": "Exit with evidence.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
+   "status": "proposed",
    "start": 1353.65,
    "end": 1356.15,
    "timing": {
@@ -1495,11 +1495,11 @@
    "library_keywords": "cinematic minimal cello motif",
    "reason": "Panic and urgency without horror.",
    "status": "proposed",
-   "start": 1390.617,
+   "start": 1387.19,
    "end": 1510.45,
    "timing": {
     "start_sentence": 346,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 387,
     "end_basis": "pause"
    }
@@ -1524,9 +1524,9 @@
    "ducking_behavior": "light (-3 dB) only under dense speech",
    "library_keywords": "cng auto rickshaw interior, evening traffic Bangladesh",
    "reason": "Urgency transition from home to lane.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
+   "status": "proposed",
    "start": 1408.55,
-   "end": 1420.484,
+   "end": 1420.35,
    "timing": {
     "start_sentence": 351,
     "start_basis": "pause",
@@ -1554,8 +1554,8 @@
    "ducking_behavior": "light (-3 dB) only under dense speech",
    "library_keywords": "",
    "reason": "Continuity with first visit.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
-   "start": 1419.984,
+   "status": "proposed",
+   "start": 1419.85,
    "end": 1508.95,
    "timing": {
     "start_sentence": 355,
@@ -1584,9 +1584,9 @@
    "ducking_behavior": "none; placed in speech gaps where possible",
    "library_keywords": "hurried hard knocks; door opening",
    "reason": "Panic.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
-   "start": 1419.984,
-   "end": 1422.484,
+   "status": "proposed",
+   "start": 1419.85,
+   "end": 1422.35,
    "timing": {
     "start_sentence": 355,
     "start_basis": "interpolated",
@@ -1614,7 +1614,7 @@
    "ducking_behavior": "speech-aware sidechain, ~4 dB",
    "library_keywords": "",
    "reason": "'মাথাটা চক্কর দিয়ে উঠল'.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
+   "status": "proposed",
    "start": 1451.59,
    "end": 1460.63,
    "timing": {
@@ -1644,7 +1644,7 @@
    "ducking_behavior": "none; placed in speech gaps where possible",
    "library_keywords": "trunk lid, seal and pads gathered; notes pushed into a hand",
    "reason": "Covering tracks.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
+   "status": "proposed",
    "start": 1470.85,
    "end": 1473.35,
    "timing": {
@@ -1704,7 +1704,7 @@
    "ducking_behavior": "light (-3 dB) only under dense speech",
    "library_keywords": "",
    "reason": "Keeps rain continuity indoors.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
+   "status": "proposed",
    "start": 1519.37,
    "end": 1555.93,
    "timing": {
@@ -1765,8 +1765,8 @@
    "library_keywords": "almirah and locker; seal placed beside file",
    "reason": "Seal joins the file.",
    "status": "proposed",
-   "start": 1543.13,
-   "end": 1545.63,
+   "start": 1541.41,
+   "end": 1543.91,
    "timing": {
     "start_sentence": 396,
     "start_basis": "pause",
@@ -1794,7 +1794,7 @@
    "ducking_behavior": "none; placed in speech gaps",
    "library_keywords": "",
    "reason": "Interrupts the hiding; causes the key mistake.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
+   "status": "proposed",
    "start": 1555.93,
    "end": 1556.97,
    "timing": {
@@ -1914,7 +1914,7 @@
    "ducking_behavior": "light (-3 dB) only under dense speech",
    "library_keywords": "",
    "reason": "Rain is the only witness (¶227).",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
+   "status": "proposed",
    "start": 1654.64,
    "end": 1968.02,
    "timing": {
@@ -1945,13 +1945,13 @@
    "library_keywords": "",
    "reason": "'পায়ের তলার মাটিটা মুহূর্তে সরে গেল'.",
    "status": "proposed",
-   "start": 1684.98,
-   "end": 1693.786,
+   "start": 1684.34,
+   "end": 1694.18,
    "timing": {
     "start_sentence": 433,
     "start_basis": "pause",
     "end_sentence": 434,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -1975,13 +1975,13 @@
    "library_keywords": "office bag zip opened",
    "reason": "Reveal set-up.",
    "status": "proposed",
-   "start": 1719.626,
-   "end": 1722.126,
+   "start": 1718.26,
+   "end": 1720.76,
    "timing": {
     "start_sentence": 441,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 441,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -2005,13 +2005,13 @@
    "library_keywords": "khaki file and wooden-handled seal set on table",
    "reason": "The reveal.",
    "status": "proposed",
-   "start": 1727.932,
-   "end": 1730.432,
+   "start": 1725.8,
+   "end": 1728.3,
    "timing": {
     "start_sentence": 443,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 443,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -2036,12 +2036,12 @@
    "reason": "Only rain — nothing else.",
    "status": "proposed",
    "start": 1736.64,
-   "end": 1746.24,
+   "end": 1744.16,
    "timing": {
     "start_sentence": 445,
     "start_basis": "pause",
     "end_sentence": 447,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -2065,13 +2065,13 @@
    "library_keywords": "ribbon untied, voucher drawn out",
    "reason": "Evidence.",
    "status": "proposed",
-   "start": 1745.94,
-   "end": 1748.44,
+   "start": 1745.18,
+   "end": 1747.68,
    "timing": {
     "start_sentence": 448,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 448,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -2095,8 +2095,8 @@
    "library_keywords": "chair pulled, body dropping into it",
    "reason": "Collapse.",
    "status": "proposed",
-   "start": 1791.36,
-   "end": 1793.86,
+   "start": 1786.04,
+   "end": 1788.54,
    "timing": {
     "start_sentence": 456,
     "start_basis": "pause",
@@ -2154,14 +2154,14 @@
    "ducking_behavior": "none; placed in speech gaps where possible",
    "library_keywords": "file and seal pushed across the table",
    "reason": "The choice handed back.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
-   "start": 1868.486,
-   "end": 1870.986,
+   "status": "proposed",
+   "start": 1866.1,
+   "end": 1868.6,
    "timing": {
     "start_sentence": 478,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 478,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -2215,13 +2215,13 @@
    "library_keywords": "cinematic minimal cello motif",
    "reason": "Sleepless night.",
    "status": "proposed",
-   "start": 1926.87,
-   "end": 1988.11,
+   "start": 1929.66,
+   "end": 1996.4,
    "timing": {
     "start_sentence": 494,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 507,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -2244,14 +2244,14 @@
    "ducking_behavior": "light (-3 dB) only under dense speech",
    "library_keywords": "pre dawn birds drip",
    "reason": "Dawn without azan (see open question).",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
+   "status": "proposed",
    "start": 1968.46,
-   "end": 1986.61,
+   "end": 1994.9,
    "timing": {
     "start_sentence": 504,
     "start_basis": "pause",
     "end_sentence": 507,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -2274,14 +2274,14 @@
    "ducking_behavior": "light (-3 dB) only under dense speech",
    "library_keywords": "wedding hall crowd walla bangladesh, plates cutlery banquet",
    "reason": "Festive surface with thick tension; crowd density follows narration.",
-   "status": "proposed",
-   "start": 1984.11,
-   "end": 2048.649,
+   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
+   "start": 1993.38,
+   "end": 2045.64,
    "timing": {
     "start_sentence": 508,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 519,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -2304,12 +2304,12 @@
    "ducking_behavior": "light (-3 dB) only under dense speech",
    "library_keywords": "",
    "reason": "Public confession needs space but not noise.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
-   "start": 2048.649,
+   "status": "proposed",
+   "start": 2047.5,
    "end": 2485.07,
    "timing": {
     "start_sentence": 520,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 626,
     "end_basis": "pause"
    }
@@ -2334,14 +2334,14 @@
    "ducking_behavior": "none; placed in speech gaps",
    "library_keywords": "",
    "reason": "Explicit hush in the script.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
-   "start": 2048.649,
-   "end": 2050.149,
+   "status": "proposed",
+   "start": 2047.5,
+   "end": 2049.0,
    "timing": {
     "start_sentence": 520,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 520,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -2364,8 +2364,8 @@
    "ducking_behavior": "speech-aware sidechain, ~4 dB",
    "library_keywords": "",
    "reason": "'পাপ কখনো চাপা থাকে না' turns inward.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
-   "start": 2140.129,
+   "status": "proposed",
+   "start": 2140.1,
    "end": 2143.22,
    "timing": {
     "start_sentence": 541,
@@ -2396,12 +2396,12 @@
    "reason": "Confession: no music at all; hall tone only.",
    "status": "proposed",
    "start": 2219.79,
-   "end": 2382.483,
+   "end": 2380.63,
    "timing": {
     "start_sentence": 564,
     "start_basis": "pause",
     "end_sentence": 600,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -2425,8 +2425,8 @@
    "library_keywords": "",
    "reason": "'পিনপতন নীরবতা' — crowd fully out.",
    "status": "proposed",
-   "start": 2259.07,
-   "end": 2270.99,
+   "start": 2255.23,
+   "end": 2266.45,
    "timing": {
     "start_sentence": 573,
     "start_basis": "pause",
@@ -2484,14 +2484,14 @@
    "ducking_behavior": "n/a",
    "library_keywords": "",
    "reason": "Whispers stop.",
-   "status": "proposed (timing_estimated: anchor sentence weakly recognised)",
-   "start": 2382.483,
-   "end": 2385.483,
+   "status": "proposed",
+   "start": 2381.71,
+   "end": 2384.71,
    "timing": {
     "start_sentence": 601,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 601,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -2546,12 +2546,12 @@
    "reason": "Loss and release; absence of the clock motif = time of pretence is over.",
    "status": "proposed",
    "start": 2485.27,
-   "end": 2614.954,
+   "end": 2612.45,
    "timing": {
     "start_sentence": 627,
     "start_basis": "pause",
     "end_sentence": 653,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -2575,13 +2575,13 @@
    "library_keywords": "key bunch handed over",
    "reason": "Son's rejection.",
    "status": "proposed",
-   "start": 2530.332,
-   "end": 2532.832,
+   "start": 2530.15,
+   "end": 2532.65,
    "timing": {
     "start_sentence": 636,
-    "start_basis": "interpolated",
+    "start_basis": "pause",
     "end_sentence": 636,
-    "end_basis": "interpolated"
+    "end_basis": "pause"
    }
   },
   {
@@ -2605,13 +2605,13 @@
    "library_keywords": "footsteps walking away on dusty road, receding into crowd",
    "reason": "Sajjad leaves.",
    "status": "proposed",
-   "start": 2552.71,
-   "end": 2555.21,
+   "start": 2555.51,
+   "end": 2558.01,
    "timing": {
     "start_sentence": 642,
-    "start_basis": "pause",
+    "start_basis": "interpolated",
     "end_sentence": 642,
-    "end_basis": "pause"
+    "end_basis": "interpolated"
    }
   },
   {
@@ -2635,8 +2635,8 @@
    "library_keywords": "slow single footsteps on empty road, receding",
    "reason": "Final image.",
    "status": "proposed",
-   "start": 2606.47,
-   "end": 2608.97,
+   "start": 2603.45,
+   "end": 2605.95,
    "timing": {
     "start_sentence": 652,
     "start_basis": "pause",
