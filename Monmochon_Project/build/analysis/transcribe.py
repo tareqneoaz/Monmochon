@@ -1,7 +1,9 @@
 """Step 1a: Bengali ASR of each narration part with word timestamps (faster-whisper large-v3, CPU int8).
 
 ASR text is only used as timing anchors; input/script.txt remains the source of truth.
-Usage: python transcribe.py <model_dir> <out_dir> <wav> [<wav> ...]
+Usage: python transcribe.py <model_dir> <out_dir> <vad:0|1> <wav> [<wav> ...]
+vad=1 splits speech at pauses first (Silero VAD) so long windows are not skipped; timestamps
+stay on the original file timeline.
 """
 import json
 import subprocess
@@ -22,7 +24,7 @@ def load_16k(path):
 PROMPT = ("শফিকুল, সাজ্জাদ, নুসরাত, রফিক, জাহাঙ্গীর চৌধুরী, হাবিব, খলিলুর রহমান, "
           "সাহেব বাজার, লক্ষ্মীপুর, ভাউচার নম্বর ৪১৪, প্রত্যয়নপত্র।")
 
-model_dir, out_dir, wavs = sys.argv[1], Path(sys.argv[2]), sys.argv[3:]
+model_dir, out_dir, use_vad, wavs = sys.argv[1], Path(sys.argv[2]), sys.argv[3] == "1", sys.argv[4:]
 out_dir.mkdir(parents=True, exist_ok=True)
 model = WhisperModel(model_dir, device="cpu", compute_type="int8", cpu_threads=4)
 
@@ -34,7 +36,8 @@ for wav in wavs:
         continue
     t0 = time.time()
     segments, info = model.transcribe(
-        load_16k(wav), language="bn", beam_size=1, word_timestamps=True, vad_filter=False,
+        load_16k(wav), language="bn", beam_size=1, word_timestamps=True, vad_filter=use_vad,
+        vad_parameters={"min_silence_duration_ms": 400, "speech_pad_ms": 150, "max_speech_duration_s": 20},
         condition_on_previous_text=False, initial_prompt=PROMPT, temperature=0.0)
     segs = []
     for s in segments:
