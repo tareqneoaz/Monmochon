@@ -1,0 +1,39 @@
+"""Step 1a: Bengali ASR of each narration part with word timestamps (faster-whisper large-v3, CPU int8).
+
+ASR text is only used as timing anchors; input/script.txt remains the source of truth.
+Usage: python transcribe.py <model_dir> <out_dir> <wav> [<wav> ...]
+"""
+import json
+import sys
+import time
+from pathlib import Path
+
+from faster_whisper import WhisperModel
+
+PROMPT = ("শফিকুল, সাজ্জাদ, নুসরাত, রফিক, জাহাঙ্গীর চৌধুরী, হাবিব, খলিলুর রহমান, "
+          "সাহেব বাজার, লক্ষ্মীপুর, ভাউচার নম্বর ৪১৪, প্রত্যয়নপত্র।")
+
+model_dir, out_dir, wavs = sys.argv[1], Path(sys.argv[2]), sys.argv[3:]
+out_dir.mkdir(parents=True, exist_ok=True)
+model = WhisperModel(model_dir, device="cpu", compute_type="int8", cpu_threads=4)
+
+for wav in wavs:
+    name = Path(wav).stem
+    out = out_dir / f"{name}.json"
+    if out.exists():
+        print(f"skip {name} (done)", flush=True)
+        continue
+    t0 = time.time()
+    segments, info = model.transcribe(
+        wav, language="bn", beam_size=1, word_timestamps=True, vad_filter=False,
+        condition_on_previous_text=False, initial_prompt=PROMPT, temperature=0.0)
+    segs = []
+    for s in segments:
+        segs.append({"start": s.start, "end": s.end, "text": s.text, "avg_logprob": s.avg_logprob,
+                     "no_speech_prob": s.no_speech_prob,
+                     "words": [{"start": w.start, "end": w.end, "word": w.word, "p": w.probability}
+                               for w in (s.words or [])]})
+        print(f"  {name} {s.end:7.1f}/{info.duration:.1f}s", flush=True)
+    out.write_text(json.dumps({"file": wav, "duration": info.duration, "segments": segs},
+                              ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"done {name} in {time.time() - t0:.0f}s", flush=True)
