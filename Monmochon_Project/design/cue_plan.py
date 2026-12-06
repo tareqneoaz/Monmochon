@@ -234,7 +234,10 @@ for cid, a, b, why in [
     ("Z06", (297, S, None, 0.0), (297, E, None, 0.5), "'পিনপতন নীরবতা' — crowd fully out."),
     ("Z07", (313, S, None, 0.0), (313, S, None, 3.0), "Whispers stop."),
 ]:
-    cue(cid, "silence", a, b, "Intentional negative space", "n/a", "scene", "n/a", "n/a", "none", "none", why)
+    kind = ("Music-free zone: music and psychological layers out; scene ambience continues at its level"
+            if cid in ("Z04", "Z05") else
+            "Near-silence: all layers except the named one drop to almost nothing (narration untouched)")
+    cue(cid, "silence", a, b, kind, "n/a", "scene", "n/a", "n/a", "none", "none", why)
 
 
 # ---------------- resolve ----------------
@@ -246,9 +249,11 @@ def resolve(anchor, sents):
     if not cands:
         return None, "anchor_not_found"
     s = cands[0] if edge == S else cands[-1]
-    if s["alignment_status"] not in ("aligned", "partial") or s[edge] is None:
+    if s[edge] is None or s["alignment_status"] == "suspect_order":
         return None, f"sentence_{s['alignment_status']}"
-    return round(max(0.0, s[edge] + off), 3), "ok"
+    basis = s.get("timing_basis", {}).get(edge, "unknown")
+    flag = "ok" if s["alignment_status"] in ("aligned", "partial") else "estimated"
+    return round(max(0.0, s[edge] + off), 3), (flag, s["sentence_id"], basis)
 
 
 if __name__ == "__main__":
@@ -262,8 +267,13 @@ if __name__ == "__main__":
         if st is not None and en is not None:
             en = min(max(en, st + 0.3), total)
         c["start"], c["end"] = st, en
-        if r1 != "ok" or r2 != "ok":
+        if isinstance(r1, str) or isinstance(r2, str):
             c["status"] = f"timing_unresolved ({r1}/{r2})"
+        else:
+            c["timing"] = {"start_sentence": r1[1], "start_basis": r1[2],
+                           "end_sentence": r2[1], "end_basis": r2[2]}
+            if "estimated" in (r1[0], r2[0]):
+                c["status"] = "proposed (timing_estimated: anchor sentence weakly recognised)"
         out.append(c)
     out.sort(key=lambda c: (c["start"] is None, c["start"] or 0))
     json.dump({"version": 1, "story": "নিখুঁত পাপ", "total_duration": total,

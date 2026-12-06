@@ -19,7 +19,10 @@ from faster_whisper import WhisperModel
 SR = 16000
 PAUSE_DB = -45.0
 MIN_PAUSE = 0.30
-MAX_CHUNK = 14.0
+MAX_CHUNK = float(__import__("os").environ.get("MAX_CHUNK", "14.0"))
+USE_PROMPT = __import__("os").environ.get("USE_PROMPT", "1") == "1"
+# v2 finding: Whisper's ~448-token text window is shared with initial_prompt; Bengali needs several tokens
+# per character, so 12-14 s chunks were cut off at ~120 chars. Use MAX_CHUNK=6 USE_PROMPT=0.
 MIN_CHUNK = 0.6
 PROMPT = ("শফিকুল, সাজ্জাদ, নুসরাত, রফিক, জাহাঙ্গীর চৌধুরী, হাবিব, খলিলুর রহমান, "
           "সাহেব বাজার, লক্ষ্মীপুর, ভাউচার নম্বর ৪১৪, প্রত্যয়নপত্র।")
@@ -84,13 +87,13 @@ for wav in wavs:
         seg = x[max(0, int((a - 0.1) * SR)):min(len(x), int((b + 0.1) * SR))]
         segments, _ = model.transcribe(seg, language="bn", beam_size=1, without_timestamps=True,
                                        vad_filter=False, condition_on_previous_text=False,
-                                       initial_prompt=PROMPT, temperature=0.0)
+                                       initial_prompt=PROMPT if USE_PROMPT else None, temperature=0.0)
         text = "".join(s.text for s in segments).strip()
         res.append({"start": round(a, 3), "end": round(b, 3), "text": text})
         if k % 20 == 0:
             print(f"  {name} chunk {k + 1}/{len(chunks)} @ {b:.1f}s", flush=True)
     out.write_text(json.dumps({"file": wav, "duration": len(x) / SR, "method": "pause-chunked",
                                "params": {"pause_db": PAUSE_DB, "min_pause": MIN_PAUSE,
-                                          "max_chunk": MAX_CHUNK}, "chunks": res},
+                                          "max_chunk": MAX_CHUNK, "prompt": USE_PROMPT}, "chunks": res},
                               ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"done {name}: {len(res)} chunks in {time.time() - t0:.0f}s", flush=True)
