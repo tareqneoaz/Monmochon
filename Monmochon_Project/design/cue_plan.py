@@ -195,7 +195,7 @@ cue("X05", "sfx", (265, S, None, 0.0), (265, S, None, 1.5), "Crowd chatter cuts 
 M = [
     ("M01", (13, S, None, 0.0), (17, S, None, 1.0), "Low bowed-string guilt motif (4 notes, minor, unresolved) over dark pad; swells into the flashback", "Hook, then transition to past."),
     ("M02", (87, S, None, 0.0), (95, E, None, 2.0), "Motif develops: pad + pizzicato pulse, restrained; carries rationalisation into the mid-roll CTA, out after CTA", "His 'perfect solution' — irony; frames CTA."),
-    ("M03", (131, E, None, -2.0), (133, E, None, 2.0), "Warm two-chord resolution that is cut mid-phrase at ¶133", "False peace broken."),
+    ("M03", (131, S, None, 0.0), (133, S, None, 0.0), "Warm two-chord resolution that is cut mid-phrase at ¶133", "False peace broken."),
     ("M04", (173, S, None, 0.0), (191, E, None, 2.0), "Low ostinato pulse (soft frame-drum-like thud + string tremolo, very quiet)", "Panic and urgency without horror."),
     ("M05", (205, S, None, 0.0), (209, E, None, 3.0), "Sparse pad with motif fragment under rain", "Moral temptation."),
     ("M06", (253, S, None, 0.0), (255, E, None, 3.0), "Long night: single sustained low note + slow pad breathing; dissolves into dawn", "Sleepless night."),
