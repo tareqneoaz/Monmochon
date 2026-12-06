@@ -108,14 +108,45 @@ for ci, c in enumerate(chunks):
             owner.append(ci)
 sm = SequenceMatcher(None, script_str, "".join(asr_chars), autojunk=False)
 matched_script = set()
-span = [[None, None] for _ in chunks]
+per_chunk = [[] for _ in chunks]
 for a, b, n in sm.get_matching_blocks():
     for k in range(n):
         matched_script.add(a + k)
-        ci = owner[b + k]
-        if span[ci][0] is None:
-            span[ci][0] = a + k
-        span[ci][1] = a + k + 1
+        per_chunk[owner[b + k]].append(a + k)
+
+
+def trim(pos, small=6, far=10):
+    """Drop small match clusters at either edge that sit far from the rest (stray matches)."""
+    pos = sorted(pos)
+    clusters, cur = [], [pos[0]] if pos else []
+    for q in pos[1:]:
+        if q - cur[-1] > far:
+            clusters.append(cur)
+            cur = [q]
+        else:
+            cur.append(q)
+    if cur:
+        clusters.append(cur)
+    while len(clusters) > 1 and len(clusters[0]) < small:
+        clusters.pop(0)
+    while len(clusters) > 1 and len(clusters[-1]) < small:
+        clusters.pop()
+    return [q for c in clusters for q in c]
+
+
+span = []
+for pos in per_chunk:
+    t = trim(pos)
+    span.append([t[0], t[-1] + 1] if len(t) >= 3 else [None, None])
+# keep spans monotone: a span that starts before the previous span ends is clipped
+last = 0
+for sp in span:
+    if sp[0] is not None:
+        sp[0] = max(sp[0], last)
+        if sp[1] <= sp[0]:
+            sp[0] = sp[1] = None
+        else:
+            last = sp[1]
 
 # ---- partition the script over chunks ----------------------------------------------------------
 def best_cut(lo, hi):

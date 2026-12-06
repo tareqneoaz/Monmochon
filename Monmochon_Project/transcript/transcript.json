@@ -41,9 +41,9 @@
   "partial": 31,
   "estimated": 7,
   "suspect_order": 0,
-  "start_on_pause": 631,
+  "start_on_pause": 634,
   "script_chars_matched": 0.803,
-  "chunks_without_match": 3
+  "chunks_without_match": 4
  },
  "sentences": [
   {
@@ -6883,7 +6883,7 @@
    "paragraph_line": 249,
    "text": "পেছন ফিরে বলল, শুধু কাল দুপুরে একটা নিরপরাধ মেয়ের জীবন দ্বিতীয়বারের মতো ধ্বংস হবে।",
    "start": 1907.28,
-   "end": 1913.36,
+   "end": 1909.92,
    "part": "s4",
    "confidence": 0.333,
    "alignment_status": "partial",
@@ -6896,7 +6896,7 @@
    "sentence_id": 490,
    "paragraph_line": 249,
    "text": "আঠারো বছর আগে বাবার, কাল মেয়ের।",
-   "start": 1914.9,
+   "start": 1910.54,
    "end": 1917.76,
    "part": "s4",
    "confidence": 0.68,
@@ -7135,7 +7135,7 @@
    "paragraph_line": 255,
    "text": "মনে হলো, আঠারো বছর ধরে আমি যার সামনে মাথা ঠেকিয়েছি, তাঁর সাথেও আমি এতদিন শুধু অভিনয়ই করেছি।",
    "start": 1978.44,
-   "end": 1993.4,
+   "end": 1988.26,
    "part": "s4",
    "confidence": 0.757,
    "alignment_status": "aligned",
@@ -7148,27 +7148,27 @@
    "sentence_id": 508,
    "paragraph_line": 257,
    "text": "বৃহস্পতিবার দুপুর দেড়টা।",
-   "start": 1994.38,
-   "end": 1995.129,
+   "start": 1989.0,
+   "end": 1990.98,
    "part": "s4",
    "confidence": 0.045,
    "alignment_status": "estimated",
    "timing_basis": {
     "start": "pause",
-    "end": "interpolated"
+    "end": "pause"
    }
   },
   {
    "sentence_id": 509,
    "paragraph_line": 257,
    "text": "লক্ষ্মীপুরের সেই কমিউনিটি সেন্টার।",
-   "start": 1995.129,
-   "end": 1995.7,
+   "start": 1992.04,
+   "end": 1993.4,
    "part": "s4",
    "confidence": 0.0,
    "alignment_status": "estimated",
    "timing_basis": {
-    "start": "interpolated",
+    "start": "pause",
     "end": "pause"
    }
   },
@@ -7176,8 +7176,8 @@
    "sentence_id": 510,
    "paragraph_line": 259,
    "text": "বাইরে গাঁদা ফুলের গেট।",
-   "start": 1996.32,
-   "end": 1997.9,
+   "start": 1994.38,
+   "end": 1995.7,
    "part": "s4",
    "confidence": 0.778,
    "alignment_status": "aligned",
@@ -7190,7 +7190,7 @@
    "sentence_id": 511,
    "paragraph_line": 259,
    "text": "ভেতরে রঙিন আলোর ঝলকানি, প্লেট-চামচের শব্দ, অতিথিদের কোলাহল।",
-   "start": 1998.4,
+   "start": 1996.32,
    "end": 1999.52,
    "part": "s4",
    "confidence": 0.708,
@@ -8493,40 +8493,40 @@
    "paragraph_line": 313,
    "text": "নুসরাতের বাবার কোনো দোষ ছিল না।",
    "start": 2396.27,
-   "end": 2399.572,
+   "end": 2397.95,
    "part": "s5",
    "confidence": 0.96,
    "alignment_status": "aligned",
    "timing_basis": {
     "start": "pause",
-    "end": "interpolated"
+    "end": "pause"
    }
   },
   {
    "sentence_id": 605,
    "paragraph_line": 313,
    "text": "আমি এই বিয়েটা করব।",
-   "start": 2399.572,
-   "end": 2401.641,
+   "start": 2398.99,
+   "end": 2400.03,
    "part": "s5",
    "confidence": 0.6,
    "alignment_status": "aligned",
    "timing_basis": {
-    "start": "interpolated",
-    "end": "interpolated"
+    "start": "pause",
+    "end": "pause"
    }
   },
   {
    "sentence_id": 606,
    "paragraph_line": 315,
    "text": "জাহাঙ্গীর চৌধুরী আর কোনো কথা বলতে পারলেন না।",
-   "start": 2401.641,
+   "start": 2401.17,
    "end": 2403.29,
    "part": "s5",
    "confidence": 0.5,
    "alignment_status": "partial",
    "timing_basis": {
-    "start": "interpolated",
+    "start": "pause",
     "end": "pause"
    }
   },
