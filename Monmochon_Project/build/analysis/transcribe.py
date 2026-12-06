@@ -4,11 +4,20 @@ ASR text is only used as timing anchors; input/script.txt remains the source of 
 Usage: python transcribe.py <model_dir> <out_dir> <wav> [<wav> ...]
 """
 import json
+import subprocess
 import sys
 import time
 from pathlib import Path
 
+import numpy as np
 from faster_whisper import WhisperModel
+
+
+def load_16k(path):
+    # Decode with system FFmpeg (the bundled PyAV build is incompatible) to 16 kHz mono float32.
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "16000",
+                          "-f", "f32le", "-"], check=True, capture_output=True).stdout
+    return np.frombuffer(raw, dtype=np.float32)
 
 PROMPT = ("শফিকুল, সাজ্জাদ, নুসরাত, রফিক, জাহাঙ্গীর চৌধুরী, হাবিব, খলিলুর রহমান, "
           "সাহেব বাজার, লক্ষ্মীপুর, ভাউচার নম্বর ৪১৪, প্রত্যয়নপত্র।")
@@ -25,7 +34,7 @@ for wav in wavs:
         continue
     t0 = time.time()
     segments, info = model.transcribe(
-        wav, language="bn", beam_size=1, word_timestamps=True, vad_filter=False,
+        load_16k(wav), language="bn", beam_size=1, word_timestamps=True, vad_filter=False,
         condition_on_previous_text=False, initial_prompt=PROMPT, temperature=0.0)
     segs = []
     for s in segments:
