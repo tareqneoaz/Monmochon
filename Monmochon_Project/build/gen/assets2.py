@@ -955,7 +955,10 @@ def P03(dur, seed, ctx):
     n = secs(dur)
     sub = dsp.lp(dsp.colored(n, r, -6), 70) * dsp.smooth_random(n, r, 0.3, 6)
     sh = dsp.bp(r.standard_normal(n), 7000, 10000) * dsp.smooth_random(n, r, 1.0, 8) * 0.05
-    return norm_lufs(dsp.fades(dsp.stereo(sub, 0.2, r) + dsp.stereo(sh, 1.0, r), 3.0, 3.0))
+    y = dsp.fades(dsp.stereo(sub * 0.12, 0.2, r) + dsp.stereo(sh, 1.0, r), 3.0, 3.0)
+    y = norm_lufs(y)
+    pk = dsp.db(np.max(np.abs(y)))
+    return y * dsp.undb(min(0.0, -6.0 - pk))                  # sub energy must not eat headroom
 
 
 def P04(dur, seed, ctx):
