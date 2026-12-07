@@ -232,8 +232,12 @@ def photo_close(L, focus="full", finger=False, date=True):
         x, y, w, h = -60, -900, 2400, 1520
     items = [O.framed_photo(x, y, w, h, gold=date)]
     subj = [O.hand_point(x + w * 0.70 + 330, y + h * 1.085 + 10, s=1.6, ang=-6, sleeve=500)] if finger else []
-    return K.close_up(L, bg="patch", bg_items=items, subject=subj, light_xy=(1900, 200),
-                      patch_quad=[(200, 40), (2000, -20), (1960, 1100), (160, 1180)], fog_density=0.05)
+    sc = K.close_up(L, bg="patch", bg_items=items, subject=subj, light_xy=(1900, 200),
+                    patch_quad=[(200, 40), (2000, -20), (1960, 1100), (160, 1180)], fog_density=0.05)
+    for Ly in sc["layers"]:
+        if Ly["name"] == "bgitems":
+            Ly.update(light_gain=2.4, haze=0.0)
+    return sc
 
 
 # ================================================================== FRIDAY MORNING, THE VERANDA — S021–S033
@@ -243,9 +247,9 @@ def _(s, L): return veranda(L, mid=[P.cane_chair(1000, FL + 4, 300)], floor_y=FL
 
 @S("mango_dew")
 def _(s, L):
-    leaves = [P.mango_branch(-100, 520, 2.6, 9, fill="#1E2A25"), P.mango_branch(600, 300, 2.0, 10, fill="#16201C")]
+    leaves = [P.mango_branch(-60, 360, 1.7, 9, fill="#1E2A25"), P.mango_branch(420, 180, 1.3, 8, fill="#16201C")]
     drop = O.path("M1500,640 C1490,660 1492,680 1500,684 C1508,680 1510,660 1500,640 Z", "#B9C6CC")
-    return K.exterior(L, sky=("#C6D0D6", "#E2E6E7"), sky_rect=(0, 0, CW, CH), back=leaves, mid=[drop], ground_y=CH + 10,
+    return K.exterior(L, sky=("#5E6B76", "#9AA6AE"), sky_rect=(0, 0, CW, CH), back=leaves, mid=[drop], ground_y=CH + 10,
                       key_xy=(1800, 100), back_gain=0.25, back_haze=0.05, layer_opts={"back": {"blur": 2.0}}, fog_density=0.08)
 
 

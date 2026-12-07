@@ -2,9 +2,11 @@
 lightning, light-state changes, vignette, grain.
 
 All maths in float32 linear light; one conversion to 8-bit at the very end with grain + TPDF dither.
-Speed: consecutive layers with the same parallax are merged once; a static camera composites the
-layers once per shot; fog is simulated at half resolution (it is smooth) and warped straight to
-the frame.
+Speed: consecutive layers with the same parallax are merged once; each layer is cropped to its
+alpha bounding box and warped only into the frame rectangle it lands on; a static camera composites
+the layers once per shot; fog is simulated at half resolution (it is smooth) and warped straight to
+the frame; sRGB encoding uses a 16-bit LUT; grain and dither come from pre-made noise banks read
+at a fresh random offset every frame.
 """
 import math
 import numpy as np
@@ -132,6 +134,54 @@ def over(dst, src):
     dst[..., 3:4] = a + dst[..., 3:4] * (1 - a)
 
 
+def over_rgb(rgb, src):
+    """opaque RGB accumulator under a premultiplied RGBA layer (in place)"""
+    rgb *= 1.0 - src[..., 3:4]
+    rgb += src[..., :3]
+
+
+class Cropped:
+    """a layer cut to its alpha bounding box (+pad); warped only into the frame rect it covers."""
+    PAD = 4
+
+    def __init__(self, pm):
+        a = pm[..., 3]
+        rows = np.flatnonzero(a.max(1) > 1e-4)
+        cols = np.flatnonzero(a.max(0) > 1e-4)
+        if rows.size == 0:
+            self.pm = None
+            return
+        y0, y1 = max(0, rows[0] - self.PAD), min(pm.shape[0], rows[-1] + 1 + self.PAD)
+        x0, x1 = max(0, cols[0] - self.PAD), min(pm.shape[1], cols[-1] + 1 + self.PAD)
+        self.pm = np.ascontiguousarray(pm[y0:y1, x0:x1])
+        self.ox, self.oy = x0, y0
+        al = self.pm[..., 3]                        # hard silhouette edges -> Lanczos; soft layers -> cubic
+        step = max(float(np.abs(np.diff(al, axis=0)).max(initial=0)), float(np.abs(np.diff(al, axis=1)).max(initial=0)))
+        self.interp = INTERP if step > 0.12 else cv2.INTER_CUBIC
+
+    def warp_over(self, rgb, M, interp=None):
+        if self.pm is None:
+            return
+        interp = self.interp if interp is None else interp
+        H, W = rgb.shape[:2]
+        h, w = self.pm.shape[:2]
+        A = M[:, :2]
+        b = M[:, 2] + A @ np.float32([self.ox, self.oy])
+        cx = np.float32([0, w, 0, w]); cy = np.float32([0, 0, h, h])
+        X = A[0, 0] * cx + A[0, 1] * cy + b[0]
+        Y = A[1, 0] * cx + A[1, 1] * cy + b[1]
+        dx0, dx1 = max(0, int(math.floor(X.min())) - 4), min(W, int(math.ceil(X.max())) + 4)
+        dy0, dy1 = max(0, int(math.floor(Y.min())) - 4), min(H, int(math.ceil(Y.max())) + 4)
+        if dx1 <= dx0 or dy1 <= dy0:
+            return
+        Md = np.float32([[A[0, 0], A[0, 1], b[0] - dx0], [A[1, 0], A[1, 1], b[1] - dy0]])
+        wl = cv2.warpAffine(self.pm, Md, (dx1 - dx0, dy1 - dy0), flags=interp,
+                            borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
+        np.clip(wl, 0, None, out=wl)               # Lanczos ringing
+        np.minimum(wl[..., 3], 1.0, out=wl[..., 3])
+        over_rgb(rgb[dy0:dy1, dx0:dx1], wl)
+
+
 def merge_layers(layers, drifts):
     """merge consecutive layers that share parallax and have no drift (premultiplied 'over')."""
     out = []
@@ -150,7 +200,7 @@ class ShotRenderer:
         self.scene = scene
         self.ss = ss
         self.drifts = {L["name"]: L["drift"] for L in scene["layers"] if L.get("drift")}
-        self.layers = merge_layers(lit_layers, self.drifts)
+        self.layers = [(n, par, Cropped(pm)) for n, par, pm in merge_layers(lit_layers, self.drifts)]
         self.mirror = scene.get("mirror", False)
         fcfg = scene.get("fog")
         self.fog = Fog(fcfg, extras["field"], seed=scene.get("seed", 7)) if fcfg and fcfg.get("density", 0) > 0 else None
@@ -198,16 +248,11 @@ class ShotRenderer:
 
     def _layers_frame(self, s, px, py, t):
         W, H = FW * self.ss, FH * self.ss
-        acc = np.empty((H, W, 4), np.float32)
-        acc[..., 3] = 1.0
-        acc[..., :3] = self.void
-        for name, par, pm in self.layers:
+        acc = np.empty((H, W, 3), np.float32)
+        acc[:] = self.void
+        for name, par, cl in self.layers:
             d = self.drifts.get(name.split("+")[0], (0, 0))
-            M = layer_matrix(s, px, py, par, self.ss, extra=(d[0] * t, d[1] * t))
-            w = cv2.warpAffine(pm, M, (W, H), flags=INTERP, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
-            np.clip(w, 0, None, out=w)
-            np.minimum(w[..., 3], 1.0, out=w[..., 3])
-            over(acc, w)
+            cl.warp_over(acc, layer_matrix(s, px, py, par, self.ss, extra=(d[0] * t, d[1] * t)))
         return acc
 
     def frame_linear(self, t, cam, dur):
@@ -227,7 +272,7 @@ class ShotRenderer:
             fl += sum(1.6 * math.exp(-((t - ti) / 0.05) ** 2) + 0.7 * math.exp(-((t - ti - 0.22) / 0.04) ** 2)
                       for ti in self.lightning)
         if fl != 1.0:
-            acc[..., :3] *= fl
+            acc *= fl
         d = None
         if self.fog is not None:
             d = self.fog.density(t)
@@ -238,7 +283,7 @@ class ShotRenderer:
                 dd = d[:, ::-1] if self.mirror else d
                 dm = cv2.warpAffine(np.ascontiguousarray(dd), Mh, (W, H), flags=cv2.INTER_LINEAR)
                 cone = cone * (0.55 + 1.6 * dm[..., None])
-            acc[..., :3] += cone * fl
+            acc += cone * fl
         if self.steam is not None:
             m, st, nzs = self.steam
             hh, ww = m.shape
@@ -246,21 +291,21 @@ class ShotRenderer:
                                 (ww, hh), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)
             a = (np.clip(0.42 + 0.30 * nz, 0, 1) ** 1.5 * m * st.get("density", 0.25))[..., None]
             sl = np.concatenate([a * hex2lin(st.get("color", "#8A8F94")) * st.get("k", 0.5), a], -1).astype(np.float32)
-            over(acc, cv2.warpAffine(sl, Mh, (W, H), flags=cv2.INTER_LINEAR))
+            over_rgb(acc, cv2.warpAffine(sl, Mh, (W, H), flags=cv2.INTER_LINEAR))
         if d is not None:
             fogl = self.fog.layer(d)
             if self.mirror:
                 fogl = np.ascontiguousarray(fogl[:, ::-1])
             M = layer_matrix(s, px, py, self.fog_par, self.ss, src_scale=HS)
-            over(acc, cv2.warpAffine(fogl, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT))
+            over_rgb(acc, cv2.warpAffine(fogl, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT))
         if self.rain is not None:
             r = cv2.warpAffine(self.rain.at(t), layer_matrix(s, px, py, 1.3, self.ss), (W, H), flags=cv2.INTER_LINEAR)
-            acc[..., :3] += r[..., None] * self.rain.col * max(fl, 1.0)
-        rgb = acc[..., :3]
+            acc += r[..., None] * self.rain.col * max(fl, 1.0)
+        rgb = acc
         if self.desat:
             y = (rgb @ LUM)[..., None]
             rgb = rgb * (1 - self.desat) + y * self.desat
-        rgb = rgb * self.vig[..., None]
+        rgb *= self.vig[..., None]
         if self.ss > 1:
             rgb = cv2.resize(rgb, (FW, FH), interpolation=cv2.INTER_AREA)
         return rgb
@@ -294,14 +339,49 @@ class StateRenderer:
         return finish(self.frame_linear(t, cam, dur) * fade, fidx, self.grain)
 
 
+_LUT = None
+_BANK = None
+BANK_PAD = 96
+
+
+def lin2srgb_lut(x):
+    """linear -> sRGB through a 65536-entry table (max error < 0.06 of an 8-bit code)"""
+    global _LUT
+    if _LUT is None:
+        from scene import lin2srgb
+        _LUT = lin2srgb(np.linspace(0, 1, 65536, dtype=np.float32))
+    idx = np.empty(x.shape, np.uint16)
+    np.multiply(np.clip(x, 0, 1), 65535.0, out=x)
+    x += 0.5
+    np.copyto(idx, x, casting="unsafe")
+    return _LUT[idx]
+
+
+def _bank():
+    global _BANK
+    if _BANK is None:
+        rng = np.random.default_rng(424242)
+        H, W = FH + BANK_PAD, FW + BANK_PAD
+        _BANK = (rng.standard_normal((4, H, W), dtype=np.float32),
+                 rng.random((2, H, W, 3), dtype=np.float32))
+    return _BANK
+
+
 def finish(rgb_lin, fidx, grain=0.016):
     """linear float -> sRGB 8-bit with luminance-weighted animated grain + TPDF dither"""
-    srgb = lin2srgb(rgb_lin)
+    srgb = lin2srgb_lut(rgb_lin)
+    g, u = _bank()
     rng = np.random.default_rng(1000003 + fidx)
+    o = rng.integers(0, BANK_PAD, 6)
+    k = int(rng.integers(0, g.shape[0]))
     y = srgb @ LUM
     wgt = np.clip(4 * y * (1 - y), 0.15, 1.0)
-    n = rng.standard_normal((FH, FW), dtype=np.float32) * grain * wgt
-    srgb += n[..., None]
-    d = (rng.random((FH, FW, 3), dtype=np.float32) - rng.random((FH, FW, 3), dtype=np.float32)) * (1 / 255.0)
-    srgb += d
-    return np.clip(np.round(srgb * 255.0), 0, 255).astype(np.uint8)
+    wgt *= g[k, o[0]:o[0] + FH, o[1]:o[1] + FW]
+    wgt *= grain
+    srgb += wgt[..., None]
+    srgb += u[0, o[2]:o[2] + FH, o[3]:o[3] + FW] * (1 / 255.0)       # TPDF: difference of two uniforms
+    srgb -= u[1, o[4]:o[4] + FH, o[5]:o[5] + FW] * (1 / 255.0)
+    srgb *= 255.0
+    srgb += 0.5
+    np.clip(srgb, 0, 255, out=srgb)
+    return srgb.astype(np.uint8)

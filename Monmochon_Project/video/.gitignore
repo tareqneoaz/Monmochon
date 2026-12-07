@@ -4,3 +4,5 @@ captions/png/
 __pycache__/
 *.pyc
 layers/
+final/*.mp4
+test_render/*.mp4

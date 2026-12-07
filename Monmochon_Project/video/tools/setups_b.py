@@ -363,7 +363,7 @@ def _(s, L):
 def _(s, L):
     walker = [fig("nusrat", "walking_profile", 1180, 980, 300, flip=True)]
     g_ = P.collapsible_gate(900, 640, 600, 340)
-    wall = O.rect(-40, 560, CW + 80, 80, "#2A2C2F") + O.rect(-40, 980, CW + 80, 300, "#23211F")
+    wall = O.rect(-40, 560, CW + 80, 80, "#2A2C2F") + O.rect(-40, 900, CW + 80, 380, "#23211F")
     rail = O.rect(-40, 1080, CW + 80, 26, O.INK) + "".join(O.rect(x, 900, 18, 190, O.INK) for x in range(0, CW, 160))
     return K.exterior(L, sky=("#CFD5D8", "#E0E2E0"), sky_rect=(0, 0, CW, 560), far=[P.skyline(-40, CW + 40, 560, seed=17, hmin=60, hmax=240)],
                       back=[wall, g_], subject=walker, near=[rail], ground_y=980, key_xy=(1600, 100))
@@ -582,7 +582,7 @@ def _(s, L): return lane(L)
 def _(s, L):
     items = [P.sack(800, 980, 700, 560), P.pads_stack(1450, 820, 380, 300, n=3, ang=14), P.pads_stack(1250, 900, 360, 280, n=2, ang=-8),
              O.rubber_seal(1700, 1000, 260)]
-    return dark_detail(L, items, light_xy=(1500, 200), radius=900)
+    return dark_detail(L, items, light_xy=(1400, 300), radius=1100, key_k=1.6)
 
 
 @S("typing_imagined")
@@ -870,7 +870,7 @@ def _(s, L):
     tall = [fig("jahangir", "pointing_profile", 760, 960, 640)]
     keeper = [fig("man_a", "standing_profile", 1300, 900, 470, flip=True)]
     phone = O.rect(985, 520, 30, 50, "#fff", rx=6)
-    return K.exterior(L, sky=("#2C3440", "#5E5E64"), sky_rect=(0, 0, CW, 960), back=[shop], glows=[(lit, "#D8E4D8", 2.2), (phone, "#CFE0FF", 5.0)],
+    return K.exterior(L, sky=("#2C3440", "#5E5E64"), sky_rect=(0, 0, CW, 960), back=[shop], glows=[(lit, "#D8E4D8", 1.0), (phone, "#CFE0FF", 3.0)],
                       mid=[shelves] + keeper, subject=tall, ground_y=960, key_xy=(1350, 600), back_gain=0.3,
                       lights=[dict(kind="point", pos=(1350, 640), color="#D8E4D8", intensity=0.9, radius=700)])
 
@@ -994,10 +994,10 @@ def _(s, L):
 @S("phone_glow")
 def _(s, L):
     shelf = O.rect(-40, 700, CW + 80, 40, "#2E3338") + O.rect(-40, 740, CW + 80, 600, "#121417")
-    phone = O.rect(980, 676, 300, 24, "#0C0E11", rx=6)
-    screen = O.rect(990, 672, 280, 6, "#fff", rx=3)
+    phone = O.rect(860, 664, 520, 40, "#0C0E11", rx=10)
+    screen = O.rect(876, 654, 488, 12, "#fff", rx=5)
     dark = K.close_up(L, bg="dark", bg_items=[shelf], mid=[phone], light_xy=(1600, 0), radius=800, key_k=0.25)
-    lit = K.close_up(L, bg="dark", bg_items=[shelf], mid=[phone], light_xy=(1133, 640), radius=520, key_k=0.9,
+    lit = K.close_up(L, bg="dark", bg_items=[shelf], mid=[phone], light_xy=(1120, 600), radius=760, key_k=1.5,
                      glow=screen, glow_col="#BFD4F0", emit_k=5.0)
     return states([dark, lit], [(0.3, 0.45, 0, 1)])
 
@@ -1179,7 +1179,7 @@ def _(s, L):
     texture = "".join(O.rect(560, 160 + i * 40, 1140, 8, "#D2C8AC") for i in range(20)) + \
         f'<circle cx="1130" cy="560" r="150" fill="none" stroke="#CFC4A6" stroke-width="16"/>'
     fingers = [hp(500, 500, s=1.6, ang=0, sleeve=400), _hand_from_right(1760, 520, 1.6, 0, 400)]
-    sc = K.close_up(L, bg="dark", glow=paper, glow_col="#E8D8B0", emit_k=1.5, mid=[texture], subject=fingers,
+    sc = K.close_up(L, bg="dark", glow=paper, glow_col="#E8D8B0", emit_k=0.95, mid=[texture], subject=fingers,
                     light_xy=(1133, 500), key_k=0.4)
     for Ly in sc["layers"]:
         if Ly["name"] == "mid":
@@ -1750,7 +1750,10 @@ def _(s, L): return prof(s, L, "jahangir", "standing_profile", top=180 if s["set
 
 @S("bride_still", "bride_far")
 def _(s, L):
-    subj = [medium("nusrat_bride", "sitting_profile", 1133, h=1300, top=330, flip=True)]
+    if s["setup"] == "bride_far":
+        subj = [fig("nusrat_bride", "standing_profile", 1133, 830, 420, flip=True)]
+    else:
+        subj = [medium("nusrat_bride", "standing_profile", 1133, h=1500, top=300, flip=True)]
     stage = O.rect(-40, 820, CW + 80, 500, "#3A2F2A") + O.path("M500,900 Q1133,-200 1760,900 Z", "#463631")
     return mid_shot(s, L, subj, bg_items=[stage], light_xy=(1133, 0))
 

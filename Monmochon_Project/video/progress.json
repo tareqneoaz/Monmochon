@@ -28,7 +28,7 @@
   "target_shots": 328,
   "shot_rule": "~1 shot / 8 s scaled from 48 per 6-7 min"
  },
- "current_step": "6",
+ "current_step": "8",
  "approved_steps": [
   "0",
   "1",
@@ -42,11 +42,87 @@
   "71 of 787 ten-caption windows hold 3 moods — all at story beats where a whisper/reveal line meets a calm/tension change (left as the story demands)",
   "57 captions are shorter than 1.2 s because the next phrase follows too quickly; 6 exceed 13 clusters/s (fast narration) — listed in captions.json timing_flags",
   "2 transcript sentences of the outro (para 345) and the mid-story subscribe line (para 95) are captioned as calm narration",
-  "compositor speed: ~2 s/frame now; must be optimised before step 9 (full run ~78k frames)",
   "shot list: 3 accepted length flags — S150 clock insert 2.7 s (after the dip), S283 mother on the floor 3.0 s, S342 final fade-out hold 14.9 s",
   "shot list: every shot has its own setup name (342) across 25 location presets; step 6 builds them as framings of shared location kits, reusing repeated framings (hook, fists, photo, clock, key, chair)"
  ],
- "self_review_flagged_shots": [],
+ "self_review_flagged_shots": [
+  {
+   "id": "S272",
+   "note": "fist/arm reads as a rod (crude hand insert)"
+  },
+  {
+   "id": "S289",
+   "note": "held file on a raised arm: arm reads as a post"
+  },
+  {
+   "id": "S305",
+   "note": "fist/arm insert crude"
+  },
+  {
+   "id": "S333",
+   "note": "keys handover: hands crude, keys small"
+  },
+  {
+   "id": "S335",
+   "note": "fist with keys: hand barely reads"
+  },
+  {
+   "id": "S340",
+   "note": "empty pocket: torso edge only, the pocket does not read"
+  },
+  {
+   "id": "S113",
+   "note": "very dark insert (restraint, but close to unreadable on a phone)"
+  },
+  {
+   "id": "S114",
+   "note": "door knock: only an outlined knuckle and the light under the door"
+  },
+  {
+   "id": "S207",
+   "note": "seal unburnt: tiny flame and seal in black"
+  },
+  {
+   "id": "S230",
+   "note": "bag zip: one rim edge on black"
+  },
+  {
+   "id": "S063",
+   "note": "orna: fabric shape unclear"
+  },
+  {
+   "id": "S140",
+   "note": "habib stamps: the stamp/pad action is not legible"
+  },
+  {
+   "id": "S148",
+   "note": "sleeping figure barely visible"
+  },
+  {
+   "id": "S156",
+   "note": "ceiling fan floats at the top of frame without a ceiling line"
+  },
+  {
+   "id": "S158",
+   "note": "same fan as S156"
+  },
+  {
+   "id": "S188",
+   "note": "habib at the counter on CCTV: figure stands on the wall plane (no floor)"
+  },
+  {
+   "id": "S217",
+   "note": "grille hand in rain: hand reads as a pole"
+  },
+  {
+   "id": "S277",
+   "note": "mother's hands: crop cuts the head, hands small"
+  },
+  {
+   "id": "S322",
+   "note": "over-the-shoulder to the stage: seated bride is a small lump (same pose as the old S275)"
+  }
+ ],
  "log": [
   "2026-12-07 step0: fonts Hind Siliguri 400/500/600 + OFL bundled in fonts/ (from github.com/google/fonts ofl/hindsiliguri)",
   "step0: venv (scratchpad/video-venv) with opencv-python-headless 5.1.0 + regex installed with approval; Chromium via Node playwright (Python playwright not needed)",
@@ -59,7 +135,10 @@
   "step5: tools/shot_plan.py (authored) + tools/build_shot_list.py -> shot_list.json, shot_list.md (342 shots, mean 7.7 s; cuts mid-pause or 150 ms before the phrase; no cut inside a word)",
   "step5 approved by user ('proceed as per your recommendation'): shot list v1, 342 shots",
   "step6: setup builders for all 342 shots (tools/setups.py, setups_b.py), hand/arm helpers (auto-orient to frame edge, tapered sleeves), close_up props/front layers, steam plume rework",
-  "step6: tools/render_layers.py -> layers/<id>/ (16-bit PNG per layer with emissive gain, field.npz, shot.json, preview.jpg; cache key = shot entry + scene-code hash; 4 processes) + tools/layers_io.py loader; layers/ gitignored"
+  "step6: tools/render_layers.py -> layers/<id>/ (16-bit PNG per layer with emissive gain, field.npz, shot.json, preview.jpg; cache key = shot entry + scene-code hash; 4 processes) + tools/layers_io.py loader; layers/ gitignored",
+  "step6: all 342 shots rendered to layers/ (10 min, 4 processes, ~1.1 GB, cached by shot entry + scene-code hash); compositor 2x faster (alpha-bbox crop warps, RGB accumulator, sRGB LUT, noise banks, Lanczos only on hard-edged layers)",
+  "step7: tools/review.py + tools/review_report.py -> review_report.md, contact_sheet.jpg (build/review/ sheets); 30 parallax gaps fixed (sky backdrop fills the canvas), S022/S176/S194/S209/S105/S020/S037/S038/S180/S275/S323/S078 fixed in <=2 passes; result: 323 pass, 19 flagged, 0 fail; 9 documented multi-light exceptions",
+  "step8: assumption — transitions: crossfade 0.8 s, match 0.5 s, dip 1.2 s, fade-in 0.8 s, final fade-out 3 s (shot list gives no durations); intermediate = ProRes 422 LT (lossless FFV1 of grainy 1080p would need ~200 GB)"
  ],
  "decisions": {
   "caption_font_px": 52,

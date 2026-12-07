@@ -240,8 +240,9 @@ def sky_layer(L):
     t = np.clip((yy - y0) / max(1, (y1 - y0)), 0, 1)[..., None]
     top, bot = hex2lin(L["top"]) * L.get("k_top", 1.0), hex2lin(L["bottom"]) * L.get("k_bottom", 1.0)
     col = top * (1 - t) + bot * t
-    m = np.zeros((CH, CW), np.float32)
-    m[int(y0):int(y1), int(x0):int(x1)] = 1
+    # the backdrop fills the whole canvas (gradient clamped outside its rect): it sits behind every
+    # opening, so a slower-moving sky can never slide off the edge of a window, door or lane under a camera move
+    m = np.ones((CH, CW), np.float32)
     if L.get("shapes_png") is not None:      # far silhouettes in the sky (trees, roofs): hazed, darker
         s = L["shapes_png"]
         col = col * (1 - s[..., None] * L.get("shape_dark", 0.55))
