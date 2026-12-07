@@ -196,6 +196,11 @@ def light_scene(scene):
         if "_alpha" not in L:
             continue
         a = L["_alpha"]
+        if L.get("emit"):                     # emissive (bulb glass, lamp, glow of a phone): not lit, it lights
+            col = np.broadcast_to(hex2lin(L["emit"]) * L.get("emit_k", 4.0), (CH, CW, 3))
+            pm = np.concatenate([col * a[..., None], a[..., None]], axis=-1)
+            out.append((name, L["parallax"], pm.astype(np.float32)))
+            continue
         alb = L["_albedo"]
         gain = L.get("light_gain", 1.0)
         irr = amb + E * gain
@@ -218,8 +223,13 @@ def light_scene(scene):
         if L.get("blur"):
             s = L["blur"]
             pm = cv2.GaussianBlur(pm, (0, 0), s)
+        if L.get("opacity", 1.0) != 1.0:
+            pm = pm * L["opacity"]
         out.append((name, L["parallax"], pm.astype(np.float32)))
     extras = {"field": fields[0], "E": E, "key": key}
+    if scene.get("mirror"):                   # build once, flip the lit result (exact for this lighting model)
+        out = [(n, p, np.ascontiguousarray(pm[:, ::-1])) for n, p, pm in out]
+        extras = {k: (np.ascontiguousarray(v[:, ::-1]) if isinstance(v, np.ndarray) else v) for k, v in extras.items()}
     return out, extras
 
 
