@@ -6,3 +6,4 @@ __pycache__/
 layers/
 final/*.mp4
 test_render/*.mp4
+final/download/*.part
