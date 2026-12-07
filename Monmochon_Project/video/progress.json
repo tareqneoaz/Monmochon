@@ -28,14 +28,15 @@
   "target_shots": 328,
   "shot_rule": "~1 shot / 8 s scaled from 48 per 6-7 min"
  },
- "current_step": "8 (waiting for the user's notes)",
+ "current_step": "9",
  "approved_steps": [
   "0",
   "1",
   "2",
   "3",
   "4",
-  "5"
+  "5",
+  "8"
  ],
  "open_flags": [
   "word timings are estimated (grapheme-proportional over voiced time, 456 boundaries snapped to measured pauses); emphasis ease-in uses them",
@@ -141,7 +142,8 @@
   "step6: all 342 shots rendered to layers/ (10 min, 4 processes, ~1.1 GB, cached by shot entry + scene-code hash); compositor 2x faster (alpha-bbox crop warps, RGB accumulator, sRGB LUT, noise banks, Lanczos only on hard-edged layers)",
   "step7: tools/review.py + tools/review_report.py -> review_report.md, contact_sheet.jpg (build/review/ sheets); 30 parallax gaps fixed (sky backdrop fills the canvas), S022/S176/S194/S209/S105/S020/S037/S038/S180/S275/S323/S078 fixed in <=2 passes; result: 323 pass, 19 flagged, 0 fail; 9 documented multi-light exceptions",
   "step8: assumption — transitions: crossfade 0.8 s, match 0.5 s, dip 1.2 s, fade-in 0.8 s, final fade-out 3 s (shot list gives no durations); intermediate = ProRes 422 LT (lossless FFV1 of grainy 1080p would need ~200 GB)",
-  "step8: test_render/test_render_v1.mp4 — 0:00.00–1:21.10 (S001–S011: fade-in, hook, 12 tension + 3 reveal captions, 4 emphasised words, 2 crossfades); 1920x1080 H.264 High CRF 15, A/V diff 0.0 ms, 138.8 MB, built in 12.5 min; banding: none visible (gamma-boosted 1:1 crop of the light cone); shimmer: 1.3–1.7 % frame-to-frame edge-energy wobble on hard-edged push-ins (0.6 % with an optional 0.7 px band-limit); STOPPED for notes"
+  "step8: test_render/test_render_v1.mp4 — 0:00.00–1:21.10 (S001–S011: fade-in, hook, 12 tension + 3 reveal captions, 4 emphasised words, 2 crossfades); 1920x1080 H.264 High CRF 15, A/V diff 0.0 ms, 138.8 MB, built in 12.5 min; banding: none visible (gamma-boosted 1:1 crop of the light cone); shimmer: 1.3–1.7 % frame-to-frame edge-energy wobble on hard-edged push-ins (0.6 % with an optional 0.7 px band-limit); STOPPED for notes",
+  "step8 approved by user ('approved'): test render v1 accepted as is (no shimmer band-limit, transitions as assumed)"
  ],
  "decisions": {
   "caption_font_px": 52,
