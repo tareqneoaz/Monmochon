@@ -1,0 +1,30 @@
+{
+ "source_mix": "v1 mix (cue_sheet_v3), remastered only",
+ "max_gr_cap_db": 3.0,
+ "target_lufs": -16.0,
+ "pre_master_lufs": -19.45,
+ "pre_master_true_peak_dbtp": 2.58,
+ "loudness_ceiling_given_cap_lufs": -20.33,
+ "iterations": [
+  {
+   "iter": 0,
+   "gain_db": -0.93,
+   "ceiling_db": -1.3,
+   "I": -20.4,
+   "TP": -1.3,
+   "LRA": 9.1,
+   "max_gr_db": 2.95,
+   "pct_time_gr_over_1db": 0.01,
+   "pct_time_gr_over_2db": 0.002
+  }
+ ],
+ "final_wav": {
+  "integrated_lufs": -20.4,
+  "true_peak_dbtp": -1.3,
+  "lra_lu": 9.1
+ },
+ "final_mp3": {
+  "integrated_lufs": -20.7,
+  "true_peak_dbtp": -1.4
+ }
+}
