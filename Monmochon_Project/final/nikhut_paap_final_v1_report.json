@@ -1,0 +1,830 @@
+{
+ "cue_sheet": "cue_sheet_v3.json",
+ "duration_s": 2624.86,
+ "file_duration_s": 2624.86,
+ "voice": {
+  "clip_gain_db": {
+   "s1": -1.7,
+   "s2": 0.0,
+   "s3": -1.0,
+   "s4": 0.0,
+   "s5": 0.2
+  },
+  "reference_part_lufs": -22.4,
+  "V_lufs_stereo": -19.43,
+  "processing": "clip/overall gain + approved master true-peak limiter; nothing else"
+ },
+ "placed": [
+  {
+   "id": "A01",
+   "layer": "ambience",
+   "start": 0.0,
+   "len_s": 150.78,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "F01",
+   "layer": "foley",
+   "start": 0.6,
+   "len_s": 1.36,
+   "gain_db": -9.04,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F02",
+   "layer": "foley",
+   "start": 22.02,
+   "len_s": 1.66,
+   "gain_db": -3.24,
+   "duck_db": 0.0
+  },
+  {
+   "id": "M01",
+   "layer": "music",
+   "start": 126.18,
+   "len_s": 25.96,
+   "gain_db": -5.43,
+   "duck_db": 6.0
+  },
+  {
+   "id": "A02",
+   "layer": "ambience",
+   "start": 150.14,
+   "len_s": 430.29,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "F03",
+   "layer": "foley",
+   "start": 184.76,
+   "len_s": 0.73,
+   "gain_db": -2.66,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F04",
+   "layer": "foley",
+   "start": 186.78,
+   "len_s": 1.33,
+   "gain_db": -12.62,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F05",
+   "layer": "foley",
+   "start": 211.1,
+   "len_s": 0.63,
+   "gain_db": 4.12,
+   "duck_db": 0.0
+  },
+  {
+   "id": "X01",
+   "layer": "sfx",
+   "start": 255.1,
+   "len_s": 9.21,
+   "gain_db": -9.51,
+   "duck_db": 0.0
+  },
+  {
+   "id": "X02",
+   "layer": "sfx",
+   "start": 295.6,
+   "len_s": 3.65,
+   "gain_db": -9.57,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F06",
+   "layer": "foley",
+   "start": 297.18,
+   "len_s": 6.28,
+   "gain_db": -4.65,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F07",
+   "layer": "foley",
+   "start": 331.18,
+   "len_s": 1.33,
+   "gain_db": -8.61,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F08",
+   "layer": "foley",
+   "start": 376.92,
+   "len_s": 1.33,
+   "gain_db": 0.84,
+   "duck_db": 0.0
+  },
+  {
+   "id": "P01",
+   "layer": "psychological_texture",
+   "start": 386.36,
+   "len_s": 34.72,
+   "gain_db": -15.43,
+   "duck_db": 4.0
+  },
+  {
+   "id": "F09",
+   "layer": "foley",
+   "start": 421.16,
+   "len_s": 1.23,
+   "gain_db": -9.93,
+   "duck_db": 0.0
+  },
+  {
+   "id": "A03",
+   "layer": "ambience",
+   "start": 580.81,
+   "len_s": 85.82,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "F10",
+   "layer": "foley",
+   "start": 595.09,
+   "len_s": 1.19,
+   "gain_db": -8.92,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F11",
+   "layer": "foley",
+   "start": 596.39,
+   "len_s": 2.59,
+   "gain_db": -10.91,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F12",
+   "layer": "foley",
+   "start": 614.47,
+   "len_s": 2.19,
+   "gain_db": -0.15,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F13",
+   "layer": "foley",
+   "start": 637.85,
+   "len_s": 2.09,
+   "gain_db": -4.25,
+   "duck_db": 0.0
+  },
+  {
+   "id": "A04",
+   "layer": "ambience",
+   "start": 667.03,
+   "len_s": 59.14,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "F14",
+   "layer": "foley",
+   "start": 703.95,
+   "len_s": 2.81,
+   "gain_db": -3.16,
+   "duck_db": 0.0
+  },
+  {
+   "id": "A05",
+   "layer": "ambience",
+   "start": 725.91,
+   "len_s": 97.3,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "M02",
+   "layer": "music",
+   "start": 725.91,
+   "len_s": 105.9,
+   "gain_db": -5.43,
+   "duck_db": 6.0
+  },
+  {
+   "id": "F15",
+   "layer": "foley",
+   "start": 803.89,
+   "len_s": 1.99,
+   "gain_db": -8.14,
+   "duck_db": 0.0
+  },
+  {
+   "id": "A06",
+   "layer": "ambience",
+   "start": 829.53,
+   "len_s": 17.14,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "F16",
+   "layer": "foley",
+   "start": 831.03,
+   "len_s": 3.32,
+   "gain_db": -8.9,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F17",
+   "layer": "foley",
+   "start": 846.67,
+   "len_s": 2.72,
+   "gain_db": -6.13,
+   "duck_db": 0.0
+  },
+  {
+   "id": "A07",
+   "layer": "ambience",
+   "start": 847.21,
+   "len_s": 220.3,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "F18",
+   "layer": "foley",
+   "start": 863.55,
+   "len_s": 1.79,
+   "gain_db": -7.24,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F19",
+   "layer": "foley",
+   "start": 958.13,
+   "len_s": 1.19,
+   "gain_db": -0.91,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F20",
+   "layer": "foley",
+   "start": 997.37,
+   "len_s": 3.39,
+   "gain_db": -8.58,
+   "duck_db": 0.0
+  },
+  {
+   "id": "P02",
+   "layer": "psychological_texture",
+   "start": 1040.35,
+   "len_s": 27.16,
+   "gain_db": -15.43,
+   "duck_db": 4.0
+  },
+  {
+   "id": "F21",
+   "layer": "foley",
+   "start": 1051.95,
+   "len_s": 1.09,
+   "gain_db": -0.8,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F22",
+   "layer": "foley",
+   "start": 1066.6,
+   "len_s": 3.59,
+   "gain_db": -11.23,
+   "duck_db": 0.0
+  },
+  {
+   "id": "A08",
+   "layer": "ambience",
+   "start": 1067.17,
+   "len_s": 47.88,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "M03",
+   "layer": "music",
+   "start": 1105.91,
+   "len_s": 9.22,
+   "gain_db": -5.43,
+   "duck_db": 6.0
+  },
+  {
+   "id": "A09",
+   "layer": "ambience",
+   "start": 1119.45,
+   "len_s": 268.12,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "X03",
+   "layer": "sfx",
+   "start": 1127.45,
+   "len_s": 3.65,
+   "gain_db": -9.57,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F23",
+   "layer": "foley",
+   "start": 1151.85,
+   "len_s": 2.15,
+   "gain_db": -11.37,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F24",
+   "layer": "foley",
+   "start": 1161.53,
+   "len_s": 6.28,
+   "gain_db": -4.86,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F25",
+   "layer": "foley",
+   "start": 1175.77,
+   "len_s": 1.36,
+   "gain_db": -9.04,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F26",
+   "layer": "foley",
+   "start": 1231.21,
+   "len_s": 4.66,
+   "gain_db": -7.75,
+   "duck_db": 0.0
+  },
+  {
+   "id": "P03",
+   "layer": "psychological_texture",
+   "start": 1240.31,
+   "len_s": 40.46,
+   "gain_db": -15.43,
+   "duck_db": 4.0
+  },
+  {
+   "id": "P04",
+   "layer": "psychological_texture",
+   "start": 1281.13,
+   "len_s": 11.06,
+   "gain_db": -15.43,
+   "duck_db": 4.0
+  },
+  {
+   "id": "F27",
+   "layer": "foley",
+   "start": 1299.07,
+   "len_s": 1.46,
+   "gain_db": -8.36,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F28",
+   "layer": "foley",
+   "start": 1353.65,
+   "len_s": 5.46,
+   "gain_db": -2.94,
+   "duck_db": 0.0
+  },
+  {
+   "id": "M04",
+   "layer": "music",
+   "start": 1387.19,
+   "len_s": 123.26,
+   "gain_db": -5.43,
+   "duck_db": 6.0
+  },
+  {
+   "id": "A10",
+   "layer": "ambience",
+   "start": 1408.55,
+   "len_s": 11.8,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "A11",
+   "layer": "ambience",
+   "start": 1419.85,
+   "len_s": 89.1,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "F29",
+   "layer": "foley",
+   "start": 1419.85,
+   "len_s": 3.12,
+   "gain_db": -5.07,
+   "duck_db": 0.0
+  },
+  {
+   "id": "P05",
+   "layer": "psychological_texture",
+   "start": 1451.59,
+   "len_s": 9.04,
+   "gain_db": -15.43,
+   "duck_db": 4.0
+  },
+  {
+   "id": "F30",
+   "layer": "foley",
+   "start": 1470.85,
+   "len_s": 2.59,
+   "gain_db": -7.38,
+   "duck_db": 0.0
+  },
+  {
+   "id": "A12",
+   "layer": "ambience",
+   "start": 1509.59,
+   "len_s": 10.18,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "A13",
+   "layer": "ambience",
+   "start": 1519.37,
+   "len_s": 36.56,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "F31",
+   "layer": "foley",
+   "start": 1524.81,
+   "len_s": 7.78,
+   "gain_db": -8.24,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F32",
+   "layer": "foley",
+   "start": 1541.41,
+   "len_s": 2.99,
+   "gain_db": -10.91,
+   "duck_db": 0.0
+  },
+  {
+   "id": "X04",
+   "layer": "sfx",
+   "start": 1555.93,
+   "len_s": 1.99,
+   "gain_db": -10.64,
+   "duck_db": 0.0
+  },
+  {
+   "id": "A14",
+   "layer": "ambience",
+   "start": 1556.97,
+   "len_s": 99.11,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "F33",
+   "layer": "foley",
+   "start": 1557.27,
+   "len_s": 2.99,
+   "gain_db": -8.01,
+   "duck_db": 0.0
+  },
+  {
+   "id": "M05",
+   "layer": "music",
+   "start": 1611.5,
+   "len_s": 45.58,
+   "gain_db": -5.43,
+   "duck_db": 6.0
+  },
+  {
+   "id": "A15",
+   "layer": "ambience",
+   "start": 1654.64,
+   "len_s": 313.38,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "P06",
+   "layer": "psychological_texture",
+   "start": 1684.34,
+   "len_s": 9.84,
+   "gain_db": -15.43,
+   "duck_db": 4.0
+  },
+  {
+   "id": "F34",
+   "layer": "foley",
+   "start": 1718.26,
+   "len_s": 1.09,
+   "gain_db": 0.63,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F35",
+   "layer": "foley",
+   "start": 1725.8,
+   "len_s": 1.79,
+   "gain_db": -4.34,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F36",
+   "layer": "foley",
+   "start": 1745.18,
+   "len_s": 2.39,
+   "gain_db": -5.98,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F37",
+   "layer": "foley",
+   "start": 1786.04,
+   "len_s": 1.99,
+   "gain_db": -9.76,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F38",
+   "layer": "foley",
+   "start": 1866.1,
+   "len_s": 1.89,
+   "gain_db": -11.53,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F39",
+   "layer": "foley",
+   "start": 1923.54,
+   "len_s": 5.59,
+   "gain_db": -5.31,
+   "duck_db": 0.0
+  },
+  {
+   "id": "M06",
+   "layer": "music",
+   "start": 1929.66,
+   "len_s": 61.6,
+   "gain_db": -5.43,
+   "duck_db": 6.0
+  },
+  {
+   "id": "A16",
+   "layer": "ambience",
+   "start": 1968.46,
+   "len_s": 21.3,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "A17",
+   "layer": "ambience",
+   "start": 1988.0,
+   "len_s": 62.3,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "A18",
+   "layer": "ambience",
+   "start": 2050.3,
+   "len_s": 434.77,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "X05",
+   "layer": "sfx",
+   "start": 2050.3,
+   "len_s": 1.5,
+   "gain_db": -4.02,
+   "duck_db": 0.0
+  },
+  {
+   "id": "P07",
+   "layer": "psychological_texture",
+   "start": 2140.1,
+   "len_s": 3.12,
+   "gain_db": -15.43,
+   "duck_db": 4.0
+  },
+  {
+   "id": "F40",
+   "layer": "foley",
+   "start": 2336.79,
+   "len_s": 4.78,
+   "gain_db": -6.04,
+   "duck_db": 0.0
+  },
+  {
+   "id": "M07",
+   "layer": "music",
+   "start": 2450.13,
+   "len_s": 174.73,
+   "gain_db": -5.43,
+   "duck_db": 6.0
+  },
+  {
+   "id": "A19",
+   "layer": "ambience",
+   "start": 2485.27,
+   "len_s": 127.18,
+   "gain_db": -13.43,
+   "duck_db": 3.0
+  },
+  {
+   "id": "F41",
+   "layer": "foley",
+   "start": 2530.15,
+   "len_s": 1.0,
+   "gain_db": -5.92,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F42",
+   "layer": "foley",
+   "start": 2555.51,
+   "len_s": 5.75,
+   "gain_db": -7.85,
+   "duck_db": 0.0
+  },
+  {
+   "id": "F43",
+   "layer": "foley",
+   "start": 2603.45,
+   "len_s": 6.75,
+   "gain_db": -7.78,
+   "duck_db": 0.0
+  }
+ ],
+ "missing_assets": [],
+ "dominance_automation_max_cut_db": {
+  "ambience": 12.409132941690185,
+  "foley": 8.09467390058876,
+  "sfx": 7.245195839787237,
+  "music": 12.996346975282636,
+  "psychological_texture": 6.380888453750795
+ },
+ "voice_over_layer_during_speech": {
+  "ambience": {
+   "min_db": 21.0,
+   "p5_db": 21.3,
+   "median_db": 26.2,
+   "blocks": 17778
+  },
+  "foley": {
+   "min_db": 12.1,
+   "p5_db": 12.5,
+   "median_db": 22.3,
+   "blocks": 740
+  },
+  "sfx": {
+   "min_db": 12.2,
+   "p5_db": 12.4,
+   "median_db": 17.9,
+   "blocks": 119
+  },
+  "music": {
+   "min_db": 16.0,
+   "p5_db": 16.4,
+   "median_db": 21.0,
+   "blocks": 3608
+  },
+  "psychological_texture": {
+   "min_db": 21.0,
+   "p5_db": 21.9,
+   "median_db": 29.9,
+   "blocks": 974
+  }
+ },
+ "requirements_db": {
+  "music": 15,
+  "ambience": 20
+ },
+ "pre_master_lufs": -19.45,
+ "master_iterations": [
+  {
+   "iter": 0,
+   "gain_db": 3.45,
+   "ceiling_db": -1.3,
+   "I": -16.6,
+   "TP": -1.3,
+   "LRA": 8.3,
+   "max_gr_db": 7.33,
+   "pct_time_gr_over_1db": 3.57
+  },
+  {
+   "iter": 1,
+   "gain_db": 4.05,
+   "ceiling_db": -1.3,
+   "I": -16.2,
+   "TP": -1.3,
+   "LRA": 8.1,
+   "max_gr_db": 7.93,
+   "pct_time_gr_over_1db": 5.27
+  },
+  {
+   "iter": 2,
+   "gain_db": 4.25,
+   "ceiling_db": -1.3,
+   "I": -16.0,
+   "TP": -1.3,
+   "LRA": 8.0,
+   "max_gr_db": 8.13,
+   "pct_time_gr_over_1db": 5.91
+  }
+ ],
+ "final_wav": {
+  "integrated_lufs": -16.0,
+  "true_peak_dbtp": -1.3,
+  "lra_lu": 8.0
+ },
+ "final_mp3": {
+  "integrated_lufs": -16.3,
+  "true_peak_dbtp": -1.2
+ },
+ "voice_alignment_lags": [
+  {
+   "part": "s1",
+   "at_s": 87.0,
+   "lag_samples": 0
+  },
+  {
+   "part": "s1",
+   "at_s": 217.5,
+   "lag_samples": 0
+  },
+  {
+   "part": "s1",
+   "at_s": 347.99,
+   "lag_samples": 0
+  },
+  {
+   "part": "s2",
+   "at_s": 547.43,
+   "lag_samples": 0
+  },
+  {
+   "part": "s2",
+   "at_s": 716.08,
+   "lag_samples": 0
+  },
+  {
+   "part": "s2",
+   "at_s": 884.73,
+   "lag_samples": 0
+  },
+  {
+   "part": "s3",
+   "at_s": 1111.36,
+   "lag_samples": 0
+  },
+  {
+   "part": "s3",
+   "at_s": 1282.64,
+   "lag_samples": 0
+  },
+  {
+   "part": "s3",
+   "at_s": 1453.93,
+   "lag_samples": 0
+  },
+  {
+   "part": "s4",
+   "at_s": 1696.07,
+   "lag_samples": 0
+  },
+  {
+   "part": "s4",
+   "at_s": 1887.99,
+   "lag_samples": 0
+  },
+  {
+   "part": "s4",
+   "at_s": 2079.92,
+   "lag_samples": 0
+  },
+  {
+   "part": "s5",
+   "at_s": 2291.27,
+   "lag_samples": 0
+  },
+  {
+   "part": "s5",
+   "at_s": 2416.36,
+   "lag_samples": 0
+  },
+  {
+   "part": "s5",
+   "at_s": 2541.46,
+   "lag_samples": 0
+  }
+ ]
+}
