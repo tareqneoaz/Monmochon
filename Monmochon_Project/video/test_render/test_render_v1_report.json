@@ -1,0 +1,19 @@
+{
+ "file": "test_render/test_render_v1.mp4",
+ "range": [
+  0.0,
+  81.1
+ ],
+ "resolution": "1920x1080",
+ "profile": "High",
+ "pix_fmt": "yuv420p",
+ "duration": 81.1,
+ "video_s": 81.1,
+ "audio_s": 81.1,
+ "av_diff_ms": 0.0,
+ "size_mb": 138.8,
+ "picture_render_s": 450,
+ "encode_s": 197,
+ "total_s": 747,
+ "gradient_captions": 1
+}
