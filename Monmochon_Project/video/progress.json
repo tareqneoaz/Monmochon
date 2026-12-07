@@ -44,7 +44,7 @@
   "compositor speed: ~2 s/frame now; must be optimised before step 9 (full run ~78k frames)",
   "STOP: shot list v1 (342 shots) awaiting user approval",
   "shot list: 3 accepted length flags — S150 clock insert 2.7 s (after the dip), S283 mother on the floor 3.0 s, S342 final fade-out hold 14.9 s",
-  "shot list: ~95 distinct setups must be built in step 6 (most are framings of 12 locations)"
+  "shot list: every shot has its own setup name (342) across 25 location presets; step 6 builds them as framings of shared location kits, reusing repeated framings (hook, fists, photo, clock, key, chair)"
  ],
  "self_review_flagged_shots": [],
  "log": [
