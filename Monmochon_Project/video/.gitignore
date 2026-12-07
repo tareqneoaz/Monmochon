@@ -1,0 +1,5 @@
+build/
+captions/clips/
+captions/png/
+__pycache__/
+*.pyc

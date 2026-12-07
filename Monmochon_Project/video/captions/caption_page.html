@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "HS"; font-weight: 400; src: url("../fonts/HindSiliguri-Regular.ttf") format("truetype"); }
+  @font-face { font-family: "HS"; font-weight: 500; src: url("../fonts/HindSiliguri-Medium.ttf") format("truetype"); }
+  @font-face { font-family: "HS"; font-weight: 600; src: url("../fonts/HindSiliguri-SemiBold.ttf") format("truetype"); }
+  html, body { margin: 0; padding: 0; background: transparent; }
+  body { width: 1920px; height: 1080px; position: relative; overflow: hidden; }
+  #stage { position: absolute; inset: 0; }
+  #grad {
+    position: absolute; left: 0; right: 0; bottom: 0; height: 22%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.16) 45%, rgba(0,0,0,0.40) 100%);
+    opacity: 0;
+  }
+  #cap {
+    position: absolute; left: 12%; right: 12%; bottom: 9%;
+    text-align: center;
+    font-family: "HS"; font-weight: 500; font-size: 48px; line-height: 1.5;
+    color: #F1EBDD;
+    font-synthesis: none; font-kerning: normal; text-rendering: geometricPrecision;
+    letter-spacing: normal; font-feature-settings: normal;
+    -webkit-font-smoothing: antialiased;
+  }
+  #cap .line { display: block; white-space: nowrap; }
+  #cap .g { display: inline-block; white-space: pre; will-change: opacity, transform, filter; }
+  #cap .em { font-weight: 600; }
+  #cap.calm, #cap.release, #cap.reveal { text-shadow: 0 2px 14px rgba(0,0,0,0.65), 0 1px 3px rgba(0,0,0,0.45); }
+  #cap.tension { text-shadow: 0 2px 14px rgba(0,0,0,0.78), 0 1px 3px rgba(0,0,0,0.6); }
+  #cap.whisper { font-weight: 400; text-shadow: 0 2px 14px rgba(0,0,0,0.65), 0 1px 3px rgba(0,0,0,0.45); }
+  /* title card */
+  #title {
+    position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%);
+    text-align: center; font-family: "HS"; font-weight: 500; color: #F1EBDD;
+    font-synthesis: none; font-kerning: normal; text-rendering: geometricPrecision;
+    text-shadow: 0 2px 14px rgba(0,0,0,0.65); opacity: 0;
+  }
+</style>
+</head>
+<body>
+<div id="stage"><div id="grad"></div><div id="cap"></div><div id="title"></div></div>
+</body>
+</html>

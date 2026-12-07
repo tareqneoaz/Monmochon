@@ -1,0 +1,54 @@
+{
+ "project": "নিখুঁত পাপ — silhouette noir video",
+ "workspace": "Monmochon_Project/video",
+ "inputs": {
+  "script": {
+   "path": "../input/script.txt",
+   "sha256": "171660aa705a2a375734e3bcc0388e55dea61ca10df03d7956bce5c932ba3caa",
+   "reason": "only story script in the project (no script.txt in the video folder)"
+  },
+  "audio": {
+   "path": "../final/nikhut_paap_final_v3.wav",
+   "sha256": "0c687aaf88b37466a2d3a841ea41e8c2cfdd6611acbc22f18233d4637adfce7f",
+   "duration_s": 2624.86,
+   "format": "48 kHz stereo 24-bit",
+   "reason": "no story_final.wav / voice.wav; the approved v3 master is the finished story mix"
+  },
+  "transcript": {
+   "path": "../transcript/transcript.json",
+   "status": "reused (656 sentences, sentence-level, voice timeline == master timeline)"
+  }
+ },
+ "defaults": {
+  "frame": [
+   1920,
+   1080
+  ],
+  "fps": 30,
+  "target_shots": 328,
+  "shot_rule": "~1 shot / 8 s scaled from 48 per 6-7 min"
+ },
+ "current_step": "4 (awaiting approval)",
+ "approved_steps": [],
+ "open_flags": [
+  "word timings are estimated (grapheme-proportional over voiced time, 456 boundaries snapped to measured pauses); emphasis ease-in uses them",
+  "71 of 787 ten-caption windows hold 3 moods — all at story beats where a whisper/reveal line meets a calm/tension change (left as the story demands)",
+  "57 captions are shorter than 1.2 s because the next phrase follows too quickly; 6 exceed 13 clusters/s (fast narration) — listed in captions.json timing_flags",
+  "2 transcript sentences of the outro (para 345) and the mid-story subscribe line (para 95) are captioned as calm narration",
+  "STOP: style test awaiting user approval (frames, captions, clip, 48 vs 52 px, title card)",
+  "caption size: recommend 52 px (pending user decision)",
+  "title 'নিখুঁত পাপ' taken from the script's filename — the script itself has no title line",
+  "test_clip_6s.mp4 is silent with demo caption timing (no real 6 s window holds 3 moods)",
+  "compositor speed: ~2 s/frame now; must be optimised before step 9 (full run ~78k frames)"
+ ],
+ "self_review_flagged_shots": [],
+ "log": [
+  "2026-12-07 step0: fonts Hind Siliguri 400/500/600 + OFL bundled in fonts/ (from github.com/google/fonts ofl/hindsiliguri)",
+  "step0: venv (scratchpad/video-venv) with opencv-python-headless 5.1.0 + regex installed with approval; Chromium via Node playwright (Python playwright not needed)",
+  "step0: word timing estimated -> video/transcript.json (original transcript untouched)",
+  "step1: style_bible.md v1 drafted",
+  "step2: captions.json built (796 captions), captions.srt, renderer (Chromium WAAPI, qtrle strip clips), shaping test passed (marks on base letters; isolated marks show dotted circle by design)",
+  "step3: asset library (figures, objects, scene lighting, compositor); silhouette test passed",
+  "step4: style test delivered -> style_test/ (3 frames, bright/dark caption samples, 48 vs 52, 6 s clip, title card, contact sheet); waiting for approval"
+ ]
+}
