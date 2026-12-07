@@ -1,4 +1,4 @@
-# নিখুঁত পাপ — Style Bible (v1, draft for approval at Step 4)
+# নিখুঁত পাপ — Style Bible (v2, approved at Step 4 on 2026-12-07)
 
 Silhouette noir with layered parallax. Bengali psychological drama, Rajshahi, 2026,
 with one 2008 flashback thread. Narrator: Shafiqul Islam, retired bank cashier.
@@ -195,3 +195,21 @@ narrator?
   the lane.
 - Religious imagery beyond what the script requires (one prayer mat at dawn, and
   the mosque mentioned in narration but never shown).
+
+## 12. Approved at the Step 4 style test (2026-12-07)
+
+- **Look approved** as rendered in `style_test/`: linear-light lighting, the projected
+  window-grille light patch (Bangladeshi diamond grille) as the house's signature
+  light, cast shadows inside the patch, rim light only on the light side, drifting
+  low fog, a volumetric cone only where a window or lamp justifies it, animated
+  luminance-weighted grain plus TPDF dither, vignette last.
+- **Detail shots** are composed top-down (or near top-down) on the object, with the
+  grille light crossing it and the hand's own shadow on the paper.
+- **The empty chair** is staged facing the occupied one, with its shadow inside the
+  light patch.
+- **Captions: 52 px** Hind Siliguri Medium (emphasis SemiBold), Bone `#F1EBDD`,
+  line-height 1.5, centred, bottom 9 %, width ≤ 76 %, soft shadow only.
+- **Caption gradient rule:** the soft bottom gradient (to 40 % black) is used only
+  when the 80th-percentile sRGB luminance inside the measured text box exceeds 0.22.
+- **No title card** (not requested; the story opens straight on the hook). The
+  sample stays in `style_test/` in case it is wanted later.

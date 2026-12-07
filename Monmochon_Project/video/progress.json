@@ -28,18 +28,23 @@
   "target_shots": 328,
   "shot_rule": "~1 shot / 8 s scaled from 48 per 6-7 min"
  },
- "current_step": "4 (awaiting approval)",
- "approved_steps": [],
+ "current_step": "5 (awaiting approval)",
+ "approved_steps": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
  "open_flags": [
   "word timings are estimated (grapheme-proportional over voiced time, 456 boundaries snapped to measured pauses); emphasis ease-in uses them",
   "71 of 787 ten-caption windows hold 3 moods — all at story beats where a whisper/reveal line meets a calm/tension change (left as the story demands)",
   "57 captions are shorter than 1.2 s because the next phrase follows too quickly; 6 exceed 13 clusters/s (fast narration) — listed in captions.json timing_flags",
   "2 transcript sentences of the outro (para 345) and the mid-story subscribe line (para 95) are captioned as calm narration",
-  "STOP: style test awaiting user approval (frames, captions, clip, 48 vs 52 px, title card)",
-  "caption size: recommend 52 px (pending user decision)",
-  "title 'নিখুঁত পাপ' taken from the script's filename — the script itself has no title line",
-  "test_clip_6s.mp4 is silent with demo caption timing (no real 6 s window holds 3 moods)",
-  "compositor speed: ~2 s/frame now; must be optimised before step 9 (full run ~78k frames)"
+  "compositor speed: ~2 s/frame now; must be optimised before step 9 (full run ~78k frames)",
+  "STOP: shot list v1 (342 shots) awaiting user approval",
+  "shot list: 3 accepted length flags — S150 clock insert 2.7 s (after the dip), S283 mother on the floor 3.0 s, S342 final fade-out hold 14.9 s",
+  "shot list: ~95 distinct setups must be built in step 6 (most are framings of 12 locations)"
  ],
  "self_review_flagged_shots": [],
  "log": [
@@ -49,6 +54,13 @@
   "step1: style_bible.md v1 drafted",
   "step2: captions.json built (796 captions), captions.srt, renderer (Chromium WAAPI, qtrle strip clips), shaping test passed (marks on base letters; isolated marks show dotted circle by design)",
   "step3: asset library (figures, objects, scene lighting, compositor); silhouette test passed",
-  "step4: style test delivered -> style_test/ (3 frames, bright/dark caption samples, 48 vs 52, 6 s clip, title card, contact sheet); waiting for approval"
- ]
+  "step4: style test delivered -> style_test/ (3 frames, bright/dark caption samples, 48 vs 52, 6 s clip, title card, contact sheet); waiting for approval",
+  "step4 approved by user 2026-12-07 (defaults: 52 px, no title card); style_bible v2",
+  "step5: tools/shot_plan.py (authored) + tools/build_shot_list.py -> shot_list.json, shot_list.md (342 shots, mean 7.7 s; cuts mid-pause or 150 ms before the phrase; no cut inside a word)"
+ ],
+ "decisions": {
+  "caption_font_px": 52,
+  "title_card": false,
+  "gradient_rule": "p80 luma in text box > 0.22"
+ }
 }
