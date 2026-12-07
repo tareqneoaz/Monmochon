@@ -192,28 +192,29 @@ FIST_KNUCKLE_NOTCHES = [(-96, -6), (-97, 6), (-92, 18)]
 FIST_THUMB = [(-26, -6), (-50, -12), (-76, -10), (-90, -2), (-86, 6), (-64, 4), (-40, 6), (-24, 8)]
 
 
-def cuff(length=120, w=34):
-    return smooth([(0, -w), (length, -w - 4), (length + 6, w + 4), (0, w), (-6, 0)], True, 0.2)
+def cuff(length=120, w=34, taper=1.0):
+    e = w * taper + 4
+    return smooth([(0, -w), (length, -e), (length + 6, e), (0, w), (-6, 0)], True, 0.2)
 
 
-def hand_point(x, y, s=1.0, ang=0.0, fill=INK, sleeve=150):
-    body = _hand_path(HAND_POINT) + _hand_path(HAND_THUMB) + f'<g transform="translate(-6,0)">{cuff(sleeve)}</g>'
+def hand_point(x, y, s=1.0, ang=0.0, fill=INK, sleeve=150, taper=1.0):
+    body = _hand_path(HAND_POINT) + _hand_path(HAND_THUMB) + f'<g transform="translate(-6,0)">{cuff(sleeve, 34, taper)}</g>'
     return f'<g transform="translate({x},{y}) rotate({ang}) scale({s})" fill="{fill}">{body}</g>'
 
 
-def fist(x, y, s=1.0, ang=0.0, fill=INK, sleeve=150):
-    body = _hand_path(FIST) + _hand_path(FIST_THUMB) + f'<g transform="translate(-6,0)">{cuff(sleeve, 36)}</g>'
+def fist(x, y, s=1.0, ang=0.0, fill=INK, sleeve=150, taper=1.0):
+    body = _hand_path(FIST) + _hand_path(FIST_THUMB) + f'<g transform="translate(-6,0)">{cuff(sleeve, 36, taper)}</g>'
     return f'<g transform="translate({x},{y}) rotate({ang}) scale({s})" fill="{fill}">{body}</g>'
 
 
-def hand_top(x, y, s=1.0, ang=0.0, fill=INK, sleeve=220):
+def hand_top(x, y, s=1.0, ang=0.0, fill=INK, sleeve=220, taper=1.0):
     """a man's right hand seen from above, index finger extended toward -x, other fingers curled under."""
     back = smooth([(0, -42), (-50, -48), (-92, -44), (-108, -22), (-110, 4), (-106, 26), (-92, 42), (-50, 44), (0, 40)],
                   True, 0.4)
     index = capsule((-98, -30), (-205, -24), 14, 10.5) + circle((-205, -24), 10.5)
     knuckles = circle((-110, -6), 13) + circle((-108, 15), 12.5) + circle((-100, 33), 11.5)
     thumb = capsule((-36, -44), (-92, -58), 14, 11) + capsule((-92, -58), (-112, -50), 11, 9.5)
-    sl = smooth([(-4, -50), (sleeve, -62), (sleeve, 62), (-4, 50), (-12, 0)], True, 0.15)
+    sl = smooth([(-4, -50), (sleeve, -62 * taper), (sleeve, 62 * taper), (-4, 50), (-12, 0)], True, 0.15)
     body = back + index + knuckles + thumb + sl
     return f'<g transform="translate({x},{y}) rotate({ang}) scale({s})" fill="{fill}">{body}</g>'
 

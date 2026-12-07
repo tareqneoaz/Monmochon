@@ -57,7 +57,9 @@
   "step4: style test delivered -> style_test/ (3 frames, bright/dark caption samples, 48 vs 52, 6 s clip, title card, contact sheet); waiting for approval",
   "step4 approved by user 2026-12-07 (defaults: 52 px, no title card); style_bible v2",
   "step5: tools/shot_plan.py (authored) + tools/build_shot_list.py -> shot_list.json, shot_list.md (342 shots, mean 7.7 s; cuts mid-pause or 150 ms before the phrase; no cut inside a word)",
-  "step5 approved by user ('proceed as per your recommendation'): shot list v1, 342 shots"
+  "step5 approved by user ('proceed as per your recommendation'): shot list v1, 342 shots",
+  "step6: setup builders for all 342 shots (tools/setups.py, setups_b.py), hand/arm helpers (auto-orient to frame edge, tapered sleeves), close_up props/front layers, steam plume rework",
+  "step6: tools/render_layers.py -> layers/<id>/ (16-bit PNG per layer with emissive gain, field.npz, shot.json, preview.jpg; cache key = shot entry + scene-code hash; 4 processes) + tools/layers_io.py loader; layers/ gitignored"
  ],
  "decisions": {
   "caption_font_px": 52,

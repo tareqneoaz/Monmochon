@@ -356,10 +356,9 @@ def card_top(cx, cy, w=520, h=360, ang=0.0, back=False, figure=False, tick=False
             out.append(rect(cx - w * 0.22, cy + h * (0.12 + 0.09 * i), w * 0.44 - i * 30, 4, "#A08A55"))
     else:
         out.append(rect(cx - w / 2 + 10, cy - h / 2 + 10, w - 20, h - 20, "#82302A", rx=3))
-        if figure:   # a written figure, implied as strokes (unreadable)
-            fx, fy = cx - w * 0.2, cy
-            out.append(f'<path d="M{fx},{fy} l14,-40 l4,44 m26,-40 c20,-10 30,30 0,40 m30,-44 c26,-6 26,42 0,42 '
-                       f'm34,-42 c22,0 22,42 0,42 c-20,0 -20,-42 0,-42 m40,0 c22,0 22,42 0,42 c-20,0 -20,-42 0,-42" '
+        if figure:   # a written amount, implied by a loose unreadable scrawl (no digits)
+            fx, fy = cx - w * 0.22, cy
+            out.append(f'<path d="M{fx},{fy} c18,-30 30,24 48,-6 s26,-22 44,6 s30,10 46,-14 s24,20 40,-4 s20,-12 34,4" '
                        f'stroke="{BLUE_INK}" stroke-width="5" fill="none" stroke-linecap="round"/>')
         if tick:
             out.append(O.tick_mark(cx - w * 0.26, cy + 64, 30, "#3B56A0"))

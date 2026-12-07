@@ -4,14 +4,28 @@ builder(s, L) -> scene dict, or {"states": [scene, ...], "schedule": [(t0, t1, i
 Screen direction (kept from the first half): Shafiqul faces right (window/light on the right in his
 close-ups); the person opposite him (Jahangir, Nusrat, Sajjad, Habib) faces left.
 """
+import math
 import kits as K
 import objects as O
 import props as P
 from kits import fig, CW, CH
 from locs import (living, veranda, bedroom, gate, bank, habib_room, dining, lane, hall, crowd_row, hall_gate, street,
-                  rooftops, medium, closeup, FL)
+                  rooftops, FL)
 
 SETUPS = {}
+SIT = 0.73        # a seated figure is ~0.73 of its standing height: keeps the head top at `top`
+
+
+def _sitting(pose):
+    return "sitting" in pose or "seated" in pose
+
+
+def medium(name, pose, x, h=1400, top=190, flip=False):
+    return fig(name, pose, x, top + h * (SIT if _sitting(pose) else 1.0), h, flip)
+
+
+def closeup(name, pose, x, h=2900, top=210, flip=False):
+    return fig(name, pose, x, top + h * (SIT if _sitting(pose) else 1.0), h, flip)
 
 
 def S(*names):
@@ -95,19 +109,55 @@ def dark_detail(L, items, light_xy=(1133, 100), radius=800, bg_items=(), **kw):
     return K.close_up(L, bg="dark", subject=list(items), bg_items=list(bg_items), light_xy=light_xy, radius=radius, **kw)
 
 
-HS = 0.62
+HS = 0.8          # hands a little smaller than the first-half shots
+FRAME = (173, 97, 2093, 1177)
 
 
-def ht(x, y, s=1.0, ang=0.0, sleeve=220):
-    return O.hand_top(x, y, s=s * HS, ang=ang, sleeve=sleeve / HS)
+def _to_edge(x, y, dx, dy, margin=60):
+    """distance from (x, y) along (dx, dy) until just past the frame edge."""
+    ts = []
+    for v, d, lo, hi in ((x, dx, FRAME[0], FRAME[2]), (y, dy, FRAME[1], FRAME[3])):
+        if d > 1e-6:
+            ts.append((hi - v) / d)
+        elif d < -1e-6:
+            ts.append((lo - v) / d)
+    return max(80.0, min(ts) + margin) if ts else 400.0
 
 
-def hp(x, y, s=1.0, ang=0.0, sleeve=150):
-    return O.hand_point(x, y, s=s * HS, ang=ang, sleeve=sleeve / HS)
+def _sleeve(x, y, s, ang, sx=1.0):
+    a = math.radians(ang)
+    return _to_edge(x, y, sx * math.cos(a), math.sin(a)) / s
 
 
-def fi(x, y, s=1.0, ang=0.0, sleeve=150):
-    return O.fist(x, y, s=s * HS, ang=ang, sleeve=sleeve / HS)
+def _out_angle(x, y):
+    """arm direction: toward the nearest frame edge, bent a little away from the frame centre."""
+    d = {(-1, 0): x - FRAME[0], (1, 0): FRAME[2] - x, (0, -1): y - FRAME[1], (0, 1): FRAME[3] - y}
+    nx, ny = min(d, key=d.get)
+    rx, ry = x - 1133, y - 637
+    n = math.hypot(rx, ry) or 1.0
+    vx, vy = nx + 0.45 * rx / n, ny + 0.45 * ry / n
+    return math.degrees(math.atan2(vy, vx))
+
+
+def _hand(fn, x, y, s, ang, auto, taper):
+    s = s * HS
+    if auto:
+        ang = _out_angle(x, y)
+        if fn is not O.fist and 50 < ang < 130:      # never a lone finger pointing straight up: hold it as a fist
+            fn, taper = O.fist, 1.5
+    return fn(x, y, s=s, ang=ang, sleeve=_sleeve(x, y, s, ang), taper=taper)
+
+
+def ht(x, y, s=1.0, ang=0.0, sleeve=None, auto=True):
+    return _hand(O.hand_top, x, y, s, ang, auto, 1.35)
+
+
+def hp(x, y, s=1.0, ang=0.0, sleeve=None, auto=True):
+    return _hand(O.hand_point, x, y, s, ang, auto, 1.5)
+
+
+def fi(x, y, s=1.0, ang=0.0, sleeve=None, auto=True):
+    return _hand(O.fist, x, y, s, ang, auto, 1.5)
 
 
 def hand_l(x, y, s=2.0, ang=0.0, sleeve=520):
@@ -115,12 +165,12 @@ def hand_l(x, y, s=2.0, ang=0.0, sleeve=520):
     return _hand_from_right(x, y, s, ang, sleeve)
 
 
-def _hand_from_right(x, y, s, ang, sleeve):
-    return f'<g transform="translate({x},{y}) scale(-1,1)">{hp(0, 0, s=s, ang=-ang, sleeve=sleeve)}</g>'
+def _hand_from_right(x, y, s, ang, sleeve=None):
+    return hp(x, y, s)
 
 
-def fist_from_right(x, y, s=2.0, ang=0.0, sleeve=520):
-    return f'<g transform="translate({x},{y}) scale(-1,1)">{fi(0, 0, s=s, ang=-ang, sleeve=sleeve)}</g>'
+def fist_from_right(x, y, s=2.0, ang=0.0, sleeve=None):
+    return fi(x, y, s)
 
 
 # ================================================================== 2008 MEMORY (ext08) — S053–S056, S088–S091
@@ -151,7 +201,7 @@ def _(s, L):
 def _(s, L):
     notes = P.money_top(1133, 560, 320, 140, ang=-12, n=1)
     his = ht(1560, 520, s=2.0, ang=-170, sleeve=520)
-    hers = f'<g transform="translate(760,640) scale(1,-1)">{ht(0, 0, s=1.8, ang=10, sleeve=420)}</g>'
+    hers = f'<g transform="translate(760,640) scale(1,-1)">{O.hand_top(0, 0, s=1.44, ang=-160, sleeve=_to_edge(760, 640, -0.94, 0.34) / 1.44, taper=1.35)}</g>'
     sari = O.path("M-40,820 C400,760 700,900 900,1300 L-40,1300 Z", "#4A3A36")
     return K.top_down(L, surface="#2A2622", items=[sari, notes], hands=[hers, his], light="pool", light_xy=(1133, 300), radius=900)
 
@@ -171,7 +221,7 @@ def _(s, L):
 @S("dead_account")
 def _(s, L):
     ledger = P.ledger_top(1133, 560, 1500, 900, ang=-3, ticks=0)
-    hand = [ht(1500, 700, s=1.6, ang=-160, sleeve=520)]
+    hand = [ht(1500, 700, s=1.6, ang=55, auto=False)]
     return K.top_down(L, surface="#16181B", items=[ledger], hands=hand, light="pool", light_xy=(1000, -100), radius=1200)
 
 
@@ -354,7 +404,7 @@ def _(s, L):
 
 @S("jahangir_finger")
 def _(s, L):
-    hand = hp(1180, 420, s=3.2, ang=80, sleeve=900)
+    hand = hp(1180, 420, s=3.2, ang=80, sleeve=900, auto=False)
     head = closeup("jahangir", "standing_profile", 1700, h=3000, top=300, flip=True)
     return K.close_up(L, bg="dark", subject=[hand], near=[head], light_xy=(600, 300), radius=900, rim_k=3.0, subject_xy=(1180, 500))
 
@@ -461,7 +511,7 @@ def _(s, L):
 def _(s, L):
     v = P.paper_top(1300, 300, 2000, 1300, ang=-4, lines=5, header=False, fill="#B8B4C2", line="#7D7896", seed=5)
     tick = O.tick_mark(820, 760, 40, P.BLUE_INK)
-    hand = [P.pen_top(980, 850, 300, ang=-146, capped=False), ht(1240, 990, s=1.2, ang=34, sleeve=420)]
+    hand = [P.pen_top(980, 850, 300, ang=-146, capped=False), ht(1240, 990, s=1.2, ang=34, sleeve=420, auto=False)]
     return K.top_down(L, surface="#2B2520", items=[v, tick], hands=hand, light="pool", light_xy=(1133, -100), radius=1300)
 
 
@@ -592,7 +642,7 @@ def _(s, L):
     drain = O.path("M-40,960 L2300,880 L2300,1040 L-40,1120 Z", "#0A0B0C")
     leg = O.path("M900,-40 L1260,-40 L1240,800 L1300,860 L860,860 L880,800 Z", "#C9C6BC")
     mud = "".join(O.path(f"M{1000 + i * 60},{820 - (i % 3) * 30} c10,-10 24,-6 26,8 c-4,14 -22,14 -26,-8 Z", "#4A3E30") for i in range(5))
-    return dark_detail(L, [leg, mud], bg_items=[ground, drain], light_xy=(1500, 200), radius=900)
+    return K.close_up(L, bg="dark", bg_items=[ground, drain], props=[leg], subject=[mud], light_xy=(1500, 200), radius=1200)
 
 
 @S("door_knock")
@@ -601,7 +651,7 @@ def _(s, L):
     seam = O.rect(300, 1040, 1600, 14, "#fff")
     fist_ = fi(1300, 520, s=2.4, ang=-90, sleeve=600)
     return K.close_up(L, bg="dark", bg_items=[door], subject=[fist_], glow=seam, glow_col="#D7A35A", emit_k=4.0,
-                      light_xy=(1133, 1200), radius=700, key_k=0.8)
+                      light_xy=(1133, 1150), radius=1300, key_k=1.1)
 
 
 @S("lane_shop")
@@ -690,8 +740,7 @@ def _(s, L):
 
 @S("seal_mime")
 def _(s, L):
-    subj = [medium("habib", "sitting_profile", 1450, h=1300, top=360, flip=True), medium("shafiqul", "sitting_forward_profile", 760, h=1500, top=250),
-            fi(1080, 600, s=1.7, ang=90, sleeve=200)]
+    subj = [medium("habib", "sitting_profile", 1450, h=1300, top=360, flip=True), medium("shafiqul", "pointing_profile", 760, h=1500, top=250)]
     return habib_room(L, subject=subj, cot=False, trunks=False, bulb_xy=(1133, 100))
 
 
@@ -775,7 +824,7 @@ def _(s, L):
 def _(s, L):
     pad = P.paper_top(1133, 700, 1500, 1100, ang=-3, lines=0, header=False, fill=P.PAD)
     line = O.rect(700, 330, 300, 8, "#2B3F6B")
-    hand = [P.pen_top(1080, 380, 280, ang=-146, capped=False), ht(1330, 520, s=1.2, ang=34, sleeve=420)]
+    hand = [P.pen_top(1080, 380, 280, ang=-146, capped=False), ht(1330, 520, s=1.2, ang=34, sleeve=420, auto=False)]
     return td(s, L, [pad, line], hand, surface="#2B2520", light_xy=(900, 0))
 
 
@@ -945,10 +994,10 @@ def _(s, L):
 @S("phone_glow")
 def _(s, L):
     shelf = O.rect(-40, 700, CW + 80, 40, "#2E3338") + O.rect(-40, 740, CW + 80, 600, "#121417")
-    phone = P.phone_side(1133, 640, 260, 120, ang=-90)
-    screen = O.rect(1013, 590, 240, 100, "#fff", rx=10)
+    phone = O.rect(980, 676, 300, 24, "#0C0E11", rx=6)
+    screen = O.rect(990, 672, 280, 6, "#fff", rx=3)
     dark = K.close_up(L, bg="dark", bg_items=[shelf], mid=[phone], light_xy=(1600, 0), radius=800, key_k=0.25)
-    lit = K.close_up(L, bg="dark", bg_items=[shelf], mid=[phone], light_xy=(1133, 600), radius=600, key_k=0.6,
+    lit = K.close_up(L, bg="dark", bg_items=[shelf], mid=[phone], light_xy=(1133, 640), radius=520, key_k=0.9,
                      glow=screen, glow_col="#BFD4F0", emit_k=5.0)
     return states([dark, lit], [(0.3, 0.45, 0, 1)])
 
@@ -963,8 +1012,8 @@ def _(s, L):
 @S("key_hanging", "key_hanging_2")
 def _(s, L):
     face = O.rect(300, 100, 1700, 1100, P.STEEL, rx=10) + O.rect(700, 300, 900, 700, "#5E666E", rx=6)
-    hole = O.rect(1120, 560, 40, 70, "#0A0B0D", rx=8)
-    key = O.rect(1130, 580, 22, 260, "#B5BDC4", rx=6) + O.rect(1100, 830, 82, 70, "#B5BDC4", rx=24)
+    hole = O.rect(1110, 380, 60, 100, "#0A0B0D", rx=10)
+    key = O.rect(1124, 400, 34, 420, "#B5BDC4", rx=10) + O.rect(1076, 800, 130, 120, "#B5BDC4", rx=40) + O.rect(1158, 600, 50, 20, "#B5BDC4")
     sc = K.close_up(L, bg="dark", bg_items=[face, hole], mid=[key], light_xy=(1500, 300), radius=600, key_k=L["k"] * 0.9)
     return sc
 
@@ -1012,8 +1061,8 @@ def _(s, L): return SETUPS["chest_pocket"](s, L)
 
 @S("stairs_down")
 def _(s, L):
-    st = P.stairs(200, FL + 260, 9, 80, 150, fill="#16181C", up_right=False)
-    subj = [fig("shafiqul", "walking_profile", 900, FL - 300, 560)]
+    st = P.stairs(300, FL + 40, 6, 70, 150, fill="#2A2D33", up_right=False)
+    subj = [fig("shafiqul", "walking_profile", 820, FL + 20, 560)]
     return gate(L, near=[], mid=[st], subject=subj, gate_rect=(1450, 200, 560, 660), floor_y=FL + 40)
 
 
@@ -1054,8 +1103,7 @@ def _(s, L):
 
 @S("shafiqul_talking")
 def _(s, L):
-    hands = [hp(1180, 700, s=1.4, ang=-20, sleeve=120), hp(1120, 760, s=1.3, ang=10, sleeve=120)]
-    return mid_shot(s, L, [medium("shafiqul", "sitting_forward_profile", 820, h=1500, top=250)] + hands, bg="patch",
+    return mid_shot(s, L, [medium("shafiqul", "pointing_profile", 820, h=1500, top=200)], bg="patch",
                     patch_quad=[(1100, 80), (1900, 40), (1850, 900), (1000, 950)], light_xy=(1900, 300))
 
 
@@ -1098,7 +1146,9 @@ def _(s, L):
 
 @S("ceiling_fan")
 def _(s, L):
-    fan = O.ceiling_fan(1133, 620, 900)
+    blades = "".join(P.rot(O.path("M1133,600 C1250,560 1700,560 1880,600 C1700,660 1250,660 1133,640 Z", O.INK), 1133, 620, a)
+                     for a in (0, 120, 240))
+    fan = blades + f'<circle cx="1133" cy="620" r="90" fill="{O.INK}"/>'
     return K.close_up(L, bg="patch", bg_items=[fan], light_xy=(1900, 400), patch_quad=[(200, 100), (1300, 40), (1250, 1100), (150, 1160)],
                       fog_density=0.05)
 
@@ -1109,10 +1159,8 @@ def _(s, L): return prof(s, L, "shafiqul", "sitting_profile", top=210)
 
 @S("hands_open")
 def _(s, L):
-    knees = O.path("M200,1300 C400,900 900,820 1300,820 C1700,820 2000,900 2200,1300 Z", O.CLOTH)
-    hands = [f'<g transform="translate(900,700) rotate(-30)">{ht(0, 0, s=1.9, ang=180, sleeve=420)}</g>',
-             f'<g transform="translate(1400,700) rotate(30)">{ht(0, 0, s=1.9, ang=0, sleeve=420)}</g>']
-    return K.close_up(L, bg="patch", bg_items=[knees], subject=hands, light_xy=(1900, 200), patch_quad=[(800, 60), (1900, 20), (1850, 1000), (700, 1060)])
+    return mid_shot(s, L, [medium("shafiqul", "sitting_forward_profile", 900, h=1500, top=250)], bg="patch",
+                    patch_quad=[(1000, 80), (1900, 40), (1850, 900), (900, 950)], light_xy=(1900, 300))
 
 
 @S("two_close")
@@ -1131,11 +1179,11 @@ def _(s, L):
     texture = "".join(O.rect(560, 160 + i * 40, 1140, 8, "#D2C8AC") for i in range(20)) + \
         f'<circle cx="1130" cy="560" r="150" fill="none" stroke="#CFC4A6" stroke-width="16"/>'
     fingers = [hp(500, 500, s=1.6, ang=0, sleeve=400), _hand_from_right(1760, 520, 1.6, 0, 400)]
-    sc = K.close_up(L, bg="window", bg_rect=(160, 40, 2100, 1100), sky=("#F2EEE2", "#E2DAC6"), mid=[paper, texture], subject=fingers,
-                    light_xy=(1133, 500))
+    sc = K.close_up(L, bg="dark", glow=paper, glow_col="#E8D8B0", emit_k=1.5, mid=[texture], subject=fingers,
+                    light_xy=(1133, 500), key_k=0.4)
     for Ly in sc["layers"]:
         if Ly["name"] == "mid":
-            Ly.update(light_gain=0.9, emit=None)
+            Ly.update(light_gain=0.0, opacity=0.35, rim=None)
     return sc
 
 
@@ -1164,14 +1212,14 @@ def _(s, L):
     torso = closeup("jahangir", "standing_profile", 1500, h=4300, top=-900, flip=True)
     letter = O.folded_letter(1020, 600, 300, 160, ang=-70)
     hand = ht(1000, 760, s=2.0, ang=-80, sleeve=300)
-    return K.close_up(L, bg="window", bg_rect=(126, 60, 900, 1000), sky=sky_of(L, s), subject=[torso, letter, hand], light_xy=(500, 400),
-                      subject_xy=(1300, 600))
+    return K.close_up(L, bg="window", bg_rect=(126, 60, 900, 1000), sky=sky_of(L, s), subject=[torso], props=[letter], front=[hand],
+                      light_xy=(500, 400), subject_xy=(1300, 600))
 
 
 @S("jahangir_tall")
 def _(s, L):
-    subj = [fig("jahangir", "standing_profile", 1133, FL + 340, 1300, flip=True)]
-    return K.back_window_room(L, win=(700, 60, 860, 900), subject=subj, sky=sky_of(L, s), floor_y=FL + 340, floor_patch=False)
+    subj = [fig("jahangir", "standing_profile", 1133, 1260, 1100, flip=True)]
+    return K.back_window_room(L, win=(700, 60, 860, 900), subject=subj, sky=sky_of(L, s), floor_y=1260, floor_patch=False)
 
 
 @S("jahangir_door")
@@ -1312,8 +1360,8 @@ def _(s, L):
 @S("grille_hand_rain")
 def _(s, L):
     bars = "".join(O.rect(x, -40, 30, CH + 80, O.INK) for x in range(160, CW, 300)) + O.rect(-40, 560, CW + 80, 26, O.INK)
-    hand = fi(1010, 600, s=2.6, ang=-90, sleeve=700)
-    return K.close_up(L, bg="window", bg_rect=(-40, -40, CW + 40, CH + 40), sky=SKY["ver_rain"], bg_items=[bars], subject=[hand],
+    hand = fi(1000, 640, s=2.6, ang=90, sleeve=700, auto=False)
+    return K.close_up(L, bg="window", bg_rect=(-40, -40, CW + 40, CH + 40), sky=("#56606E", "#353E4A"), bg_items=[bars], subject=[hand],
                       light_xy=(1133, 300))
 
 
@@ -1505,7 +1553,7 @@ def _(s, L): return prof(s, L, "shafiqul", "sitting_bowed_profile", top=280)
 @S("ots_look_up")
 def _(s, L):
     near = [closeup("shafiqul", "seated_bowed_back", 900, h=2600, top=700)]
-    subj = [fig("sajjad", "standing_profile", 1400, FL + 200, 1100, flip=True)]
+    subj = [fig("sajjad", "standing_profile", 1400, FL + 200, 900, flip=True)]
     return _din(L, subj, near=near, chairs=False, table_x=-600, lamp_xy=(1300, 80), window=False)
 
 
@@ -1596,9 +1644,22 @@ def _(s, L):
 
 # ================================================================== THE WEDDING HALL (hall_gate, hall, bank08 echo) — S262–S329
 def _crowd(n=7, x0=200, x1=2060, ground=FL + 10, h=560, poses=None, skip=()):
-    xs = [x0 + (x1 - x0) * i / max(1, n - 1) for i in range(n)]
-    xs = [x for i, x in enumerate(xs) if i not in skip]
-    return crowd_row(xs, ground, h, poses=poses)
+    """two loose rows: a smaller back row and a larger front row, mixed facings, jittered spacing."""
+    import random
+    rnd = random.Random(n * 31 + int(x0))
+    names = ("man_a", "man_b", "woman_a", "man_a", "woman_a", "man_b")
+    out = []
+    for i in range(n):
+        if i in skip:
+            continue
+        t = (i + rnd.uniform(-0.25, 0.25)) / max(1, n - 1)
+        x = x0 + (x1 - x0) * t
+        back = i % 2 == 1
+        g = ground - (60 if back else 0) + rnd.uniform(-10, 10)
+        hh = h * (0.82 if back else 1.0) * rnd.uniform(0.95, 1.05)
+        ps = poses[i % len(poses)] if poses else rnd.choice(["standing_profile", "standing_back", "head_bowed_profile", "standing_profile"])
+        out.append((back, fig(names[i % len(names)], ps, x, g, hh, rnd.random() < 0.5)))
+    return [f for b, f in out if b] + [f for b, f in out if not b]
 
 
 def _hall(L, subj=(), crowd=(), near=(), mid=(), **kw):
@@ -1659,7 +1720,7 @@ def _(s, L):
 
 @S("hall_hush", "hall_still")
 def _(s, L):
-    crowd = _crowd(9, ground=FL + 30, h=560, poses=["standing_back"])
+    crowd = _crowd(9, ground=FL + 30, h=560, poses=["standing_back", "standing_back", "head_bowed_back"])
     return _hall(L, crowd=crowd)
 
 
@@ -1679,8 +1740,8 @@ def _(s, L):
 @S("letter_raised")
 def _(s, L):
     letter = O.folded_letter(1133, 300, 360, 200, ang=-8)
-    hand = ht(1133, 470, s=2.2, ang=-90, sleeve=800)
-    return mid_shot(s, L, [letter, hand], light_xy=(1133, -100))
+    hand = fi(1133, 420, s=2.2, ang=95, auto=False)
+    return mid_shot(s, L, [hand], props=[letter], light_xy=(1133, -100))
 
 
 @S("jahangir_shout", "jahangir_sneer", "jahangir_challenge", "jahangir_final")
@@ -1702,8 +1763,7 @@ def _(s, L):
 
 @S("mother_hands")
 def _(s, L):
-    hands = [fi(1050, 620, s=2.6, ang=-60, sleeve=500), fist_from_right(1230, 620, s=2.6, ang=-60, sleeve=500)]
-    return dark_detail(L, hands, light_xy=(1133, 0), radius=900)
+    return mid_shot(s, L, [medium("mother", "hands_folded_profile", 1133, h=1900, top=60)], light_xy=(1500, 0))
 
 
 @S("groom_looks", "groom_firm")
@@ -1739,7 +1799,7 @@ def _(s, L):
 
 
 @S("pillar_bow")
-def _(s, L): return _hall(L, subj=[fig("sajjad", "head_bowed_profile", 1950, FL + 10, 560, flip=True)], stage=False)
+def _(s, L): return _hall(L, subj=[fig("sajjad", "head_bowed_profile", 1700, FL + 60, 720, flip=True)], stage=False)
 
 
 @S("block_gate")
@@ -1768,21 +1828,22 @@ def _(s, L):
 def _(s, L):
     torso = closeup("shafiqul", "standing_profile", 900, h=4300, top=-1100).replace(O.INK, "#2A2925")
     f = O.khaki_file(1250, 700, 340, 220, ang=-20)
-    hand = ht(1420, 780, s=2.0, ang=-160, sleeve=300)
-    return K.close_up(L, bg="door", bg_rect=(1500, 60, 2160, 1100), subject=[torso, f, hand], light_xy=(1800, 400), subject_xy=(1000, 700))
+    hand = fi(1420, 780, s=2.0, ang=60, auto=False)
+    return K.close_up(L, bg="door", bg_rect=(1500, 60, 2160, 1100), subject=[torso], props=[f], front=[hand], light_xy=(1800, 400),
+                      subject_xy=(1000, 700))
 
 
 @S("steady_hand")
 def _(s, L):
     f = O.khaki_file(1133, 520, 420, 280, ang=-4)
-    hand = ht(1133, 760, s=2.0, ang=-90, sleeve=600)
+    hand = fi(1133, 700, s=2.0, ang=90, auto=False)
     near = [closeup("jahangir", "standing_profile", 1900, h=3000, top=200, flip=True)]
-    return K.close_up(L, bg="door", bg_rect=(300, 60, 1500, 1100), subject=[f, hand], near=near, light_xy=(900, 400))
+    return K.close_up(L, bg="door", bg_rect=(300, 60, 1500, 1100), subject=[hand], props=[f], near=near, light_xy=(900, 400))
 
 
 @S("hall_eyes")
 def _(s, L):
-    return _hall(L, crowd=_crowd(10, ground=FL + 30, h=580, poses=["standing_profile"]), stage=False)
+    return _hall(L, crowd=_crowd(10, ground=FL + 30, h=580, poses=["standing_back", "standing_profile", "standing_back"]), stage=False)
 
 
 @S("sajjad_straightens")
@@ -1807,8 +1868,7 @@ def _(s, L):
 
 @S("secretary_aghast")
 def _(s, L):
-    hands = [hp(1000, 520, s=1.8, ang=-80, sleeve=300), hp(1250, 520, s=1.8, ang=-100, sleeve=300)]
-    return mid_shot(s, L, [medium("man_a", "standing_profile", 1133, h=1550, top=260)] + hands, light_xy=(1133, 0))
+    return mid_shot(s, L, [medium("man_a", "hands_folded_profile", 1133, h=1550, top=260)], light_xy=(1500, 0))
 
 
 @S("bank_zuhr_echo")
@@ -1853,7 +1913,7 @@ def _(s, L):
 @S("red_card_back")
 def _(s, L):
     card = P.card_top(1133, 600, 1000, 680, ang=-3, back=True, figure=True)
-    hand = [P.pen_top(1300, 640, 280, ang=-146, capped=False), ht(1560, 800, s=1.3, ang=34, sleeve=420)]
+    hand = [P.pen_top(1300, 640, 280, ang=-146, capped=False), ht(1560, 800, s=1.3, ang=34, sleeve=420, auto=False)]
     return td(s, L, [card], hand, surface="#2A2622", light="pool", light_xy=(1133, -100), radius=1300)
 
 
@@ -1941,7 +2001,7 @@ def _street(L, subj=(), lamps_on=3, **kw):
 
 @S("gate_sajjad")
 def _(s, L):
-    subj = [fig("sajjad", "standing_profile", 1133, 900, 700, flip=True)]
+    subj = [fig("sajjad", "standing_profile", 1133, 1180, 860, flip=True)]
     return _street(L, subj, lamps_on=0)
 
 
@@ -1963,7 +2023,7 @@ def _(s, L):
 @S("keys_handover")
 def _(s, L):
     keys = P.keys_top(1133, 520, s=1.6, ang=20)
-    palm = f'<g transform="translate(1133,760) scale(1,-1)">{ht(0, 0, s=2.2, ang=-90, sleeve=600)}</g>'
+    palm = fi(1133, 760, s=2.2)
     giver = fi(1400, 320, s=1.9, ang=200, sleeve=600)
     return K.close_up(L, bg="window", bg_rect=(-40, -40, CW + 40, 700), sky=("#3A4250", "#7A7672"), mid=[keys], subject=[palm, giver],
                       light_xy=(1133, 200))
@@ -1985,8 +2045,8 @@ def _(s, L):
 
 @S("sajjad_leaves")
 def _(s, L):
-    crowd = crowd_row([700, 860, 1000, 1180, 1340, 1500], 920, 360, poses=["walking_profile", "standing_back"])
-    subj = [fig("sajjad", "walking_profile", 1100, 930, 380)]
+    crowd = crowd_row([700, 860, 1000, 1180, 1340, 1500], 1010, 360, poses=["walking_profile", "standing_back"])
+    subj = [fig("sajjad", "walking_profile", 1100, 1030, 400)]
     return _street(L, subj, lamps_on=0, crowd=crowd)
 
 
@@ -1997,7 +2057,7 @@ def _(s, L):
     wall = O.rect(-40, 80, CW + 80, 840, "#1E1F22")
     door = O.rect(720, 220, 820, 700, "#fff")
     wire, bulbs = P.string_lights(-40, CW + 40, 120, sag=60, n=40, seed=3)
-    glows = [(door, "#D7A55A", 2.4)] + [(svg, col, 3.0) for col, svg in bulbs.items()]
+    glows = [(door, "#D7A55A", 1.3)] + [(svg, col, 3.0) for col, svg in bulbs.items()]
     return K.exterior(L, sky=("#2C3542", "#5C5E66"), sky_rect=(0, 0, CW, 90), back=[wall, wire], mid=[arch, strings], glows=glows,
                       ground_y=920, key_xy=(1133, 600), lights=[dict(kind="point", pos=(1133, 600), color="#D7A55A", intensity=0.9, radius=800)])
 

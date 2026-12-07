@@ -172,10 +172,20 @@ class ShotRenderer:
         if scene.get("steam"):
             st = scene["steam"]
             m = soft_poly_mask(st["poly"], st.get("feather", 40))
+            ys = [p[1] for p in st["poly"]]           # plume: densest at its base, gone at its top
+            y0, y1 = min(ys), max(ys)
+            yy = np.arange(CH, dtype=np.float32)[:, None]
+            if st.get("rise", 40) >= 0:
+                fade = np.clip((yy - y0) / max(1.0, y1 - y0), 0, 1) ** 1.3
+            else:
+                fade = np.clip((y1 - yy) / max(1.0, y1 - y0), 0, 1) ** 1.3
+            m = cv2.GaussianBlur(m * fade, (0, 0), 50)
             if self.mirror:
                 m = m[:, ::-1]
             m = cv2.resize(np.ascontiguousarray(m), (CW // HS, CH // HS), interpolation=cv2.INTER_AREA)
-            self.steam = (m, st, tile_noise_rect(CH // HS, CW // HS, 18, scene.get("seed", 7) + 9))
+            hh, ww = CH // HS, CW // HS          # wisps: smooth noise stretched vertically
+            nz = tile_noise_rect(hh // 2, ww, 110, scene.get("seed", 7) + 9)
+            self.steam = (m, st, cv2.resize(nz, (ww, hh), interpolation=cv2.INTER_CUBIC))
         self.rain = Rain(scene["rain"]["strength"], seed=scene.get("seed", 7)) if scene.get("rain") else None
         self.lightning = scene.get("lightning")
         self.vig = vignette_map(scene.get("vignette", 0.24), ss)
@@ -234,7 +244,7 @@ class ShotRenderer:
             hh, ww = m.shape
             nz = cv2.warpAffine(nzs, np.float32([[1, 0, 3.0 * t / HS], [0, 1, st.get("rise", 40) * t / HS]]),
                                 (ww, hh), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)
-            a = (np.clip(0.5 + 0.6 * nz, 0, 1) ** 2 * m * st.get("density", 0.25))[..., None]
+            a = (np.clip(0.42 + 0.30 * nz, 0, 1) ** 1.5 * m * st.get("density", 0.25))[..., None]
             sl = np.concatenate([a * hex2lin(st.get("color", "#8A8F94")) * st.get("k", 0.5), a], -1).astype(np.float32)
             over(acc, cv2.warpAffine(sl, Mh, (W, H), flags=cv2.INTER_LINEAR))
         if d is not None:

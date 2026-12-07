@@ -255,12 +255,13 @@ def save_layers(lit, outdir, meta):
     for name, par, pm in lit:
         a = pm[..., 3:4]
         rgb = np.where(a > 1e-5, pm[..., :3] / np.maximum(a, 1e-5), 0)
-        srgb = lin2srgb(np.clip(rgb, 0, 1))
+        gain = float(max(1.0, rgb.max()))      # emissive layers exceed 1.0: store rgb/gain, keep the gain
+        srgb = lin2srgb(np.clip(rgb / gain, 0, 1))
         img = np.concatenate([srgb, a], -1)
         img16 = np.round(np.clip(img, 0, 1) * 65535).astype(np.uint16)
         p = os.path.join(outdir, f"{name}.png")
-        cv2.imwrite(p, img16[..., [2, 1, 0, 3]])
-        index.append({"name": name, "parallax": par, "file": os.path.basename(p)})
+        cv2.imwrite(p, img16[..., [2, 1, 0, 3]], [cv2.IMWRITE_PNG_COMPRESSION, 3])
+        index.append({"name": name, "parallax": par, "file": os.path.basename(p), "gain": gain})
     meta = dict(meta, layers=index)
     json.dump(meta, open(os.path.join(outdir, "layers.json"), "w"), indent=1)
 
@@ -272,6 +273,6 @@ def load_layers(outdir):
         im = cv2.imread(os.path.join(outdir, L["file"]), cv2.IMREAD_UNCHANGED).astype(np.float32) / 65535.0
         im = im[..., [2, 1, 0, 3]]
         a = im[..., 3:4]
-        pm = np.concatenate([srgb2lin(im[..., :3]) * a, a], -1)
+        pm = np.concatenate([srgb2lin(im[..., :3]) * L.get("gain", 1.0) * a, a], -1).astype(np.float32)
         out.append((L["name"], L["parallax"], pm))
     return out, meta

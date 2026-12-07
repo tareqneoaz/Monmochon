@@ -358,7 +358,7 @@ def exterior(L, *, sky=("#3A4654", "#6F7F8E"), sky_rect=(0, 0, CW, 900), far=(),
     layers.append(dict(name="back", parallax=0.5, items=[O.rect(-40, ground_y, CW + 80, CH - ground_y + 40, ground)] + list(back),
                        light_gain=back_gain, haze=back_haze))
     for i, (gsvg, gcol, gk) in enumerate(glows):
-        layers.append(dict(name=f"glow{i}", parallax=0.5, items=[gsvg], emit=gcol, emit_k=gk))
+        layers.append(dict(name=f"glow{i}", parallax=0.5, items=[gsvg], emit=gcol, emit_k=gk, blur=2.5))
     rd = rim_dir(key_xy, (1133, 560))
     if mid:
         layers.append(dict(name="mid", parallax=0.8, items=list(mid), light_gain=mid_gain, rim=dict(dir=rd, strength=rim_k * 0.6, color=L["key"])))

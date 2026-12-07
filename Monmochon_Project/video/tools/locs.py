@@ -124,8 +124,8 @@ def lane(L, subject=(), near=(), shop=True, sky=("#4A5664", "#7A8896"), ground_y
     back = [left, right, drain, roofs]
     lights = [dict(kind="point", pos=(1133, -100), color=L["key"], intensity=L["k"], radius=900)]
     if shop:
-        back.append(O.rect(1440, 560, 220, 240, "#0B0C0E"))
-        glows.append((O.rect(1452, 600, 196, 190, "#fff"), L.get("warm", "#B88A4A"), 1.6))
+        back.append(O.rect(1440, 560, 220, 240, "#0B0C0E") + "".join(O.rect(1440, 560 + i * 14, 220, 6, "#15171A") for i in range(8)))
+        glows.append((O.rect(1452, 690, 196, 100, "#fff"), L.get("warm", "#B88A4A"), 1.3))
         lights.append(dict(kind="point", pos=(1520, 700), color=L.get("warm", "#B88A4A"), intensity=0.9, radius=380))
     return K.exterior(L, sky=sky, sky_rect=(780, 0, 1480, ground_y), far=far, back=back + [wires], subject=subject, near=near,
                       ground_y=ground_y, glows=glows, lights=lights, key_xy=(1133, 300), **kw)
