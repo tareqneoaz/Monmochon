@@ -1,0 +1,19 @@
+{
+ "file": "final/story_1080p.mp4",
+ "resolution": "1920x1080",
+ "fps": 30,
+ "codec": "H.264 High, yuv420p, bt709, CRF 15, preset slow, +faststart",
+ "audio": "AAC LC 48 kHz stereo 256 kb/s",
+ "duration_s": 2624.867,
+ "video_s": 2624.867,
+ "audio_s": 2624.86,
+ "av_diff_ms": 6.7,
+ "frames": 78746,
+ "size_gb": 4.88,
+ "render_time": {
+  "captions_min": 20,
+  "picture_h": 2.9,
+  "encode_captioned_h": 1.95
+ },
+ "nocaptions": "final/story_1080p_nocaptions.mp4 encoding (same settings), done about 1 h after this report"
+}
