@@ -13,7 +13,7 @@ Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Run
 | Production lock | **approved** (2026-12-18): ElevenLabs, male narrator, prototype first, −15 LUFS |
 | Film | **approved** (2026-12-18): hand-drawn SVG, 103 shots, 12:21.7, 1080p24 |
 | Stage 10 render check | **passed** (2026-12-18): stories/002/render-check.md |
-| Stage 11 publish pack | not started |
+| Stage 11 publish pack | **prepared** (2026-12-18), awaiting owner approval: studio/videos/002-ochena-taka/upload.md |
 
 ## Approved decisions
 - Stage-gated workflow with this skill.
@@ -53,4 +53,4 @@ None (no analytics supplied).
 Story 002 script v2 (approved, locked): 1,760 Bengali words ≈ 14.1 min at 125 wpm (estimate). 11 scenes, with a flash-forward cold open. Audit PASS (average 8.33; Bengali quality 7, originality 7). v1 (8.0) was revised on the user's editor notes. Files: stories/002/script.txt (voice copy), script-master.md (scenes, pronunciation, dialect, facts), audit.md.
 
 ## Exact next action
-Film approved and the Stage 10 check passed (stories/002/render-check.md). The master `studio/videos/002-ochena-taka/video.mp4` (416 MB) and the −15 LUFS mix are local only; the owner has the 78 MB review copy. Next: Stage 11 publish pack (final chapters from the real timings, T1 thumbnail drawn with the film kit, description, tags, current YouTube altered/synthetic-content check), after the owner's go-ahead.
+The publish pack is ready (studio/videos/002-ochena-taka/upload.md, thumbnail_T1.jpg, thumbnail_T2.jpg). Next: the owner approves the pack and uploads (Claude doesn't upload), then the archive line goes into studio/archive.txt. Stage 12 starts when the 7-day and 28-day YouTube Studio figures arrive. The master video.mp4 is local only.
