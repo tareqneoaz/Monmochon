@@ -105,6 +105,18 @@ class RendererTests(unittest.TestCase):
         self.assertGreater(max(values), 3)
         self.assertIn(0.0, values)
 
+    def test_layout_bands_never_overlap(self):
+        for w, h in ((1920, 1080), (1080, 1920)):
+            lay = render.screen_layout(w, h, "Hind Siliguri", True, "hook" if h > w else None)
+            self.assertLess(lay["safe_top"], lay["band_top"])
+            self.assertLess(lay["band_top"], lay["cap_bottom"])
+
+    def test_captions_pause_under_a_bubble(self):
+        lay = render.screen_layout(1920, 1080, "Hind Siliguri", True, None)
+        lines = [(0.0, 4.0, "এক দুই তিন চার পাঁচ ছয় সাত")]
+        self.assertTrue(render.caption_events(lines, 0, 4, 1920, 1080, lay, []))
+        self.assertFalse(render.caption_events(lines, 0, 4, 1920, 1080, lay, [(0.0, 4.0)]))
+
     def test_split_layout(self):
         sh = {"split": {"with": {}}}
         self.assertEqual(render.split_boxes(sh, 1920, 1080)[1], (960, 0, 960, 1080))

@@ -80,6 +80,9 @@ The sample stereo YouTube delivery starting point is approximately -16 to -14 LU
 
 ## Version history
 
+### 2.3.1
+One screen layout for long-form and Shorts: burned-in captions in both (same style), hook band, caption band and bubbles/cards placed so they never overlap; captions pause under a speech bubble. New `render.py --test FIRST LAST` for a quick full-quality landscape test clip.
+
 ### 2.3.0
 Renderer: clean dark outlines on characters and props (fast record-and-stamp method), pop-in Bangla speech bubbles and text cards burned in per shot, simple mouth movement for spoken dialogue, and split screen. All are optional per video and validated by `render.py --check`.
 

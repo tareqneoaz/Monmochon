@@ -14,5 +14,6 @@
  "per_video_credit_cap": 30000,
  "font": "Hind Siliguri",
  "fps": 24,
- "target_minutes": [25, 35]
+ "target_minutes": [25, 35],
+ "captions": true
 }

@@ -4,6 +4,7 @@
   python render.py <video folder> --preview            contact sheet, one picture per shot
   python render.py <video folder> --thumbnails         thumbnail_A/B/C.png (1280x720)
   python render.py <video folder> --draft              quick low-resolution video
+  python render.py <video folder> --test 1 9           full-quality landscape test clip of sentences 1-9
   python render.py <video folder>                      final 1920x1080 video.mp4
   python render.py <video folder> --short 1 9          vertical Short from sentences 1-9, captions burned in
                                   [--hook "words"]     headline at the top of the Short
@@ -648,10 +649,46 @@ def screen_head(sh, people, who, t, prog, ow, oh):
     return None
 
 
-def text_events(sh, people, a, b, part_start, ow, oh, font):
+def screen_layout(ow, oh, font, captions, hook):
+    """One layout for long-form and Shorts: hook band at the top, caption band at the bottom,
+    speech bubbles and text cards in between, so nothing ever overlaps."""
+    vertical = ow < oh
+    cap_z = type_size(font, round(oh * (0.0415 if vertical else 0.053)))
+    cap_bottom = oh * (0.75 if vertical else 0.93)          # a Short keeps clear of the app's buttons
+    band_top = cap_bottom - 2 * cap_z * 1.2 if captions else oh - 14
+    hook_z = type_size(font, round(oh * 0.046))
+    safe_top = (oh * 0.06 + hook_z * 1.3) if hook else 14
+    return {"cap_z": cap_z, "cap_bottom": cap_bottom, "band_top": band_top, "safe_top": safe_top,
+            "hook_z": hook_z, "gap": oh * 0.02}
+
+
+def caption_events(lines, part_start, part_end, ow, oh, lay, hide):
+    """Burned-in narration captions, a few words at a time, the same look in every format.
+    `lines` are (start, end, text) sentences; `hide` are spans where a speech bubble shows the words."""
+    events, z = [], lay["cap_z"]
+    tags = (f"{{\\an2\\pos({ow / 2:.0f},{lay['cap_bottom']:.0f})\\fs{z}\\bord{max(2, round(z / 11))}"
+            f"\\shad{max(1, round(z / 40))}\\1c&H00FFFFFF&\\3c&H00140E0A&\\q0}}")
+    for start, end, text in lines:
+        words, phrases = text.split(), []
+        for word in words:
+            if phrases and len(phrases[-1].split()) < 5 and len(phrases[-1]) + len(word) < 30:
+                phrases[-1] += " " + word
+            else:
+                phrases.append(word)
+        total, t = sum(len(x) for x in phrases) or 1, start
+        for phrase in phrases:
+            u = t + (end - start) * len(phrase) / total
+            a, b = max(t, part_start), min(u, part_end)
+            if b - a > 0.04 and not any(x < b and a < y for x, y in hide):
+                events.append(f"Dialogue: 4,{ass_time(a - part_start)},{ass_time(b - part_start)},S,{tags}{phrase}\n")
+            t = u
+    return events
+
+
+def text_events(sh, people, a, b, part_start, ow, oh, font, lay):
     """ASS events for the shot's texts, timed from the start of this rendered part."""
     events, size = [], max(10, round(ow * 0.058 if ow < oh else oh * 0.052))
-    safe_top = oh * 0.15 if ow < oh else 14          # a vertical Short keeps its hook headline clear
+    safe_top = lay["safe_top"]
     for tx in sh.get("texts", []):
         t0, t1 = tx["_t"] - part_start, tx["_end"] - part_start
         if t1 <= 0:
@@ -680,7 +717,7 @@ def text_events(sh, people, a, b, part_start, ow, oh, font):
                 hx, hy, hair, chin, (bx, by, bw, bh) = head
                 w = min(width, bw * 0.92)
                 x = min(max(hx, bx + w / 2 + 12), bx + bw - w / 2 - 12)
-                floor = by + bh - height - 14 - (oh * 0.25 if ow < oh else 0)    # clear of Short captions
+                floor = min(by + bh - 14, lay["band_top"] - lay["gap"]) - height   # clear of the captions
                 gap = oh * 0.04
                 y = min(max(hy - gap - height, by + 14, safe_top), floor)
                 if y + height + gap * 0.7 > hair and chin + gap <= floor:
@@ -707,8 +744,9 @@ def text_events(sh, people, a, b, part_start, ow, oh, font):
             events.append(f"Dialogue: 3,{ass_time(max(0, t0))},{ass_time(t1)},S,{{\\an5\\pos({x:.0f},{y + height / 2:.0f}){org}"
                           f"\\q2\\bord0\\shad0\\1c&H00241A1C&\\fs{z}{pop}{fade}}}{text}\n")
         else:                                      # card: a dark rounded label, for time, place or a key word
-            top = max(oh * 0.10, safe_top)
-            ys = {"top": top, "center": oh * 0.45, "bottom": oh * 0.70, "left": top, "right": top}
+            top = max(oh * 0.08, safe_top)
+            low = lay["band_top"] - lay["gap"] - height                       # just above the captions
+            ys = {"top": top, "center": min(oh * 0.45, low), "bottom": low, "left": top, "right": top}
             xs = {"left": ow * 0.06 + width / 2, "right": ow * 0.94 - width / 2}
             x, y = xs.get(where, ow / 2), ys[where]
             r = min(18, height / 2)
@@ -729,9 +767,16 @@ def render_part(job):
     sh, prev, cast, hero, a, b, frames, p, out = job
     people = {k: kit.Person(v, seed=i + 1) for i, (k, v) in enumerate(cast.items())}
     w, h, fps = p["w"], p["h"], p["fps"]
-    overlay = []
-    if sh.get("texts"):
-        overlay = text_events(sh, people, a, b, p["start"] + frames[0] / fps, w, h, p["font"])
+    part_start, part_end = p["start"] + frames[0] / fps, p["start"] + frames[1] / fps
+    lay = screen_layout(w, h, p["font"], p["captions"], p["hook"])
+    overlay = text_events(sh, people, a, b, part_start, w, h, p["font"], lay) if sh.get("texts") else []
+    if p["captions"]:
+        hide = [(tx["_t"], tx["_end"]) for tx in sh.get("texts", []) if tx.get("style", "bubble") == "bubble"]
+        overlay += caption_events(p["lines"], part_start, part_end, w, h, lay, hide)
+    if p["hook"]:
+        overlay.append(f"Dialogue: 5,{ass_time(0)},{ass_time(part_end - part_start + 1)},S,"
+                       f"{{\\an8\\pos({w / 2:.0f},{h * 0.06:.0f})\\fs{lay['hook_z']}\\bord{max(2, lay['hook_z'] // 11)}"
+                       f"\\1c&H0066D1FF&\\3c&H00140E0A&}}{p['hook']}\n")
     if overlay:
         ass = out.with_suffix(".ass")
         ass_file(ass, w, h, p["font"], overlay, 60)
@@ -781,7 +826,7 @@ def code_version():
 
 
 def video(folder, data, people, spans, timings, out, w, h, fps, vertical=False, start=0.0, end=None, workers=None,
-          font="Hind Siliguri"):
+          font="Hind Siliguri", captions=False, hook=None):
     audio = folder / "final_audio.wav"
     if not audio.exists():
         audio = folder / "voice.wav"
@@ -812,8 +857,12 @@ def video(folder, data, people, spans, timings, out, w, h, fps, vertical=False, 
     for n, f0, f1 in ranges:
         a, b = spans[n]
         prev = shots[n - 1] if n and shots[n].get("transition") == "dissolve" else None
+        t0, t1 = start + f0 / fps, start + f1 / fps
+        lines = [(x["start"], x["end"], x["text"]) for x in timings["sentences"]
+                 if x["end"] > t0 and x["start"] < t1] if captions else []
         p = {"w": w, "h": h, "fps": fps, "vertical": vertical, "start": start, "total": total,
-             "fade_out": end == total and n == len(shots) - 1, "font": font}
+             "fade_out": end == total and n == len(shots) - 1, "font": font, "captions": captions,
+             "hook": hook, "lines": lines}
         name = sha(version, json.dumps([shots[n], prev, cast, hero, a, b, f0, f1, p], sort_keys=True)) + ".mp4"
         parts.append(cache / name)
         if not (cache / name).exists():
@@ -846,25 +895,6 @@ def video(folder, data, people, spans, timings, out, w, h, fps, vertical=False, 
     print(f"wrote {out}  ({end-start:.1f}s, {w}x{h}, {fps} fps, took {time.time()-began:.0f}s)")
 
 
-def caption_events(sent, first, last, start):
-    """Short on-screen phrases (at most about five words), timed by their length."""
-    events = []
-    for i in range(first, last + 1):
-        words, phrases = sent[i]["text"].split(), []
-        for word in words:
-            if phrases and len(phrases[-1].split()) < 5 and len(phrases[-1]) + len(word) < 30:
-                phrases[-1] += " " + word
-            else:
-                phrases.append(word)
-        a, span = sent[i]["start"] - start, sent[i]["end"] - sent[i]["start"]
-        total = sum(len(p) for p in phrases) or 1
-        for phrase in phrases:
-            b = a + span * len(phrase) / total
-            events.append(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},S,{phrase}\n")
-            a = b
-    return events
-
-
 def short(folder, data, people, spans, timings, font, first, last, hook=None, workers=None):
     sent = {s["i"]: s for s in timings["sentences"]}
     if first not in sent or last not in sent or last < first:
@@ -872,21 +902,18 @@ def short(folder, data, people, spans, timings, font, first, last, hook=None, wo
     start, end = sent[first]["start"], sent[last]["end"] + 0.4
     if end - start > 180:
         die("a Short must be 3 minutes or less")
-    out = folder / f"short_{first}_{last}.mp4"
-    raw = folder / f"raw_{first}_{last}.mp4"
-    video(folder, data, people, spans, timings, raw, 1080, 1920, 24, True, start, end, workers, font)
-    events = caption_events(sent, first, last, start)
-    if hook:
-        events.append(f"Dialogue: 1,{ass_time(0)},{ass_time(end-start)},S,"
-                      f"{{\\an8\\pos(540,190)\\fs{type_size(font, 88)}\\c&H0066D1FF}}{hook}\n")
-    ass_file(folder / "short.ass", 1080, 1920, font, events, 80, 1920 // 4)
-    copy_fonts(folder / "render_cache")
-    run(["ffmpeg", "-y", "-i", raw.name, "-vf", "ass=short.ass:fontsdir=render_cache/fonts", "-c:v", "libx264", "-preset", "veryfast",
-         "-crf", "19", "-c:a", "copy", out.name], cwd=folder)
-    raw.unlink()
-    shutil.rmtree(folder / "render_cache" / raw.stem, ignore_errors=True)
-    (folder / "short.ass").unlink()
-    print("wrote", out)
+    video(folder, data, people, spans, timings, folder / f"short_{first}_{last}.mp4", 1080, 1920, 24, True,
+          start, end, workers, font, captions=True, hook=hook)
+
+
+def test_clip(folder, data, people, spans, timings, cfg, first, last, workers=None):
+    """A full-quality landscape clip of a few sentences, to check the look without a full render."""
+    sent = {s["i"]: s for s in timings["sentences"]}
+    if first not in sent or last not in sent or last < first:
+        die("sentence numbers out of range")
+    video(folder, data, people, spans, timings, folder / f"test_{first}_{last}.mp4", 1920, 1080, cfg["fps"],
+          False, sent[first]["start"], sent[last]["end"] + 0.4, workers, cfg["font"],
+          captions=cfg.get("captions", True))
 
 
 def main():
@@ -895,6 +922,8 @@ def main():
     for flag in ("--check", "--preview", "--thumbnails", "--draft"):
         ap.add_argument(flag, action="store_true")
     ap.add_argument("--short", nargs=2, type=int, metavar=("FIRST", "LAST"))
+    ap.add_argument("--test", nargs=2, type=int, metavar=("FIRST", "LAST"),
+                    help="full-quality landscape test clip of these sentences")
     ap.add_argument("--hook", help="a few Bangla words shown at the top of a Short")
     ap.add_argument("--workers", type=int, help="processors to use (default: all but one)")
     args = ap.parse_args()
@@ -929,12 +958,14 @@ def main():
     check_current(folder, timings)
     if args.short:
         short(folder, data, people, spans, timings, cfg["font"], *args.short, args.hook, args.workers)
+    elif args.test:
+        test_clip(folder, data, people, spans, timings, cfg, *args.test, args.workers)
     elif args.draft:
         video(folder, data, people, spans, timings, folder / "draft.mp4", 640, 360, 12, workers=args.workers,
-              font=cfg["font"])
+              font=cfg["font"], captions=cfg.get("captions", True))
     else:
         video(folder, data, people, spans, timings, folder / "video.mp4", 1920, 1080, cfg["fps"],
-              workers=args.workers, font=cfg["font"])
+              workers=args.workers, font=cfg["font"], captions=cfg.get("captions", True))
 
 
 if __name__ == "__main__":

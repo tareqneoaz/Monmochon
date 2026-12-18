@@ -121,7 +121,9 @@ These are borrowed as general techniques from clean 2D story Shorts the channel 
 - `style`: `bubble` (default; a light rounded bubble with a tail above the speaker `by`, who must be in the shot) or `card` (a dark label with an amber edge, for a time jump, a place, or one key word). `where` for cards: top, center, bottom, left, right.
 - Timing: `on` (sentence it appears with) or `at` (seconds into the shot), optional `delay`; it stays until the end of sentence `until` (default: the `on` sentence) or for `for` seconds, never past the end of the shot. Each pops in with a short scale bounce and fades out.
 - Keep text short (the checker refuses more than about 70 characters): a quoted line the narrator speaks, or a label. Bubble words must match what is heard, and never add information the narration does not give. Use them for the key lines of dialogue and turning points, not on every shot: narration stays the main voice.
-- Text is burned in during the video render. It is **not** drawn on the `--preview` sheet; check it with `--draft`.
+- Text is burned in during the video render. It is **not** drawn on the `--preview` sheet; check it with `--test` or `--draft`.
+
+**Captions and screen layout (same in long-form and Shorts).** Narration captions are burned in a few words at a time, in the same font, white with a dark edge, in both formats (`"captions": false` in the workspace `config.json` turns them off for long-form; Shorts always have them). Every frame is laid out in fixed bands so nothing overlaps: the Short's hook at the top, captions in a band at the bottom (higher in a Short, clear of the app's buttons), and bubbles and cards in between: a `bottom` card sits just above the captions, and a bubble never drops into the caption band. While a speech bubble shows a line, captions pause, so the same words are not on screen twice. `captions.srt` is still written for YouTube's own subtitle track.
 
 **Talking.** A speaker with a speech bubble moves their mouth for as long as the bubble shows (`"talk": false` in the text turns that off, for a remembered or unspoken line). For dialogue without a bubble, list the sentences on the actor: `"talk": [14, 15]`. Only use it where the character really speaks: narration over a person does not move their mouth.
 
@@ -149,14 +151,14 @@ Landscape video sits the two side by side, a vertical Short stacks them (`"dir":
 
 1. `render.py <video folder> --check` validates the shot list against `timings.json` and prints pacing notes.
 2. `--preview` writes (pictures only, no texts) `preview_01.png`, `preview_02.png` and so on (a shot with movement shows a before and an after picture). **Look at every page** and fix what reads wrong: wrong face, people overlapping, a hidden prop, a floating person, a palette that contradicts the beat. Then show it to the user and stop for approval: this is the visual lock for the episode.
-3. `--draft` (640×360, 12 fps) if movement needs checking, then no flag for `video.mp4` (1920×1080, `fps` from config, default 24). A full episode can take an hour or more, longer than a normal command may run: **start it in the background** and check on it. If it stops, run it again; finished shots are kept in `render_cache/`, and after a correction only changed shots are rendered again. `--workers N` limits processor use.
+3. For testing, render only a few sentences: `--test FIRST LAST` makes a full-quality landscape clip (`test_FIRST_LAST.mp4`) and `--short FIRST LAST` the vertical version, each in under a minute for a short stretch. Never render a whole episode just to check a look. `--draft` (640×360, 12 fps) checks the movement of the whole episode quickly, then no flag for `video.mp4` (1920×1080, `fps` from config, default 24). A full episode can take an hour or more, longer than a normal command may run: **start it in the background** and check on it. If it stops, run it again; finished shots are kept in `render_cache/`, and after a correction only changed shots are rendered again. `--workers N` limits processor use.
 4. Do not report it done until the file exists. Then run the CHECK passes from `production-and-render-check.md`; at minimum extract frames from the opening, the reveal and the end (`ffmpeg -ss 5 -i video.mp4 -frames:v 1 check.png`), look at them, and confirm with ffprobe that resolution, frame rate, duration and the audio stream match the plan. Playback with sound is **not checked** until the user watches it.
 
 ### Thumbnails
 Write two or three entries in the `thumbnails` list (same vocabulary plus `"text": {"headline": "...", "side": "left"}`), each paired with a title direction from the packaging lock, then `render.py <video folder> --thumbnails` for `thumbnail_A.png`, `_B`, `_C` (1280×720). Look at each at phone size: face bright, conflict clear, Bengali words joined and readable. Text follows `packaging.md`: short, concrete, complementary to the title, never a promise the story does not keep.
 
 ### Shorts
-`render.py <video folder> --short FIRST LAST --hook "৩–৫টি শব্দ"` (sentence numbers) makes a vertical 1080×1920 clip from that stretch of the episode, with phrase-by-phrase Bangla captions burned in and the hook at the top. The stretch must work on its own and preserve the story's truth (section 13 of SKILL.md). A standalone Short with its own script needs its own video folder and voice. Look at a frame before handing it over.
+`render.py <video folder> --short FIRST LAST --hook "৩–৫টি শব্দ"` (sentence numbers) makes a vertical 1080×1920 clip from that stretch of the episode, with the same captions, bubbles and cards as the long-form video and the hook at the top. The stretch must work on its own and preserve the story's truth (section 13 of SKILL.md). A standalone Short with its own script needs its own video folder and voice. Look at a frame before handing it over.
 
 ## 7. Extending the kit
 
@@ -165,6 +167,6 @@ If a story needs a place, prop or pose that is missing, add one small drawing fu
 ## 8. Files in a video folder
 
 ```
-shots.json  preview_NN.png  draft.mp4  render_cache/  video.mp4
+shots.json  preview_NN.png  test_FIRST_LAST.mp4  draft.mp4  render_cache/  video.mp4
 thumbnail_A.png  thumbnail_B.png  thumbnail_C.png  short_FIRST_LAST.mp4
 ```
