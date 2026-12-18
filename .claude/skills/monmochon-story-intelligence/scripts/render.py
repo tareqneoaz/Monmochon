@@ -782,7 +782,7 @@ def text_events(sh, people, a, b, part_start, ow, oh, font, lay):
             events.append(f"Dialogue: 2,{ass_time(max(0, t0))},{ass_time(t1)},S,{{\\an7\\pos({x:.0f},{y:.0f}){org}"
                           f"\\bord{max(1, round(oh * 0.0045))}\\shad0\\1c&H00F2F6F8&\\3c&H00181014&{pop}{fade}\\p1}}{shape}\n")
             events.append(f"Dialogue: 3,{ass_time(max(0, t0))},{ass_time(t1)},S,{{\\an5\\pos({x:.0f},{y + height / 2:.0f}){org}"
-                          f"\\q2\\bord0\\shad0\\1c&H00241A1C&\\fs{z}{pop}{fade}}}{text}\n")
+                          f"\\q2\\bord{max(2, round(z / 11))}\\shad0\\1c&H00FFFFFF&\\3c&H00140E0A&\\fs{z}{pop}{fade}}}{text}\n")
         else:                                      # card: a dark rounded label, for time, place or a key word
             top = max(oh * 0.08, safe_top)
             low = lay["band_top"] - lay["gap"] - height                       # just above the captions
