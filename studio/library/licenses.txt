@@ -1,0 +1,16 @@
+002-ochena-taka/ambience/village_night.mp3 | ElevenLabs, generated on a paid plan | 2026-12-18 | rural Bangladeshi homestead at night, steady crickets, very distant dog once far away, faint hum of a single bare bulb, still air, steady bed with no sudden events
+002-ochena-taka/ambience/village_day.mp3 | ElevenLabs, generated on a paid plan | 2026-12-18 | rural Bangladeshi homestead courtyard in daytime, sparse birds, distant hand tube-well pumped far away, faint breeze in banana leaves, steady bed with no sudden events
+002-ochena-taka/ambience/bus_stand.mp3 | ElevenLabs, generated on a paid plan | 2026-12-18 | small upazila town bus stand in Bangladesh, idling engines, distant bus horns, murmur of people, rickshaw bells far off, steady bed with no sudden events
+002-ochena-taka/effects/phone_buzz.mp3 | ElevenLabs, generated on a paid plan | 2026-12-18 | a basic mobile phone vibrating twice on a wooden sewing-machine table, close, dry, small room, no ringtone
+002-ochena-taka/effects/bus_horn_phone.mp3 | ElevenLabs, generated on a paid plan | 2026-12-18 | a bus horn and engine heard faintly through a phone earpiece, thin, band-limited
+002-ochena-taka/effects/paan_lid.mp3 | ElevenLabs, generated on a paid plan | 2026-12-18 | small brass paan box lid opened, close, single soft metallic click, quiet room
+002-ochena-taka/effects/jati_click.mp3 | ElevenLabs, generated on a paid plan | 2026-12-18 | betel nut being cut with a hand-held iron nut cutter, slow regular clicks, close, quiet veranda
+002-ochena-taka/effects/asr_azan.mp3 | ElevenLabs, generated on a paid plan | 2026-12-18 | an azan heard very far away across a small town in the afternoon, faint and partial, mostly carried by the wind
+002-ochena-taka/effects/trunk_hinge.mp3 | ElevenLabs, generated on a paid plan | 2026-12-18 | old tin trunk lid opened slowly at night, dry metal hinge creak, close
+002-ochena-taka/effects/tasbih.mp3 | ElevenLabs, generated on a paid plan | 2026-12-18 | wooden prayer beads moving steadily through fingers, heard from the next room through a thin wall, soft, regular
+002-ochena-taka/effects/torch_drop.mp3 | ElevenLabs, generated on a paid plan | 2026-12-18 | a small plastic torch dropped on packed earth at night, one dull knock, a slight roll
+002-ochena-taka/effects/door_bolt.mp3 | ElevenLabs, generated on a paid plan | 2026-12-18 | an old wooden door shut and a heavy iron bolt slid closed, inside a village house, night
+002-ochena-taka/effects/sewing_machine.mp3 | ElevenLabs, generated on a paid plan | 2026-12-18 | hand-operated sewing machine running steadily at night, close, small room
+002-ochena-taka/effects/steps_down.mp3 | ElevenLabs, generated on a paid plan | 2026-12-18 | slow bare feet of an old woman coming down two earthen veranda steps into a courtyard, close, quiet daytime
+002-ochena-taka/effects/phone_ring.mp3 | ElevenLabs, generated on a paid plan | 2026-12-18 | a basic mobile phone ringing with a plain default ringtone in a quiet village room at night, close
+002-ochena-taka/music/score.mp3 | ElevenLabs, generated on a paid plan | 2026-12-18 | a phone that buzzes on the fifth of every month on a sewing table, prayer beads that stop and start, a tin gate at night; a lone esraj over a low tanpura drone

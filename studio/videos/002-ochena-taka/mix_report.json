@@ -1,0 +1,247 @@
+{
+ "duration": 738.66,
+ "voice_duration": 738.66,
+ "lufs": -21.1,
+ "true_peak_db": -1.5,
+ "cues": [
+  {
+   "kind": "ambience",
+   "name": "village_night",
+   "start": 0.0,
+   "end": 24.24,
+   "under_voice_db": 24
+  },
+  {
+   "kind": "ambience",
+   "name": "village_day",
+   "start": 24.27,
+   "end": 206.11,
+   "under_voice_db": 24
+  },
+  {
+   "kind": "ambience",
+   "name": "bus_stand",
+   "start": 206.19,
+   "end": 261.82,
+   "under_voice_db": 24
+  },
+  {
+   "kind": "ambience",
+   "name": "bus_stand",
+   "start": 278.34,
+   "end": 295.66,
+   "under_voice_db": 24
+  },
+  {
+   "kind": "ambience",
+   "name": "village_night",
+   "start": 295.74,
+   "end": 480.84,
+   "under_voice_db": 24
+  },
+  {
+   "kind": "ambience",
+   "name": "village_day",
+   "start": 480.92,
+   "end": 546.44,
+   "under_voice_db": 24
+  },
+  {
+   "kind": "ambience",
+   "name": "village_night",
+   "start": 546.52,
+   "end": 636.63,
+   "under_voice_db": 24
+  },
+  {
+   "kind": "ambience",
+   "name": "village_day",
+   "start": 636.71,
+   "end": 685.27,
+   "under_voice_db": 24
+  },
+  {
+   "kind": "ambience",
+   "name": "village_night",
+   "start": 721.7,
+   "end": 737.94,
+   "under_voice_db": 24
+  },
+  {
+   "kind": "ambience",
+   "name": "village_day",
+   "start": 689.59,
+   "end": 721.62,
+   "under_voice_db": 24
+  },
+  {
+   "kind": "effects",
+   "name": "phone_buzz",
+   "start": 11.76,
+   "end": 13.76,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "phone_buzz",
+   "start": 24.27,
+   "end": 27.27,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "bus_horn_phone",
+   "start": 63.84,
+   "end": 65.84,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "phone_buzz",
+   "start": 95.4,
+   "end": 98.4,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "paan_lid",
+   "start": 112.68,
+   "end": 114.18,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "jati_click",
+   "start": 166.27,
+   "end": 170.27,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "asr_azan",
+   "start": 248.94,
+   "end": 254.94,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "phone_buzz",
+   "start": 295.74,
+   "end": 298.74,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "trunk_hinge",
+   "start": 316.3,
+   "end": 318.8,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "tasbih",
+   "start": 411.13,
+   "end": 415.13,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "tasbih",
+   "start": 426.73,
+   "end": 429.73,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "torch_drop",
+   "start": 587.16,
+   "end": 588.66,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "door_bolt",
+   "start": 616.95,
+   "end": 618.95,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "sewing_machine",
+   "start": 623.67,
+   "end": 628.67,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "steps_down",
+   "start": 666.07,
+   "end": 668.57,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "paan_lid",
+   "start": 714.58,
+   "end": 717.58,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "paan_lid",
+   "start": 716.78,
+   "end": 719.78,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "phone_ring",
+   "start": 730.02,
+   "end": 733.02,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "music",
+   "name": "cold_open",
+   "start": 11.8,
+   "end": 24.24,
+   "under_voice_db": 18
+  },
+  {
+   "kind": "music",
+   "name": "first_doubt",
+   "start": 112.68,
+   "end": 129.63,
+   "under_voice_db": 18
+  },
+  {
+   "kind": "music",
+   "name": "closing_in",
+   "start": 314.02,
+   "end": 372.93,
+   "under_voice_db": 18
+  },
+  {
+   "kind": "music",
+   "name": "resolve",
+   "start": 514.28,
+   "end": 541.48,
+   "under_voice_db": 18
+  },
+  {
+   "kind": "music",
+   "name": "gate",
+   "start": 578.93,
+   "end": 616.87,
+   "under_voice_db": 18
+  },
+  {
+   "kind": "music",
+   "name": "last_call",
+   "start": 730.02,
+   "end": 737.94,
+   "under_voice_db": 18
+  }
+ ],
+ "missing": []
+}
