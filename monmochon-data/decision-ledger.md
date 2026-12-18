@@ -19,7 +19,7 @@ Record only decisions the user approved (or an auto-run committed). Never change
 | 2026-12-18 | ElevenLabs connection | Key saved as a network secret on the personal "Monmochon" cloud environment; Creator plan, 105,214 credits left, no overage | approved | user: "ক্লাউডে যোগ করো" |
 | 2026-12-18 | Voice audition | Sabbir only (Bengali-verified male, eleven_v4) | approved | 350 credits spent; balance ≈ 104,864 |
 | 2026-12-18 | Narrator voice | Sabbir (ElevenLabs 7PQ3ZU3VrV7ztRHM5ME7) set in studio/config.json | approved | user: "Sabbir রাখো" |
-| 2026-12-18 | Full narration | Sabbir + 7 delivery tags (tags.json); 4,378 credits actual (dry-run upper estimate 10,441); 12:19, 143 wpm | approved | user: "Add tags then generate"; awaiting listening check |
+| 2026-12-18 | Full narration | Sabbir + 7 delivery tags (tags.json); 4,378 credits actual (dry-run upper estimate 10,441); 12:19, 143 wpm | approved | user: "Add tags then generate"; listened and approved: "Narration approved" |
 
 ## Change log
 - 2026-12-18: ledger created at Stage 0.
@@ -36,3 +36,4 @@ Record only decisions the user approved (or an auto-run committed). Never change
 - 2026-12-18: ElevenLabs connected; Sabbir audition generated (350 credits). Awaiting the user's listening verdict.
 - 2026-12-18: Sabbir chosen. Full narration dry run: up to 10,379 credits (account shows 105,060 left). Awaiting approval.
 - 2026-12-18: Narration generated (12:19). CLAUDE.md added with standing rules.
+- 2026-12-18: Narration approved by the user (12:19). Timings in timings.json are now the master timeline.
