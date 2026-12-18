@@ -22,7 +22,7 @@ Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Run
 
 ## Pending decisions
 - ElevenLabs voice audition cost (quoted after setup) needs the user's yes.
-- Video pipeline: chosen after the visual prototype.
+- Video pipeline: hand-drawn SVG scenes (D3 locked 2026-12-18), shot list in stories/002/shot-list.md.
 - Native-speaker read of the dialect lines before voicing (recommended).
 - bKash SMS format: no longer needed (the script finds the shop via the call-back).
 - Monmochon channel handle (baseline; optional vidIQ connection).
@@ -50,4 +50,4 @@ None (no analytics supplied).
 Story 002 script v2 (approved, locked): 1,760 Bengali words ≈ 14.1 min at 125 wpm (estimate). 11 scenes, with a flash-forward cold open. Audit PASS (average 8.33; Bengali quality 7, originality 7). v1 (8.0) was revised on the user's editor notes. Files: stories/002/script.txt (voice copy), script-master.md (scenes, pronunciation, dialect, facts), audit.md.
 
 ## Exact next action
-Audio done: narration (Sabbir) + sounds + score, mixed to −15.0 LUFS (studio/videos/002-ochena-taka/final_audio_-15LUFS.wav, git-ignored; MP3 copy sent to the user). Visual prototype v2 made to the owner's style brief (prototype/: 15 s gate scene, custom SVG renderer, captions + bubble in Hind Siliguri, sent to the user). Next: the user reviews the look and chooses the video pipeline (D3): custom SVG scenes vs the engine render.py kit.
+Audio done: narration (Sabbir) + sounds + score, mixed to −15.0 LUFS (studio/videos/002-ochena-taka/final_audio_-15LUFS.wav, git-ignored; MP3 copy sent to the user). Visual prototype v2 made to the owner's style brief (prototype/: 15 s gate scene, custom SVG renderer, captions + bubble in Hind Siliguri, sent to the user). Look approved; D3 = hand-drawn SVG scenes. Next: shot-list approval (stories/002/shot-list.md, 103 shots), then rigs, sets, preview sheet.
