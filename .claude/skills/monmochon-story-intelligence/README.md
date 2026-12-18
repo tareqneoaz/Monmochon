@@ -1,0 +1,89 @@
+# Monmochon Story Intelligence v2.1.3
+
+An editorial, audience-intelligence, Bengali storytelling and production system for the Monmochon | মনমোচন YouTube channel. This release preserves the v2.0.0 editorial foundation and adds a dedicated Audio Engineering & Sound Design Engine.
+
+## What's included
+
+- Research integrity, Bengali audience methodology, competitor analysis and evidence confidence labels.
+- **vidIQ-first YouTube intelligence:** use connected vidIQ for topic/keyword discovery and metadata optimization, with automatic native-research and metadata fallback when vidIQ access or credits are unavailable.
+- Five editorial pillars, topic scoring and originality firewall.
+- Dramatic story architecture, retention/payoff mapping and Bengali-language quality controls.
+- Editorial approval gates G1/G2/G3, packaging lock and production lock, plus auto-run decision logging.
+- Script audit, title/thumbnail packaging, Shorts and publishing preparation.
+- **Locked visual identity:** Mature Cinematic 2D Vector Story Animation, with reusable adult character designs, expressive faces, atmospheric backgrounds, muted cinematic palette and restrained purposeful motion. Includes a visual bible and a Claude Code-friendly Remotion/React/TypeScript/SVG/FFmpeg implementation path.
+- Scene planning, visual continuity, asset/licence tracking and render inspection.
+- **Audio engineering:** recording/source assessment, voice direction, dialogue editing, noise control, EQ, de-essing, compression, music ducking/automation, foley/ambience, loudness and true-peak management, mastering, export and listening QA.
+- Analytics learning, archive continuity, portable project handoff and helper scripts.
+
+## Directory structure
+
+```
+monmochon-story-intelligence/
+├── SKILL.md
+├── README.md
+├── references/
+│   ├── visual-style-and-animation-system.md
+│   ├── audio-engineering-and-sound-design.md
+│   ├── production-and-render-check.md
+│   ├── workflow.md
+│   ├── research-methodology.md
+│   ├── topic-scoring.md
+│   ├── story-architecture.md
+│   ├── archive-and-originality.md
+│   ├── retention-and-pacing.md
+│   ├── emotional-design-and-sensitivity.md
+│   ├── bengali-language-quality.md
+│   ├── packaging.md
+│   ├── analytics-and-learning.md
+│   ├── qa-checklist.md
+│   └── examples.md
+├── assets/
+└── scripts/
+```
+
+## Core workflow
+
+Context → Research → Topic discovery → Winner (G1) → Develop → Story architecture (G2) → Script → Audit (G3) → Packaging lock → Production lock → Production → Render/audio QA → Publish → Review → Learn → Next story.
+
+The skill can run a requested single stage or an end-to-end auto-run. In auto-run, decisions are logged as automatic decisions, not falsely represented as user approvals.
+
+## Audio engineering workflow
+
+The new audio reference separates:
+1. source assessment and recording;
+2. voice performance and pronunciation;
+3. dialogue editing and noise cleanup;
+4. EQ, de-essing, compression and automation;
+5. scene-by-scene music, ambience, foley and SFX design;
+6. narration-first mix and loudness management;
+7. mastering, export and actual-file QA.
+
+The sample stereo YouTube delivery starting point is approximately -16 to -14 LUFS integrated and no higher than -1 dBTP true peak. These are configurable working targets, not official YouTube requirements. The skill requires measurement and listening where tools are available and marks unavailable checks as NOT CHECKED.
+
+## Important limitations
+
+- Live research requires web access or user-supplied data. vidIQ features require the vidIQ connector to be connected and the relevant action to be available; when it is unavailable or credits are exhausted, the skill automatically falls back to native research and metadata generation. Native fallback does not reproduce paid vidIQ metrics.
+- Private YouTube Studio analytics require user exports or a genuinely connected service.
+- Archive checks are limited to the supplied archive and the capabilities of the index/fingerprint method.
+- The model's Bengali self-audit cannot replace a native Bengali speaker's review of idiom, dialect and cultural nuance.
+- Audio processing, listening, loudness measurement, video rendering and publishing depend on the tools and files actually available. The skill must not claim these actions were completed without evidence.
+- Numerical scoring and loudness values are configurable starting points, not guarantees of performance or platform acceptance.
+- Run the helper-script regression checks from the package root with `python scripts/test_skill.py`; these tests cover core calculations and selected input-validation cases, not every possible runtime environment.
+
+## Version history
+
+### 2.1.3
+Locked Monmochon to Mature Cinematic 2D Vector Story Animation, replacing earlier exploratory semi-realistic 2D/motion-comic guidance. Added a visual bible, reusable character/asset consistency rules, scene-data contract, motion language, exclusions, Claude Code + Remotion production architecture and staged prototype/approval workflow.
+
+### 2.1.2
+Added vidIQ-first topic/keyword research and metadata optimization, explicit metric/source labeling, and automatic native fallback when vidIQ is disconnected, unavailable or out of credits. No credit purchases or plan upgrades are authorized by default.
+
+
+### 2.1.1
+Aligned the detailed workflow stage map with the main end-to-end pipeline; unified audio/video QA status labels and evidence fields; expanded the versioned audio handoff manifest and conservative compressor starting guidance; removed false-positive archaic-register flags for ordinary Bengali words; added input validation to the topic scorer and archive indexer.
+
+### 2.1.0
+Added a dedicated Audio Engineering & Sound Design Engine; expanded production intake, dialogue processing, scene cue sheets, narration-first mixing, loudness/true-peak management, mastering/export, multi-device listening QA and audio-specific status reporting. Updated production and quality-control instructions while retaining the existing editorial and research system.
+
+### 2.0.0
+Expanded the original story-intelligence workflow into an end-to-end editorial and production system with approval gates, packaging and production locks, scene planning, asset/licence tracking, render inspection, Shorts, publishing preparation and portable continuation.
