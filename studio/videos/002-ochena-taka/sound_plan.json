@@ -1,0 +1,265 @@
+{
+ "identity": {
+  "idea": "a phone that buzzes on the fifth of every month on a sewing table, prayer beads that stop and start, a tin gate at night; a lone esraj over a low tanpura drone",
+  "palette": [
+   "solo esraj",
+   "low tanpura drone"
+  ],
+  "tempo": "very slow, 54 BPM",
+  "key": "E minor"
+ },
+ "motif": "phone_buzz",
+ "reveal": 146,
+ "ambience": [
+  {
+   "name": "village_night",
+   "prompt": "rural Bangladeshi homestead at night, steady crickets, very distant dog once far away, faint hum of a single bare bulb, still air, steady bed with no sudden events",
+   "from": 1,
+   "to": 5,
+   "seconds": 30,
+   "why": "the gate at night, the cold open"
+  },
+  {
+   "name": "village_day",
+   "prompt": "rural Bangladeshi homestead courtyard in daytime, sparse birds, distant hand tube-well pumped far away, faint breeze in banana leaves, steady bed with no sudden events",
+   "from": 6,
+   "to": 70,
+   "seconds": 30,
+   "why": "Rehana's home by day, the life she could lose"
+  },
+  {
+   "name": "bus_stand",
+   "prompt": "small upazila town bus stand in Bangladesh, idling engines, distant bus horns, murmur of people, rickshaw bells far off, steady bed with no sudden events",
+   "from": 71,
+   "to": 92,
+   "seconds": 30,
+   "why": "the town where a stranger blocks her"
+  },
+  {
+   "name": "bus_stand",
+   "from": 99,
+   "to": 106,
+   "why": "back to the bus stand after the thought"
+  },
+  {
+   "name": "village_night",
+   "from": 107,
+   "to": 188,
+   "why": "the night call, the phone, the confrontation"
+  },
+  {
+   "name": "village_day",
+   "from": 189,
+   "to": 213,
+   "why": "Thursday, the idle machine"
+  },
+  {
+   "name": "village_night",
+   "from": 214,
+   "to": 250,
+   "why": "the gate, then the night sewing"
+  },
+  {
+   "name": "village_day",
+   "from": 251,
+   "to": 275,
+   "why": "dawn, Friday courtyard, the next fifth"
+  },
+  {
+   "name": "village_night",
+   "from": 294,
+   "to": 300,
+   "why": "the last call"
+  },
+  {
+   "name": "village_day",
+   "from": 278,
+   "to": 293,
+   "why": "after the unanswered question"
+  }
+ ],
+ "effects": [
+  {
+   "name": "phone_buzz",
+   "prompt": "a basic mobile phone vibrating twice on a wooden sewing-machine table, close, dry, small room, no ringtone",
+   "at": 2,
+   "where": "end",
+   "seconds": 2.0,
+   "treatment": "distant",
+   "why": "the money, heard before it is explained"
+  },
+  {
+   "name": "phone_buzz",
+   "at": 6,
+   "where": "start",
+   "why": "the fifth: the money arrives"
+  },
+  {
+   "name": "bus_horn_phone",
+   "prompt": "a bus horn and engine heard faintly through a phone earpiece, thin, band-limited",
+   "at": 18,
+   "where": "end",
+   "seconds": 2.0,
+   "why": "the call-back lands at a bus stand"
+  },
+  {
+   "name": "phone_buzz",
+   "at": 29,
+   "where": "start",
+   "treatment": "memory",
+   "why": "the first payment, fourteen months ago"
+  },
+  {
+   "name": "paan_lid",
+   "prompt": "small brass paan box lid opened, close, single soft metallic click, quiet room",
+   "at": 36,
+   "where": "start",
+   "seconds": 1.5,
+   "why": "Jobeda's monthly question"
+  },
+  {
+   "name": "jati_click",
+   "prompt": "betel nut being cut with a hand-held iron nut cutter, slow regular clicks, close, quiet veranda",
+   "at": 55,
+   "where": "start",
+   "seconds": 4.0,
+   "why": "she keeps cutting; her silence"
+  },
+  {
+   "name": "asr_azan",
+   "prompt": "an azan heard very far away across a small town in the afternoon, faint and partial, mostly carried by the wind",
+   "at": 88,
+   "where": "start",
+   "seconds": 6.0,
+   "treatment": "distant",
+   "why": "the day has gone; she has waited for hours"
+  },
+  {
+   "name": "phone_buzz",
+   "at": 107,
+   "where": "start",
+   "why": "the night call from a new number"
+  },
+  {
+   "name": "trunk_hinge",
+   "prompt": "old tin trunk lid opened slowly at night, dry metal hinge creak, close",
+   "at": 113,
+   "where": "end",
+   "seconds": 2.5,
+   "why": "she opens Selim's things for the first time"
+  },
+  {
+   "name": "tasbih",
+   "prompt": "wooden prayer beads moving steadily through fingers, heard from the next room through a thin wall, soft, regular",
+   "at": 158,
+   "where": "end",
+   "seconds": 4.0,
+   "treatment": "muffled",
+   "why": "Jobeda, who knew"
+  },
+  {
+   "name": "tasbih",
+   "at": 166,
+   "where": "before",
+   "why": "the beads stop when Nasir is named"
+  },
+  {
+   "name": "torch_drop",
+   "prompt": "a small plastic torch dropped on packed earth at night, one dull knock, a slight roll",
+   "at": 230,
+   "where": "start",
+   "seconds": 1.5,
+   "why": "Nasir breaks"
+  },
+  {
+   "name": "door_bolt",
+   "prompt": "an old wooden door shut and a heavy iron bolt slid closed, inside a village house, night",
+   "at": 242,
+   "where": "start",
+   "seconds": 2.0,
+   "why": "Jobeda goes in without a word"
+  },
+  {
+   "name": "sewing_machine",
+   "prompt": "hand-operated sewing machine running steadily at night, close, small room",
+   "at": 245,
+   "where": "start",
+   "seconds": 5.0,
+   "why": "she will pay for Mitu herself"
+  },
+  {
+   "name": "steps_down",
+   "prompt": "slow bare feet of an old woman coming down two earthen veranda steps into a courtyard, close, quiet daytime",
+   "at": 264,
+   "where": "start",
+   "seconds": 2.5,
+   "why": "Jobeda comes down to speak"
+  },
+  {
+   "name": "paan_lid",
+   "at": 291,
+   "where": "start",
+   "why": "the paan box closed"
+  },
+  {
+   "name": "paan_lid",
+   "at": 292,
+   "where": "start",
+   "why": "and opened again"
+  },
+  {
+   "name": "phone_ring",
+   "prompt": "a basic mobile phone ringing with a plain default ringtone in a quiet village room at night, close",
+   "at": 296,
+   "where": "start",
+   "seconds": 3.0,
+   "why": "not a buzz this time: a call"
+  }
+ ],
+ "music": [
+  {
+   "name": "cold_open",
+   "from": 3,
+   "to": 5,
+   "style": "two or three low held esraj notes over the drone, the theme's opening phrase left unfinished",
+   "why": "someone who knew and said nothing"
+  },
+  {
+   "name": "first_doubt",
+   "from": 36,
+   "to": 39,
+   "style": "a single questioning phrase of the theme, long gaps",
+   "why": "why does Jobeda always ask on the fifth"
+  },
+  {
+   "name": "closing_in",
+   "from": 113,
+   "to": 145,
+   "style": "the theme grows slightly, tender at the phone, then tighter, the drone slowly swelling, stops without resolving",
+   "why": "she opens the phone and the truth comes closer",
+   "fade_out": 0.05
+  },
+  {
+   "name": "resolve",
+   "from": 200,
+   "to": 208,
+   "style": "the theme's phrase rising a step, steadier, quiet",
+   "why": "Mitu's question; she decides to speak"
+  },
+  {
+   "name": "gate",
+   "from": 227,
+   "to": 241,
+   "style": "the full theme once, restrained, drone underneath, stops dead at the bolt",
+   "why": "Rehana's voice used without cruelty",
+   "fade_out": 0.05
+  },
+  {
+   "name": "last_call",
+   "from": 296,
+   "to": 300,
+   "style": "the theme's first notes again, slower, one note left hanging",
+   "why": "she answers"
+  }
+ ]
+}

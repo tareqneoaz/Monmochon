@@ -20,6 +20,7 @@ Record only decisions the user approved (or an auto-run committed). Never change
 | 2026-12-18 | Voice audition | Sabbir only (Bengali-verified male, eleven_v4) | approved | 350 credits spent; balance ≈ 104,864 |
 | 2026-12-18 | Narrator voice | Sabbir (ElevenLabs 7PQ3ZU3VrV7ztRHM5ME7) set in studio/config.json | approved | user: "Sabbir রাখো" |
 | 2026-12-18 | Full narration | Sabbir + 7 delivery tags (tags.json); 4,378 credits actual (dry-run upper estimate 10,441); 12:19, 143 wpm | approved | user: "Add tags then generate"; listened and approved: "Narration approved" |
+| 2026-12-18 | Sound plan | Signature: phone buzz (4×) → ring at the end; 3 beds, 16 effects, esraj + tanpura score (6 sections, 170 s), silences at 4:21 and 11:25; dry run ≤ 5,553 credits | pending | studio/videos/002-ochena-taka/sound_plan.json |
 
 ## Change log
 - 2026-12-18: ledger created at Stage 0.
