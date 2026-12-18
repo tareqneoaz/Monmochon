@@ -81,7 +81,7 @@ The sample stereo YouTube delivery starting point is approximately -16 to -14 LU
 ## Version history
 
 ### 2.3.4
-Speech bubble words are white with a dark outline, matching the captions.
+Speech bubble words are white with a thin dark outline (thinner than the captions, so letters stay open).
 
 ### 2.3.3
 Speech bubbles are smaller (text, padding, corners and tail) and their lines are balanced.
