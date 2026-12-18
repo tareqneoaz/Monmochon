@@ -1,14 +1,14 @@
 # Monmochon Portable Project Record (EXPORT)
 
-Date: 2026-12-18 · Skill: Monmochon Story Intelligence v2.1.3 · Milestone: DEVELOP approved, architecture ready for G2
+Date: 2026-12-18 · Skill: Monmochon Story Intelligence v2.1.3 · Milestone: G2 approved, script written and audited, awaiting G3
 Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Runtime: 10–15 min (~1,300–1,900 words)
 
 ## Gate status
 | Gate | Status |
 |---|---|
 | G1 Topic | **approved**: C2 widow / unknown monthly money (2026-12-18) |
-| G2 Story design | **awaiting user** (stories/002/architecture.md) |
-| G3 Script | not reached |
+| G2 Story design | **approved** (2026-12-18) |
+| G3 Script | **awaiting user** (stories/002/script-master.md; audit PASS 8.0) |
 | Packaging lock | not reached |
 | Production lock | not reached |
 
@@ -18,10 +18,12 @@ Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Run
 - Runtime 10–15 min.
 - G1 topic: C2 (user's choice; C3 had been recommended).
 - DEVELOP: opponent = mother-in-law Jobeda (grief); pillar = Unspoken Truths; ending = bittersweet release.
+- G2: 11-beat architecture (stories/002/architecture.md).
 
 ## Pending decisions
-- G2: approve / revise / challenge the architecture.
-- Verify the bKash agent-number clue, or use the fallback (Send Money from a cousin's number).
+- G3: approve / revise / challenge the script (stories/002/script-master.md, audit.md). Five optional fixes listed in the audit.
+- Native-speaker read of the dialect lines before voicing (recommended).
+- bKash SMS format: no longer needed (the script finds the shop via the call-back).
 - Monmochon channel handle (baseline; optional vidIQ connection).
 
 ## Research summary (Mode B)
@@ -43,5 +45,8 @@ None yet.
 ## Learning record
 None (no analytics supplied).
 
+## Script (Stage 6–7)
+Story 002 script: 1,579 Bengali words ≈ 12.6 min at 125 wpm (estimate). 11 scenes. Audit PASS at the skill default (average 8.0, no gate failed; Bengali quality 7, originality 7). Files: stories/002/script.txt (voice copy), script-master.md (scenes, pronunciation, dialect, facts), audit.md.
+
 ## Exact next action
-User answers G2 on stories/002/architecture.md. On APPROVE → Stage 6 script (Bangla, ~1,740 words), then Stage 7 audit → G3.
+User answers G3 on the script. On APPROVE → Stage 8 packaging (titles, thumbnail, description) for the packaging lock. Production (voice, sound, video) waits for the production lock.

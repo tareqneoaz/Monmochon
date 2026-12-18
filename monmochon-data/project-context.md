@@ -20,7 +20,7 @@ Skill: Monmochon Story Intelligence (package v2.1.3; SKILL.md metadata says 2.1.
 - Earlier research today: research/source-log-2026-12-18.md (web + vidIQ YouTube search + rising keywords).
 
 ## Current stage
-- Stage: DEVELOP approved → Stage 5 architecture ready, waiting at G2 (stories/002/architecture.md)   Mode: stage-gated
+- Stage: G2 approved → Stage 6 script + Stage 7 audit done (PASS 8.0), waiting at G3 (stories/002/script-master.md, audit.md)   Mode: stage-gated
 - Research: research/discover-2026-12-18.md; topics: topics/g1-topic-2026-12-18.md
 
 ## Open conflicts to resolve

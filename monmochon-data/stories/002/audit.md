@@ -1,0 +1,73 @@
+# Story 002 — Stage 7 SCRIPT AUDIT (for G3)
+
+Date: 2026-12-18 · Script: stories/002/script.txt (master: script-master.md) · Revision round: 1 of 2 used
+Threshold: the skill default (PASS = no gate failed, no category below 6, average at least 8.0). The user can set a different bar.
+
+## 1. Verdict
+**PASS (borderline, average 8.0).** No gate failed and no category is below 6. The weakest areas are Bengali rhythm (short, choppy sentences) and originality, which was checked against an archive of only one story. Five optional fixes are listed in section 4.
+
+## 2. Gates
+| Gate | Result | Evidence |
+|---|---|---|
+| Opening | pass | By sentence 5 there's an anonymous monthly sum, 14 months long. Then come the gossip and her first call back. Hook audit: who, why it matters, the stake, delivered. |
+| Conflict | pass | One sentence: Rehana must name who sends the money by Friday or lose her home and daughter, and the person shielding the sender is her mother-in-law. |
+| Objective | pass | She wants to find the sender and keep her place. She goes to town, waits, leaves a message and opens Selim's phone. |
+| Progression | pass | Every beat changes something (see the architecture beat table). No empty rows. |
+| Climax | pass | (a) It follows from her choices to call, go, message and call Nasir. (b) The conflict was set up in beats 3 and 7. (c) The stakes are her name, home and Mitu. (d) The plants (the swapped shift, Jobeda's rule, her silence habit) come earlier. (e) It has a consequence: Friday. |
+| Ending | pass | The central question was answered in beats 5–7. The "what will she do" question is answered in 9–10. L8 is left open on purpose. No moral line. |
+| Bengali | pass, with caution | Everyday চলিত, no stock phrases, no সাধু slips, no Latin or digits. Average sentence is 5.8 words, so the rhythm is choppy (see W1). |
+| Repetition | pass | No repeated 4- or 6-word phrases. Repeats are deliberate motifs: "চৌদ্দ মাস" ×5, "পাঁচ তারিখ" ×7, "আইছে?" ×3, the tasbih beads ×4. |
+| Suspense | pass | No loop is held without a reason. The "Selim alive" thought is raised and closed in the same beat. |
+| Archive | pass | Compared with fingerprint 001 (torn deed, uncle, courtroom), it differs on pillar, opponent, mechanism, climax setting and ending. The archive has only one entry, which limits this check. |
+
+## 3. Scorecard
+| Category | Score | Evidence |
+|---|---|---|
+| Opening hook | 8 | "ছয় হাজার টাকা ক্যাশ ইন। সেই অচেনা নম্বর।" The question forms in about 15 s. The Friday stake only arrives at about 2:00. |
+| Central question | 8 | "Who sends it?" carries the first half; "what will she do with the truth?" carries the second. |
+| Story premise | 8 | It's specific (remittance, swapped shift, a mother who takes the money but won't see the giver) and plausible. |
+| Character depth | 8 | Jobeda: "ওর টাকা নিমু, ওর মুখ দেখুম না" is a contradiction that drives her. Nasir is still the thinnest; the added "চোখ বুজলেই ভারাটা দেখতাম" helps. |
+| Conflict | 8 | It escalates from gossip to the ultimatum, to the lost order, to the betrayal from inside the house. |
+| Story progression | 9 | Each of the 11 scenes turns something. The longest flat stretch is the beat 4 wait, about 1.4 min. |
+| Retention | 8 | Reveal 1 is at about 6:00, Reveal 2 at about 6:50, and the climax runs from about 9:30. The middle of the confrontation is mostly talk. |
+| Bengali quality | 7 | It reads as natural to me, but sentences average 5.8 words. Fragment runs in beats 1, 4 and 9 may sound staccato in TTS. Self-audit limits apply. |
+| Dialogue | 8 | Voices are distinct: Jobeda and Bara Mama in rural forms, Nasir apologetic ("জি, ভাবি"), Mitu direct, Rehana short and standard. |
+| Emotional progression | 8 | It moves curiosity → worry → anger → hope and fatigue → tenderness → betrayal → pity → resolve → relief at a cost. |
+| Climax | 8 | Rehana's "আর মাফ চাইবেন না। চৌদ্দ মাস অনেক চেয়েছেন।" is her voice, used without cruelty. Jobeda's Friday turn rests on two small hints (the long look, the dawn scene by the trunk). |
+| Ending | 9 | "আইছে?" / "না, আম্মা। আর আসবে না।", then "বলেন, নাসির ভাই।" pays off both plants and shows the change without stating it. |
+| Monmochon identity | 8 | Clearly Unspoken Truths: a silence kept out of grief, and a woman learning to speak. |
+| Originality | 7 | Distinct from 001, but "a widow and mysterious money" is a known trope in the niche. The archive comparison is thin (one entry). |
+| Overall coherence | 8 | The timeline is consistent (Tue → Wed → Thu → Fri → next 5th). Minor assumption: Nasir's home number is saved in Selim's phone. |
+| **Average** | **8.0** | |
+
+## 4. Top five weaknesses (all optional at PASS)
+| # | Where | Problem | Specific revision |
+|---|---|---|---|
+| W1 | Beats 1, 4, 9 narration | Choppy rhythm: average 5.8 words per sentence | Merge 6–8 narration fragments into 8–14-word sentences. Keep the short ones only at the turns ("লাইন কেটে গেল।", "নাসির রুম।"). |
+| W2 | Beat 3 opening | The Friday stake arrives at about 2:00, after the backstory | Optionally move one line forward into beat 1 or 2, e.g. the neighbour adding "বড় মামা আসতেছে শুনলাম", to plant the threat earlier. |
+| W3 | Beat 10 | Jobeda's change of heart is mostly inferred | This is already helped by the dawn image. Add nothing more unless the user wants Jobeda's turn more explicit; more would risk over-explaining. |
+| W4 | Beat 5 | Plausibility: Nasir's local number is saved in Selim's phone | Optional half-line: "দেশের নম্বরটাও সেলিম রেখে দিয়েছিল". Most viewers won't ask. |
+| W5 | Dialect lines | Mizan mixes standard and town forms. Jobeda's "ধান ভাইনা" and "পরথম" are guesses at rural speech. | Native-speaker read of the listed lines (script-master.md). |
+
+## 5. What works
+- The plant/payoff chain: "আইছে?" (beats 2 → 6 → 11), Selim's phone (2 → 5 → 10), the 5th as Selim's old salary day.
+- Jobeda isn't a villain. Her logic is given in her own words, and she takes the blame herself.
+- The ending doesn't explain itself; it ends on Rehana choosing to answer.
+
+## 6. Mechanical check (script_stats.py, 125 wpm)
+1,579 Bengali words ≈ **12.6 min** (estimate). This is inside the approved 10–15 min (1,300–1,900 words). The tool's 3,000–4,500 guide is its 25–35 min default and doesn't apply here. 325 sentences, average 5.8 words, longest 22, none over 30. Dialogue share 32.7%. যেন ×2. No repeated 4-word phrases, stock phrases, সাধু tokens, Latin words or digits.
+Round 1 changes: one Nasir line about the scaffold, the Friday dawn scene, two sentence merges, and fewer repeats of "তারপর" and "রইল". Unchanged: all approved beats, characters, key lines and the ending.
+
+## 7. Audio readiness
+- Pronunciation and dialect lists are in script-master.md.
+- No sentence is breathless (the longest is 22 words).
+- Ellipses appear only in broken-off dialogue (5 places).
+- Dialogue attribution: each quote has a speaker tag or follows from an obvious exchange. Beat 5's phone exchange alternates Rehana and Nasir; the narrator voice should mark the turns with a slight change of tone.
+- No plot point depends on a sound cue (the SMS and the call are both described in words).
+- The clean copy matches the master's narration blocks (checked by script).
+- Not checked: recording, mix or render. No audio exists yet.
+
+## 8. Limits and risks for a human
+- The audit was done by the same model that wrote the script. It catches structure well and idiom and dialect less well. **A native-speaker read-through before voicing is recommended**, especially of the dialect lines, kinship terms (আম্মা for the mother-in-law, বড় মামা, ভাবি) and "ধান ভাইনা".
+- Sensitive content: a death in migrant labour (no gore, no amounts), widow slander, and a custody threat voiced as custom, not law.
+- A real brand ("বিকাশ") is mentioned once in a neutral way.
