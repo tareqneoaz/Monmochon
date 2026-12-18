@@ -112,11 +112,12 @@ function worldProp(p, cam, t) {
 }
 
 // ---------- one shot at local time t ----------
-function shotSVG(sh, t, F) {
+function shotSVG(sh, t, F, vt) {
   const lk = sh.look || 'day';
   if (sh.insert) {
     const ins = INSERTS[sh.insert.k](t, sh.insert);
     const z = lerp(sh.cam?.z0 ?? 1, sh.cam?.z1 ?? 1.04, ss(0, sh.dur, t));
+    if (vt) vt.focus = sh.vfocus ?? 960;
     let s = `<g transform="translate(960,540) scale(${f(z)}) translate(-960,-540)">${ins.base}</g>` + look(lk);
     s += `<g transform="translate(960,540) scale(${f(z)}) translate(-960,-540)">${ins.lit}</g>`;
     return s + `<rect width="1920" height="1080" fill="url(#${/warm|cold|desat/.test(lk) ? 'vigMem' : 'vig'})"/>`;
@@ -132,6 +133,11 @@ function shotSVG(sh, t, F) {
     s += `<g transform="${cam.tr}">${set(so, t)}</g>`;
   }
   const states = (sh.actors || []).map((a) => [a, actorState(a, t, sh, F)]);
+  if (vt) { // vertical framing: centre on the actors (or a set focus) in screen space
+    const fg = states.filter(([a]) => a.layer !== 'back' && !a.noFocus);
+    const pts = (fg.length ? fg : states).map(([, st]) => cam.pt(...headPoint(st))[0]);
+    vt.focus = sh.vfocus !== undefined ? sh.vfocus : pts.length ? pts.reduce((x, y) => x + y, 0) / pts.length : 960;
+  }
   for (const [a, st] of states) if (a.layer === 'back') s += drawActor(a, st, cam);
   if (set && set.front && sh.frontBetween !== false) s += `<g transform="${cam.tr}">${set.front(so, t)}</g>`;
   for (const p of sh.props || []) s += worldProp(p, cam, t);
@@ -153,7 +159,8 @@ function shotSVG(sh, t, F) {
       let tip;
       if (sh.bubble.tipWorld) tip = cam.pt(...sh.bubble.tipWorld);
       else { const who = states[sh.bubble.who || 0][1]; const hp = headPoint(who); tip = cam.pt(hp[0] + (sh.bubble.tipDx || 0), hp[1] - 70 * who.s); }
-      s += bubbleSVG(sh.bubble.lines, { in: Tg - sn.start, out: sn.end + 0.15 - Tg }, sh.bubble.box, tip);
+      if (vt) vt.bubble = { lines: sh.bubble.lines, k: { in: Tg - sn.start, out: sn.end + 0.15 - Tg }, tip };
+      else s += bubbleSVG(sh.bubble.lines, { in: Tg - sn.start, out: sn.end + 0.15 - Tg }, sh.bubble.box, tip);
     }
   }
   return s;
@@ -180,4 +187,44 @@ function frame(Tg, F) {
   return s + '</svg>';
 }
 
-module.exports = { load, frame, shotSVG };
+// ---------- vertical (Shorts) frame: 1080x1920, the landscape scene redrawn at 1.778x around its subject ----------
+const VK = 1920 / 1080, VW = 1080 / VK; // landscape width visible in a 9:16 frame
+function vCaption(text) {
+  return `<text x="540" y="1390" text-anchor="middle" font-family="Hind Siliguri" font-weight="600" font-size="66" fill="#ffffff" stroke="${OUT}" stroke-width="11" stroke-linejoin="round" paint-order="stroke">${text}</text>`;
+}
+function vScene(sh, t, F, smooth) {
+  const vt = {}; const body = shotSVG(sh, t, F, vt);
+  let fx = vt.focus ?? 960; if (smooth && smooth[sh.i] !== undefined) fx = smooth[sh.i];
+  const x0 = cl(fx - VW / 2, 0, 1920 - VW);
+  return { svg: `<g transform="scale(${f(VK)}) translate(${f(-x0)},0)">${body}</g>`, vt, x0 };
+}
+function vframe(tau, F, Sh) {
+  // Sh: {a, b, headline, hold}; film time runs a..b, then holds the last frame
+  const Tg = cl(Sh.a + tau, Sh.t0 ?? Sh.a, Sh.t1 ?? Sh.b - 1 / 48);
+  let i = F.shots.findIndex((sh) => Tg >= sh.start && Tg < sh.end); if (i < 0) i = F.shots.length - 1;
+  const sh = F.shots[i], t = Tg - sh.start;
+  const defs = core.defs().replace('radius="3.5"', 'radius="2"').replace('</defs>', GATE.gateDefs() + '</defs>');
+  let s = `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">${defs}<rect width="1080" height="1920" fill="#000"/>`;
+  // focus fixed per shot (taken at the shot's middle inside the clip) so the frame doesn't wander
+  const mid = (Math.max(sh.start, Sh.t0 ?? Sh.a) + Math.min(sh.end, Sh.t1 ?? Sh.b)) / 2 - sh.start;
+  const fx = Sh.focus?.[sh.s] ?? (() => { const vt = {}; shotSVG(sh, mid, F, vt); return vt.focus ?? 960; })();
+  const sc = vScene(sh, t, F, { [sh.i]: fx });
+  s += sc.svg;
+  const first = F.shots.findIndex((x) => (Sh.t0 ?? Sh.a) >= x.start && (Sh.t0 ?? Sh.a) < x.end);
+  if (sh.tr === 'dissolve' && i > first && t < 0.9) { const p = F.shots[i - 1]; const fp = Sh.focus?.[p.s] ?? 960; s += `<g opacity="${f(1 - ss(0, 0.9, t))}">${vScene(p, Tg - p.start, F, { [p.i]: fp }).svg}</g>`; }
+  if (sh.tr === 'fade' && i > first && t < 0.6) s += `<rect width="1080" height="1920" fill="#000" opacity="${f(1 - ss(0, 0.6, t))}"/>`;
+  if (tau < 0.35) s += `<rect width="1080" height="1920" fill="#000" opacity="${f(1 - ss(0, 0.35, tau))}"/>`;
+  // bubble in vertical space
+  if (sc.vt.bubble) {
+    const B = sc.vt.bubble; const tip = [(B.tip[0] - sc.x0) * VK, B.tip[1] * VK];
+    const by = cl(tip[1] - 300, 520, 1150);
+    s += bubbleSVG(B.lines, B.k, { x: 540, y: by }, tip);
+  }
+  if (sh.card) s += cardSVG(sh.card, { in: t - 0.3, out: Math.min(3.4, sh.dur - 0.3) - t }).replace('<g ', '<g transform="translate(0,360)" ');
+  const inBubble = F.bubbles.some((b) => Tg >= b.from && Tg < b.to);
+  if (!inBubble && Sh.a + tau < Sh.b && Sh.a + tau >= (Sh.t0 ?? 0) - 0.05) { const c = F.caps.find((c) => Tg >= c.a && Tg < c.z); if (c) s += vCaption(c.text); }
+  if (Sh.headline) { const k = 1 - ss(3.0, 3.6, tau); if (k > 0) s += `<text x="540" y="300" text-anchor="middle" font-family="Hind Siliguri" font-weight="600" font-size="92" fill="#ffffff" stroke="${OUT}" stroke-width="14" stroke-linejoin="round" paint-order="stroke" opacity="${f(k)}">${Sh.headline}</text>`; }
+  return s + '</svg>';
+}
+
+module.exports = { load, frame, shotSVG, vframe };

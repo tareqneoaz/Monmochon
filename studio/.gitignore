@@ -6,3 +6,4 @@ sounds/
 render_cache/
 *.mp4
 videos/*/preview/shot_*.jpg
+shorts/

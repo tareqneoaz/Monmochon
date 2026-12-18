@@ -123,3 +123,21 @@ Sources: [YouTube Help: Disclosing use of altered or synthetic content](https://
 7. After publishing, post the pinned comment and pin it. Reply to early comments in the first few hours.
 8. Add the archive line to `studio/archive.txt`. That step happens in the repo; I can do it.
 9. After 7 and 28 days, send the YouTube Studio figures (impressions, CTR, 30-second retention, average view duration, the retention graph) for Stage 12.
+
+## Shorts (made 2026-12-18; plan in monmochon-data/stories/002/shorts-plan.md)
+Files: `shorts/short_S1.mp4`, `short_S2.mp4`, `short_S3.mp4`. All are 1080×1920 at 24 fps, cut from the approved mix, and none names the sender.
+
+| Short | Length | Loudness | Post | Title | Related video |
+|---|---|---|---|---|---|
+| S1 | 46.4 s | −14.7 LUFS, −1.4 dBTP | upload day | চৌদ্দ মাস ধরে অচেনা নম্বর থেকে টাকা আসে… কে পাঠায়? | the full film |
+| S2 | 49.9 s | −14.6 LUFS, −1.3 dBTP | +2 days | শুক্রবারের মধ্যে নাম না বললে মেয়েকে রেখে চলে যেতে হবে | the full film |
+| S3 | 28.8 s | −15.6 LUFS, −1.5 dBTP | +4 days | রাত এগারোটায় অচেনা নম্বর: "ভাবি… আমারে মাফ কইরেন" | the full film |
+
+Short description (the same for all three; add the full video's link after upload):
+
+```
+পুরো গল্প: «বিধবার ফোনে প্রতি মাসে অচেনা টাকা, কে পাঠায়?» [link]
+এটি একটি কাল্পনিক গল্প। #বাংলাগল্প #Monmochon #shorts
+```
+
+In Studio, set each Short's "Related video" to the full film. Altered content: No, for the same reason as the film.
