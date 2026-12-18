@@ -1,0 +1,44 @@
+# Monmochon (মনমোচন) — standing instructions for every story
+
+Bangla psychological story channel. These rules come from the owner's feedback on story 002. Apply them by default; the owner shouldn't have to repeat them.
+
+## Workflow
+- Use the Monmochon Story Intelligence skill (the `.skill` file in the repo root). It is stage-gated: G1 topic → G2 architecture → G3 script → packaging lock → production lock. Never skip a gate. Approval of one step isn't approval of the next.
+- Keep `monmochon-data/decision-ledger.md`, `project-record.md` and `project-context.md` current at every milestone. Commit and push after each one.
+- Reply in the language the owner writes in. Scripts, titles and metadata are in Bangla.
+- Stories are fiction. Never package one as a true event.
+
+## Research and topics
+- **Use vidIQ for topic research and ideas** (keyword research, competitor channels, comments, outliers). Before any vidIQ call that costs credits, quote the cost and get a yes.
+- The vidIQ account is linked to a different channel (Era Overlay), not Monmochon, so channel-specific idea tools give the wrong context. Bengali isn't supported in the outliers filter.
+
+## Script standards (the owner's editor notes)
+- **Causal logic first.** The central event must be unambiguous: who did what, and who is or isn't at fault. Guilt, blame and forgiveness need a stated basis in the story's facts.
+- **Plant before payoff.** Any person, object or fact that matters later (a child's schooling, a habit, a phone) appears early in a concrete image.
+- **Ground every decision.** Before a character's big choice or change of heart, give a short scene that makes it believable (a small exchange, an action). No sudden turns.
+- **No info-dumps in dialogue.** Reveal in short pieces with reactions between them. Cut what the viewer already knows, and let silence or an unanswered question carry the rest.
+- **Restraint.** Don't add emotion; make the existing emotion's causes believable. No moral summary, no over-explaining, no new twist just for effect.
+- **Hook:** the first 30 s raise a strong question without spoiling the story's reveals. A nameless flash-forward is allowed.
+- Every script gets a self-audit plus a recommended native-speaker read of the dialect lines.
+- Target length is 10–15 min unless the owner says otherwise.
+
+## Voice (ElevenLabs, via the monmochon-engine plugin)
+- Workspace: `studio/` (engine `config.json`, `pronunciation.json`, `videos/NNN-name/`).
+- Narrator: **Sabbir** (Bengali male, voice ID in `studio/config.json`). The model is the engine default (eleven_v4).
+- **Always plan emotional delivery before generating; don't wait to be asked.** Write `tags.json` with 6–8 restrained tags at true turning points (e.g. `[quietly]`, `[sad]`, `[firmly]`, `[gently]`, `[warmly]`), using sentence numbers from `voice.py --list`. Show the tag table with the dry-run cost. Tags added afterwards cost a regeneration.
+- Pauses come from punctuation and paragraphs in the TTS. **Meaningful long silences are added in the edit and mix,** not in the TTS. List them in the sound plan.
+- No energetic or "excited" delivery unless the story calls for it; the house tone is calm and restrained.
+- After generating:
+  - report the real duration and pace;
+  - send the audio to the owner to listen to the tagged lines and names;
+  - fix words with `pronunciation.json`, glitches with `--retake N`.
+- Mix target: −15 LUFS integrated, true peak ≤ −1 dBTP.
+
+## Money and keys
+- Every paid step runs as a dry run first. Show the figure, wait for a clear yes, then `--yes`. Never raise `per_video_credit_cap`, enable overage or top-up, or buy anything.
+- The ElevenLabs key is a network secret on the personal "Monmochon" cloud environment (header `xi-api-key`). Run the engine with `ELEVENLABS_API_KEY=proxy-injected`; the proxy replaces it. Never ask for a key in chat, and never open `.env`.
+- Audio and video files are git-ignored (`studio/.gitignore`). The cloud container is temporary, so send finished audio to the owner.
+
+## Visuals
+- Channel look: Mature Cinematic 2D Vector Story Animation (muted navy, charcoal and beige, amber accent).
+- Build a short visual prototype before any long render.
