@@ -115,5 +115,5 @@ Scene 6 has no chapter, because a chapter there would label Reveal 2. Recommenda
 | Packaged as a true event? | No. There's an explicit fiction line in the description. |
 | Does the opening pay off the packaging? | Yes. The cold open shows the gate (T1) and the anonymous sender (title A) within 30 s. |
 
-## Decision needed (packaging lock)
-Approve one title direction (A is recommended) and one thumbnail concept (T1 is recommended). Variants may be tested only if they keep the same promise.
+## Packaging lock — APPROVED 2026-12-18
+Title **A** + thumbnail **T1**. B, C and T2 may be used only as same-promise tests.
