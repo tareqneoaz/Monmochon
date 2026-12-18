@@ -115,7 +115,7 @@ function head(C, st, hc, u) {
     s += `<path d="M${f(x + sd * rx * 0.55)},${f(y - ry + 6)} Q${f(x + sd * (rx - 1))},${f(y - 6)} ${f(x + sd * (rx - 4))},${f(y + 16)} Q${f(x + sd * rx * 0.5)},${f(y + ry - 4)} ${f(x + sd * rx * 0.3)},${f(y + ry - 2)} Q${f(x + sd * rx * 0.8)},${f(y + 6)} ${f(x + sd * rx * 0.55)},${f(y - ry + 6)} Z" fill="#000" opacity=".12"/>`;
     if (C.stubble) s += `<path d="M${f(x - rx + 4)},${f(y + 6)} Q${f(x - rx + 6)},${f(y + 28)} ${f(x + dx * 0.5)},${f(y + ry - 1)} Q${f(x + rx - 6)},${f(y + 28)} ${f(x + rx - 4)},${f(y + 6)} Q${f(x + dx)},${f(y + 30)} ${f(x - rx + 4)},${f(y + 6)} Z" fill="#2a2420" opacity=".28"/>`;
     // eyes
-    const open0 = expr === 'tired' || expr === 'sad' ? 0.72 : expr === 'down' ? 0.35 : expr === 'closed' ? 0 : 1;
+    const open0 = expr === 'tired' || expr === 'sad' ? 0.72 : expr === 'down' ? 0.35 : expr === 'closed' ? 0 : expr === 'dread' ? 1.25 : 1;
     const open = open0 * (st.blink ?? 1);
     const lx = (st.lookX ?? turn * 0.6) * 1.6, ly = (st.lookY ?? (expr === 'down' ? 1 : 0)) * 1.6;
     const ey = y - 2 + (st.bow || 0) * 3;
@@ -123,15 +123,19 @@ function head(C, st, hc, u) {
       const far = (sgn > 0) === (turn > 0) && Math.abs(turn) > 0.05;
       const ex = x + dx + sgn * 11 * (far ? 1 - 0.3 * Math.abs(turn) : 1);
       const erx = 3.8 * (far ? 1 - 0.25 * Math.abs(turn) : 1);
+      if (expr === 'dread' && open > 0.08) { // wide eyes: whites, and a soft shadow underneath
+        s += `<ellipse cx="${f(ex)}" cy="${f(ey + 0.5)}" rx="${f(erx + 3.2)}" ry="${f(4.4 * open)}" fill="#efe9df"/>`;
+        s += `<path d="M${f(ex - erx - 3)},${f(ey + 6.5)} Q${f(ex)},${f(ey + 9.5)} ${f(ex + erx + 3)},${f(ey + 6.5)}" stroke="${SKIN_LINE}" stroke-width="1.3" fill="none" opacity=".75"/>`;
+      }
       if (open > 0.08) {
-        s += `<ellipse cx="${f(ex + lx)}" cy="${f(ey + ly)}" rx="${f(erx)}" ry="${f(3 * open)}" fill="#17110d"/>`;
+        s += `<ellipse cx="${f(ex + lx)}" cy="${f(ey + ly)}" rx="${f(erx)}" ry="${f(3 * Math.min(open, 1))}" fill="#17110d"/>`;
         if (open > 0.5) s += `<circle cx="${f(ex + lx + 1)}" cy="${f(ey + ly - 1)}" r="0.9" fill="#fff" opacity=".7"/>`;
       }
       // upper lid
       s += `<path d="M${f(ex - erx - 2)},${f(ey - 3 * open + 0.6)} Q${f(ex)},${f(ey - 3 * open - 2.2)} ${f(ex + erx + 2)},${f(ey - 3 * open + 0.6)}" stroke="#1c1512" stroke-width="1.8" fill="none" stroke-linecap="round"/>`;
       // brows
-      const inner = expr === 'sad' || expr === 'worried' ? -3.4 : expr === 'hard' ? 3 : expr === 'soft' ? -1 : 0;
-      const lift = expr === 'worried' ? -2 : expr === 'surprised' ? -4 : 0;
+      const inner = expr === 'dread' ? -5.2 : expr === 'sad' || expr === 'worried' ? -3.4 : expr === 'hard' ? 3 : expr === 'soft' ? -1 : 0;
+      const lift = expr === 'dread' ? -3 : expr === 'worried' ? -2 : expr === 'surprised' ? -4 : 0;
       const bx0 = ex - sgn * 7, bx1 = ex + sgn * 7; // inner -> outer
       s += `<path d="M${f(bx0)},${f(ey - 11 + inner + lift)} Q${f(ex)},${f(ey - 14 + lift + inner * 0.3)} ${f(bx1)},${f(ey - 11 + lift)}" stroke="${C.browColor || '#1d1714'}" stroke-width="${C.age > 0.6 ? 2.2 : 2.6}" fill="none" stroke-linecap="round"/>`;
       if (C.age > 0.4) s += `<path d="M${f(ex - 4)},${f(ey + 6)} Q${f(ex)},${f(ey + 8)} ${f(ex + 4)},${f(ey + 6)}" stroke="${SKIN_LINE}" stroke-width="1" fill="none" opacity=".7"/>`;
@@ -143,6 +147,8 @@ function head(C, st, hc, u) {
     const m = st.mouth || 0;
     if (m > 0.05) {
       s += `<ellipse cx="${f(mx)}" cy="${f(my + 1)}" rx="${f(5.5 - m)}" ry="${f(1 + m * 4)}" fill="#3a1f1c"/>`;
+    } else if (expr === 'dread') { // tense, slightly parted lips
+      s += `<path d="M${f(mx - 6)},${f(my + 0.5)} Q${f(mx)},${f(my - 1.6)} ${f(mx + 6)},${f(my + 0.5)} Q${f(mx)},${f(my + 3.4)} ${f(mx - 6)},${f(my + 0.5)} Z" fill="#3a1f1c" stroke="#4a2f27" stroke-width="1.2" stroke-linejoin="round"/>`;
     } else if (expr === 'sad' || expr === 'hard' || expr === 'down') {
       s += `<path d="M${f(mx - 6)},${f(my + 1.5)} Q${f(mx)},${f(my - 1)} ${f(mx + 6)},${f(my + 1.5)}" stroke="#4a2f27" stroke-width="1.8" fill="none" stroke-linecap="round"/>`;
     } else if (expr === 'soft' || expr === 'smile') {
@@ -325,6 +331,7 @@ function lying(C, st, u) {
 
 // ---------- the cast (story 002) ----------
 const CAST = {
+  rehanaSari: { name: 'রেহানা', skin: '#a87d60', hair: 'bun', hairColor: '#17120f', top: { type: 'sari', color: '#b4b8b8', border: '#8a9296' }, bottom: { type: 'sari', color: '#a9adad', border: '#8a9296' }, cover: { type: 'ghomta', color: '#b4b8b8', border: '#8a9296' }, sleeve: 'full', age: 0.2 },
   rehana: { name: 'রেহানা', skin: '#a87d60', hair: 'bun', hairColor: '#17120f', top: { type: 'kameez', color: '#6a403b' }, bottom: { type: 'salwar', color: '#573532' }, cover: { type: 'orna', color: '#5b6870', border: '#c08a4e' }, sleeve: '34', age: 0.2 },
   rehanaYoung: { skin: '#b08466', hair: 'bun', hairColor: '#17120f', top: { type: 'sari', color: '#7a6a3a', border: '#c9a24e' }, bottom: { type: 'sari', color: '#7a6a3a', border: '#c9a24e' }, cover: { type: 'ghomta', color: '#7a6a3a', border: '#c9a24e' }, sleeve: 'full', age: 0 },
   jobeda: { name: 'জোবেদা', skin: '#9c785e', hair: 'grey', hairColor: '#b8b3aa', greyFront: true, top: { type: 'sari', color: '#ddd6c7', border: '#4c6a4b' }, bottom: { type: 'sari', color: '#d4cdbd', border: '#4c6a4b' }, cover: { type: 'ghomta', color: '#d6cfbf', border: '#4c6a4b' }, glasses: true, glassString: true, sleeve: 'full', age: 1, build: 0.92, browColor: '#6b625a' },
