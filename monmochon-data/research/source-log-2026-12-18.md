@@ -1,3 +1,17 @@
+# Research Source Log
+
+Observation date: 2026-12-18   Mode: B (web search works; YouTube pages not read directly; vidIQ data used)   Tools used: WebSearch, vidIQ youtube_search, vidIQ keyword_research (rising)
+
+## Access failures
+- vidIQ outliers (3 queries): language filter has no Bengali; returned nothing.
+- vidIQ youtube_video_idea: ran against Era Overlay (the only connected channel), output not usable for Monmochon.
+- No YouTube page reads, comment reads or channel baselines yet.
+
+## Channel baselines (if computed)
+None computed. vidIQ "outlier score" values below are tool-reported, not our own baseline calculation.
+
+---
+
 # Topic research — 2026-12-18
 
 Scope: quick web scan only. No vidIQ calls (they use credits; not approved). No YouTube browsing from this session.
