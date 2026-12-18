@@ -1,4 +1,4 @@
-# Monmochon Story Intelligence v2.2.0
+# Monmochon Story Intelligence v2.3.0
 
 An editorial, audience-intelligence, Bengali storytelling and production system for the Monmochon | মনমোচন YouTube channel. This release preserves the v2.0.0 editorial foundation and adds a dedicated Audio Engineering & Sound Design Engine.
 
@@ -79,6 +79,9 @@ The sample stereo YouTube delivery starting point is approximately -16 to -14 LU
 - Run the helper-script regression checks from the package root with `python scripts/test_skill.py`; these tests cover core calculations and selected input-validation cases, not every possible runtime environment.
 
 ## Version history
+
+### 2.3.0
+Renderer: clean dark outlines on characters and props (fast record-and-stamp method), pop-in Bangla speech bubbles and text cards burned in per shot, simple mouth movement for spoken dialogue, and split screen. All are optional per video and validated by `render.py --check`.
 
 ### 2.2.0
 Added the production toolchain: ElevenLabs narration with sentence timings and captions, per-episode sound design and score, narration-first mix, and the bundled code-drawn renderer with preview sheets, thumbnails and Shorts (ported from the retired monmochon-engine). New commands SETUP, VOICE, SOUND, MIX, RENDER and STATUS; runtime target in the toolchain aligned to 25-35 minutes; visual bible now names the bundled renderer and its gaps.

@@ -2,7 +2,7 @@
 name: monmochon-story-intelligence
 description: Dedicated editorial, audience-intelligence and production system for Monmochon (মনমোচন), a Bengali YouTube storytelling channel about the hidden psychological and emotional side of human life. Use for any Monmochon strategy, research, topic selection, story development, architecture, Bengali scriptwriting, audit, titles, thumbnails, production planning, render checks, Shorts, publishing pack, analytics review, archive/originality check, or next-story decision, and for actually producing the episode: Bangla voiceover, sound effects and music with the ElevenLabs API, the audio mix, a code-drawn animated video, thumbnails and Shorts. Trigger on DISCOVER, AUTO TOPIC, FULL REPORT, COMPETITOR ANALYSIS, AUDIENCE INSIGHTS, DEVELOP, STORY ARCHITECTURE, WRITE SCRIPT, REVISE, AUDIT, PACKAGE, PRODUCTION, SETUP, VOICE, SOUND, MIX, RENDER, STATUS, CHECK, SHORTS, PUBLISH, VIDEO REVIEW, LEARN, NEXT STORY, ARCHIVE CHECK, EXPORT, CONTINUE, HELP, and natural English or Bengali equivalents. Never apply to other channels.
 metadata:
-  version: "2.2.0"
+  version: "2.3.0"
 ---
 
 # Monmochon Story Intelligence

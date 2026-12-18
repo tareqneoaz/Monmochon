@@ -2,7 +2,7 @@
 
 This is the hands-on companion to `visual-style-and-animation-system.md` (the visual bible) and `production-and-render-check.md` (scene records and the CHECK passes). Read all three before RENDER.
 
-The bundled renderer (`scripts/render.py` with the drawing kit `scripts/kit.py`) draws every frame in code with Skia and encodes with ffmpeg. Its look: flat 2D vector shapes, adult near-natural proportions, one motivated warm light against cool shadows, a muted navy/charcoal/slate/beige/amber palette, and **red only on the Hero Prop**. The pictures serve the narration: the listener should see who, where and what changed.
+The bundled renderer (`scripts/render.py` with the drawing kit `scripts/kit.py`) draws every frame in code with Skia and encodes with ffmpeg. Its look: flat 2D vector shapes with clean dark outlines, adult near-natural proportions, one motivated warm light against cool shadows, a muted navy/charcoal/slate/beige/amber palette, and **red only on the Hero Prop**. The pictures serve the narration: the listener should see who, where and what changed.
 
 ## 0. Where it stands against the visual bible
 
@@ -11,12 +11,12 @@ The bundled renderer (`scripts/render.py` with the drawing kit `scripts/kit.py`)
 | Adult proportions, restrained palette, motivated light, atmosphere | Yes |
 | Reusable characters with fixed look per video, expression library, inserts, camera moves | Yes (cast block, 10 faces, 9 arm poses, 5 frames, 5 camera moves) |
 | Blinking, breathing, head turns, eye-lines, gestures, walking | Yes |
-| Clean moderately weighted outlines | **No**: shapes are outline-free |
-| Lip-sync for dialogue | **No** (narration does not need it) |
+| Clean moderately weighted outlines | Yes: a dark outline around every character and prop (`style` block, section 4a) |
+| Lip movement for dialogue | Simple open-close mouth on spoken lines (`talk`, or a speech bubble); not phoneme-accurate lip-sync |
 | Side views, turning around, sitting down/standing up inside a shot, two people touching | **No**: cut to a new shot instead |
 | Sets | 11 (dining, room, bedroom, kitchen, courtyard, street, rooftop, hospital, office, tea_stall, plain) |
 
-Tell the user about the gaps that matter for a given story. A story that needs something missing can extend the kit (section 7). The Remotion + React + SVG path in the visual bible remains the route to a fuller system; the bundled renderer is the working default.
+Tell the user about the remaining gaps that matter for a given story. A story that needs something missing can extend the kit (section 7). The Remotion + React + SVG path in the visual bible remains the route to a fuller system; the bundled renderer is the working default.
 
 ## 1. Preconditions
 
@@ -101,6 +101,39 @@ Add `changes` to an actor or a shot. Each has a time, `"on": 14` (when sentence 
 
 Use movement where it tells the story: in most shots of the first 30 seconds, and at the clue, the reveal and the climax; elsewhere about one shot in three. One main movement at a time, then let it rest. Use `"camera": "still"` or a slow push when a person or hand moves. This is the visual bible's "restrained, purposeful motion".
 
+## 4a. Outlines, text, talking and split screen
+
+These are borrowed as general techniques from clean 2D story Shorts the channel admires, kept inside the mature Monmochon look (muted palette, adult proportions, no emoji, comic signs or parody overlays).
+
+**Outlines.** On by default. Set once per video at the top of `shots.json`:
+```json
+"style": {"outline": 3.5, "outline_color": "#141018"}
+```
+`outline` is in picture units (the picture is 1920 wide; the line grows with close framing): 2.5 is fine, 3.5 the default, 5 bold, 0 switches it off. Backgrounds and furniture stay unlined so people and props stand out.
+
+**Texts: pop-in speech bubbles and text cards.** Add `texts` to a shot:
+```json
+"texts": [
+ {"on": 14, "text": "আপনার হাতে ওটা কী?", "by": "judge"},
+ {"on": 21, "text": "তিন মাস আগে", "style": "card", "where": "top", "for": 2.5}
+]
+```
+- `style`: `bubble` (default; a light rounded bubble with a tail above the speaker `by`, who must be in the shot) or `card` (a dark label with an amber edge, for a time jump, a place, or one key word). `where` for cards: top, center, bottom, left, right.
+- Timing: `on` (sentence it appears with) or `at` (seconds into the shot), optional `delay`; it stays until the end of sentence `until` (default: the `on` sentence) or for `for` seconds, never past the end of the shot. Each pops in with a short scale bounce and fades out.
+- Keep text short (the checker refuses more than about 70 characters): a quoted line the narrator speaks, or a label. Bubble words must match what is heard, and never add information the narration does not give. Use them for the key lines of dialogue and turning points, not on every shot: narration stays the main voice.
+- Text is burned in during the video render. It is **not** drawn on the `--preview` sheet; check it with `--draft`.
+
+**Talking.** A speaker with a speech bubble moves their mouth for as long as the bubble shows (`"talk": false` in the text turns that off, for a remembered or unspoken line). For dialogue without a bubble, list the sentences on the actor: `"talk": [14, 15]`. Only use it where the character really speaks: narration over a person does not move their mouth.
+
+**Split screen.** Show two places at once (a phone call, two people apart at the same moment):
+```json
+{"from": 30, "to": 32, "set": "room", "light": "lamp", "frame": "medium",
+ "actors": [{"id": "mitu", "x": 0.5, "arms": "phone", "face": "worried"}],
+ "split": {"with": {"set": "office", "light": "bulb", "frame": "medium",
+                    "actors": [{"id": "abba", "x": 0.5, "arms": "phone", "talk": [31]}]}}}
+```
+Landscape video sits the two side by side, a vertical Short stacks them (`"dir": "side"` or `"stack"` to force it). The second picture takes the same fields as a shot (its own set, light, frame, actors, changes, props) but no texts or split of its own; bubbles can point to a speaker in either half.
+
 ## 5. Directing
 
 - **First 30 seconds:** open inside the incident, a new shot every 3–6 seconds, show the Hero Prop early. This is where viewers leave.
@@ -109,12 +142,13 @@ Use movement where it tells the story: in most shots of the first 30 seconds, an
 - Cast looks are fixed for the whole video. A flashback uses `light: "warm"`.
 - Reveal: go close, `still`, let the face change. Climax: shorter shots, `bulb` light.
 - CTA lines: a quiet shot, nothing new to follow.
+- Bubbles and cards: a handful per episode at the lines that matter (the hook question, the accusation, the reveal line, a time jump). Too many turn a story into a comic strip and pull eyes off faces.
 - Vary the opening shot, sets and thumbnail layout from video to video, so the channel does not look mass-produced from one template.
 
 ## 6. RENDER — run it
 
 1. `render.py <video folder> --check` validates the shot list against `timings.json` and prints pacing notes.
-2. `--preview` writes `preview_01.png`, `preview_02.png` and so on (a shot with movement shows a before and an after picture). **Look at every page** and fix what reads wrong: wrong face, people overlapping, a hidden prop, a floating person, a palette that contradicts the beat. Then show it to the user and stop for approval: this is the visual lock for the episode.
+2. `--preview` writes (pictures only, no texts) `preview_01.png`, `preview_02.png` and so on (a shot with movement shows a before and an after picture). **Look at every page** and fix what reads wrong: wrong face, people overlapping, a hidden prop, a floating person, a palette that contradicts the beat. Then show it to the user and stop for approval: this is the visual lock for the episode.
 3. `--draft` (640×360, 12 fps) if movement needs checking, then no flag for `video.mp4` (1920×1080, `fps` from config, default 24). A full episode can take an hour or more, longer than a normal command may run: **start it in the background** and check on it. If it stops, run it again; finished shots are kept in `render_cache/`, and after a correction only changed shots are rendered again. `--workers N` limits processor use.
 4. Do not report it done until the file exists. Then run the CHECK passes from `production-and-render-check.md`; at minimum extract frames from the opening, the reveal and the end (`ffmpeg -ss 5 -i video.mp4 -frames:v 1 check.png`), look at them, and confirm with ffprobe that resolution, frame rate, duration and the audio stream match the plan. Playback with sound is **not checked** until the user watches it.
 

@@ -85,5 +85,30 @@ class ProductionTests(unittest.TestCase):
         self.assertEqual(cfg["target_minutes"], [25, 35])
         self.assertTrue(cfg["per_video_credit_cap"] > 0)
 
+try:
+    import skia  # noqa: F401  (the renderer needs skia-python and numpy)
+    render = load("render", "render.py")
+except Exception:
+    render = None
+
+@unittest.skipIf(render is None, "skia-python/numpy not installed")
+class RendererTests(unittest.TestCase):
+    def test_bad_texts_talk_and_split_are_reported(self):
+        sh = {"from": 1, "to": 2, "set": "room", "actors": [{"id": "a", "talk": [5]}],
+              "texts": [{"on": 1, "text": "x", "by": "nobody"}], "split": {"with": {"set": "nowhere"}}}
+        errors = []
+        render.check_extras(sh, "shot 1", {"a": {"type": "man"}}, errors)
+        self.assertEqual(len(errors), 3)
+
+    def test_mouth_opens_and_pauses(self):
+        values = [render.mouth_flap(f / 24) for f in range(96)]
+        self.assertGreater(max(values), 3)
+        self.assertIn(0.0, values)
+
+    def test_split_layout(self):
+        sh = {"split": {"with": {}}}
+        self.assertEqual(render.split_boxes(sh, 1920, 1080)[1], (960, 0, 960, 1080))
+        self.assertEqual(render.split_boxes(sh, 1080, 1920)[1], (0, 960, 1080, 960))
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

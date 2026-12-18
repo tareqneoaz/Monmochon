@@ -7,6 +7,8 @@
   python render.py <video folder>                      final 1920x1080 video.mp4
   python render.py <video folder> --short 1 9          vertical Short from sentences 1-9, captions burned in
                                   [--hook "words"]     headline at the top of the Short
+Shot extras: outlines ("style" block), "texts" (pop-in speech bubbles and text cards), "talk"
+(mouth movement for spoken dialogue) and "split" (two places on screen at once).
 """
 import argparse, json, math, multiprocessing, os, shutil, subprocess, tempfile, time, unicodedata
 from concurrent.futures import ProcessPoolExecutor
@@ -26,6 +28,11 @@ SCALE = 1.1
 DOOR_SETS = ("room", "courtyard")
 ACTOR_CHANGE = ("on", "at", "delay", "over", "face", "arms", "holds", "turn", "look", "tilt", "walk_to", "show")
 SHOT_CHANGE = ("on", "at", "delay", "over", "door", "lift")
+TEXT_STYLES = ("bubble", "card")
+TEXT_KEYS = ("on", "at", "delay", "until", "for", "text", "style", "by", "where", "talk", "_t", "_end")
+WHERES = ("top", "center", "bottom", "left", "right")
+OUTLINE = 3.5                    # default outline width, in picture units (1920 wide)
+OUTLINE_COLOUR = "#141018"
 SECONDS = {"face": 0.35, "arms": 0.7, "turn": 0.5, "look": 0.4, "tilt": 0.6, "door": 1.3, "lift": 1.2}
 
 
@@ -82,7 +89,17 @@ def actor_state(a, person, t):
                 st["walk"] = math.pi * abs(dist) * done / (120 * SCALE * person.scale)
                 st["turn"], st["look"] = 0.75 * st["dir"], 0.6 * st["dir"]
             st["x"] += (c["walk_to"] - st["x"]) * done
+    if any(x <= t < y for x, y in a.get("_talk", [])):
+        st["face"] = list(st["face"])
+        st["face"][4] = max(st["face"][4], mouth_flap(t))
     return st
+
+
+def mouth_flap(t):
+    """Simple open-close mouth for a line of dialogue: syllable-like, with short pauses."""
+    if math.sin(t * 2.9) + 0.5 * math.sin(t * 5.3) > 1.15:      # a brief pause between words
+        return 0.0
+    return 4.0 + 6.0 * abs(math.sin(t * 10.5) * (0.65 + 0.35 * math.sin(t * 3.7)))
 
 
 def door_state(sh, t):
@@ -103,13 +120,20 @@ def lift_state(sh, t):
     return 0.0
 
 
+def panels(sh):
+    """The shot itself and, in a split shot, its second picture."""
+    return [sh] + ([sh["split"]["with"]] if isinstance(sh.get("split"), dict) and "with" in sh["split"] else [])
+
+
 def changes_of(sh):
-    return list(sh.get("changes", [])) + [c for a in sh.get("actors", []) for c in a.get("changes", [])]
+    return [c for p in panels(sh) for c in p.get("changes", [])] + \
+        [c for p in panels(sh) for a in p.get("actors", []) for c in a.get("changes", [])]
 
 
 def resolve_times(data, spans, timings):
     """Turn "on": sentence number (or "at": seconds into the shot) into absolute seconds."""
     start = {s["i"]: s["start"] for s in timings["sentences"]} if timings else {}
+    end = {s["i"]: s["end"] for s in timings["sentences"]} if timings else {}
     for sh, (a, b) in zip(data["shots"], spans):
         for actor in sh.get("actors", []):
             if actor.get("move"):                       # older form: walk during the whole shot
@@ -122,6 +146,20 @@ def resolve_times(data, spans, timings):
             else:
                 base = a + c.get("at", 0.0)
             c["_t"] = base + c.get("delay", 0.0)
+        for tx in sh.get("texts", []):
+            on = tx.get("on", first)
+            begin = (start.get(on, a) if "at" not in tx else a + tx["at"]) + tx.get("delay", 0.0)
+            if "for" in tx:
+                stop = begin + tx["for"]
+            else:
+                stop = end.get(tx.get("until", on), b)
+            tx["_t"], tx["_end"] = round(max(a, begin), 3), round(min(b, max(begin + 0.8, stop)), 3)
+        actors = {x["id"]: x for p in panels(sh) for x in p.get("actors", [])}
+        for x in actors.values():
+            x["_talk"] = [[round(start.get(n, a), 3), round(end.get(n, b), 3)] for n in x.get("talk", [])]
+        for tx in sh.get("texts", []):
+            if tx.get("style", "bubble") == "bubble" and tx.get("by") in actors and tx.get("talk", True):
+                actors[tx["by"]]["_talk"].append([tx["_t"], tx["_end"]])
 
 
 def check_changes(sh, name, errors):
@@ -156,6 +194,12 @@ def check_changes(sh, name, errors):
 # ------------------------------------------------------------ loading and checking
 def load(folder):
     data = read_json(folder / "shots.json")
+    style = data.get("style", {})
+    width = float(style.get("outline", OUTLINE))
+    colour = style.get("outline_color", OUTLINE_COLOUR)
+    for sh in data.get("shots", []) + data.get("thumbnails", []):
+        for panel in panels(sh):
+            panel["_outline"], panel["_outline_color"] = width, colour
     people = {k: kit.Person(v, seed=i + 1) for i, (k, v) in enumerate(data.get("cast", {}).items())}
     return data, people
 
@@ -190,6 +234,47 @@ def check_shot(sh, name, cast, errors):
         errors.append(f"{name}: focus '{sh['focus']}' is not an actor in this shot")
 
 
+def check_extras(sh, name, cast, errors):
+    """texts, talk and split."""
+    first, last = sh.get("from"), sh.get("to", sh.get("from"))
+    split = sh.get("split")
+    if split is not None:
+        if not isinstance(split, dict) or not isinstance(split.get("with"), dict):
+            errors.append(f"{name}: split needs {{\"with\": {{...a second picture: set, light, frame, actors...}}}}")
+        else:
+            if split["with"].get("split") or split["with"].get("texts"):
+                errors.append(f"{name}: the split picture cannot have its own split or texts")
+            if split.get("dir", "auto") not in ("auto", "side", "stack"):
+                errors.append(f"{name}: split dir is auto, side or stack")
+            check_shot(split["with"], f"{name} split", cast, errors)
+            check_changes(dict(split["with"], **{"from": first, "to": last}), f"{name} split", errors)
+    ids = {a.get("id") for p in panels(sh) for a in p.get("actors", [])}
+    for p in panels(sh):
+        for a in p.get("actors", []):
+            for n in a.get("talk", []):
+                if first is not None and not (isinstance(n, int) and first <= n <= last):
+                    errors.append(f"{name} actor {a.get('id')}: talk lists sentence {n}, outside {first}-{last}")
+    for k, tx in enumerate(sh.get("texts", []), 1):
+        who = f"{name} text {k}"
+        for key in tx:
+            if key not in TEXT_KEYS:
+                errors.append(f"{who}: unknown key '{key}' (use: {', '.join(TEXT_KEYS[:-2])})")
+        if not str(tx.get("text", "")).strip():
+            errors.append(f"{who}: needs 'text'")
+        elif len(str(tx["text"])) > 70:
+            errors.append(f"{who}: keep on-screen text under about 70 characters (a short line, not a paragraph)")
+        style = tx.get("style", "bubble")
+        if style not in TEXT_STYLES:
+            errors.append(f"{who}: style must be bubble or card")
+        if style == "bubble" and tx.get("by") not in ids:
+            errors.append(f"{who}: a bubble needs 'by': an actor in this shot")
+        if tx.get("where", "top") not in WHERES:
+            errors.append(f"{who}: where must be one of {', '.join(WHERES)}")
+        for key in ("on", "until"):
+            if key in tx and first is not None and not first <= tx[key] <= last:
+                errors.append(f"{who}: {key} sentence {tx[key]} is outside the shot ({first}-{last})")
+
+
 def check(data, timings):
     errors, warnings = [], []
     cast = data.get("cast", {})
@@ -206,6 +291,7 @@ def check(data, timings):
     for n, sh in enumerate(shots, 1):
         check_shot(sh, f"shot {n}", cast, errors)
         check_changes(sh, f"shot {n}", errors)
+        check_extras(sh, f"shot {n}", cast, errors)
     for n, th in enumerate(data.get("thumbnails", []), 1):
         check_shot(th, f"thumbnail {n}", cast, errors)
     if timings and shots:
@@ -261,7 +347,7 @@ def focus_point(sh, people, t=0.0):
     return head_at(a, people, t)
 
 
-def camera(sh, people, prog, vertical, side=None, thumb=False, t=0.0):
+def camera(sh, people, prog, vertical, side=None, thumb=False, t=0.0, aspect=None):
     frame = sh.get("frame", "medium")
     fx, fy = focus_point(sh, people, t)
     z, cx, cy = 1.0, 960.0, 540.0
@@ -286,7 +372,7 @@ def camera(sh, people, prog, vertical, side=None, thumb=False, t=0.0):
         z *= 1.08
         cx += (1 if move == "pan_right" else -1) * 110 * (e - 0.5) / max(1.0, z * 0.7)
     vh = kit.H / z
-    vw = vh * (9 / 16 if vertical else 16 / 9)
+    vw = vh * (aspect or (9 / 16 if vertical else 16 / 9))
     if side:                                   # thumbnails: keep faces away from the text
         if frame == "two" and len(sh.get("actors", [])) >= 2:
             xs = [a.get("x", .5) * kit.W for a in sh["actors"][:2]]
@@ -299,7 +385,62 @@ def camera(sh, people, prog, vertical, side=None, thumb=False, t=0.0):
     return cx, cy, vw, vh
 
 
+def outlined(cv, sh, draw):
+    """Draw something with a clean dark outline around its silhouette. `draw` takes a canvas.
+
+    The drawing is recorded once in screen space, stamped in the outline colour in a small ring
+    around itself, then drawn normally on top: far faster than a pixel dilation filter."""
+    width = sh.get("_outline", OUTLINE)
+    if width <= 0:
+        draw(cv)
+        return
+    m = cv.getTotalMatrix()
+    rec = skia.PictureRecorder()
+    rc = rec.beginRecording(skia.Rect.MakeLTRB(-8000, -8000, 12000, 12000))
+    rc.setMatrix(m)
+    draw(rc)
+    pic = rec.finishRecordingAsPicture()
+    d = width * max(0.05, abs(m.getScaleX()))         # outline width in screen pixels
+    ink = skia.Paint(ColorFilter=skia.ColorFilters.Blend(kit.col(sh.get("_outline_color", OUTLINE_COLOUR)),
+                                                          skia.BlendMode.kSrcIn))
+    cv.save()
+    cv.resetMatrix()
+    cv.saveLayer(pic.cullRect().makeOutset(d + 2, d + 2), ink)
+    for k in range(12):
+        a = k * math.pi / 6
+        cv.save()
+        cv.translate(d * math.cos(a), d * math.sin(a))
+        cv.drawPicture(pic)
+        cv.restore()
+    cv.restore()
+    cv.drawPicture(pic)
+    cv.restore()
+
+
+def split_boxes(sh, ow, oh):
+    """Where the two pictures of a split shot go: side by side, or one above the other."""
+    d = sh["split"].get("dir", "auto")
+    if d == "side" or (d == "auto" and ow >= oh):
+        return [(0, 0, ow / 2, oh), (ow / 2, 0, ow / 2, oh)]
+    return [(0, 0, ow, oh / 2), (0, oh / 2, ow, oh / 2)]
+
+
 def compose(cv, sh, people, prog, t, ow, oh, hero, vertical=False, thumb=False, side=None):
+    if isinstance(sh.get("split"), dict) and not thumb:
+        cv.clear(kit.col("#0b0e15"))
+        for panel, (x, y, w, h) in zip(panels(sh), split_boxes(sh, ow, oh)):
+            cv.save()
+            cv.clipRect(skia.Rect.MakeXYWH(x, y, w, h))
+            cv.translate(x, y)
+            compose(cv, {k: v for k, v in panel.items() if k != "split"}, people, prog, t, w, h, hero,
+                    vertical=w < h * 1.2)
+            cv.restore()
+        gap = max(4, ow // 240)
+        line = skia.Paint(Color=kit.col("#0b0e15"))
+        x, y, w, h = split_boxes(sh, ow, oh)[1]
+        cv.drawRect(skia.Rect.MakeXYWH(x - gap / 2, y, gap, h) if x else
+                    skia.Rect.MakeXYWH(0, y - gap / 2, w, gap), line)
+        return
     pal = kit.Pal(sh.get("light", "lamp"))
     fx = sh.get("fx", [])
     cv.clear(kit.col(pal.wall))
@@ -311,14 +452,14 @@ def compose(cv, sh, people, prog, t, ow, oh, hero, vertical=False, thumb=False, 
         cv.translate(0, lift_state(sh, t))
         kind = sh["prop"]
         skin = sh.get("skin", "#c98a63")
-        kit.draw_prop(cv, kind, 0, 0, 4.6, sh.get("hero", kind == hero), t)
+        outlined(cv, sh, lambda c: kit.draw_prop(c, kind, 0, 0, 4.6, sh.get("hero", kind == hero), t))
         if sh.get("hands", True):
             for sx in (-1, 1):
                 kit.line(cv, f"M {sx*520} 640 Q {sx*420} 360 {sx*250} 215", kit.shade(skin, 0.12), 120)
                 kit.oval(cv, sx * 235, 200, 92, 72, skin)
         cv.restore()
     else:
-        cx, cy, vw, vh = camera(sh, people, prog, vertical, side, thumb, t)
+        cx, cy, vw, vh = camera(sh, people, prog, vertical, side, thumb, t, ow / oh)
         s = oh / vh
         cv.save()
         cv.translate(ow / 2, oh / 2); cv.scale(s, s)
@@ -340,9 +481,10 @@ def compose(cv, sh, people, prog, t, ow, oh, hero, vertical=False, thumb=False, 
                 return
             ax = st["x"] * kit.W
             held = (st["holds"], a.get("hero", st["holds"] == hero)) if st["holds"] else None
-            people[a["id"]].draw(cv, ax, kit.GROUND["stand"], SCALE, a.get("pose", "stand"), st["face"],
-                                 (st["pts"], st["at"]), st["look"], st["tilt"], st["facing"], t,
-                                 -1 if lx < ax else 1, held, st["turn"], st["walk"], st["dir"])
+            outlined(cv, sh, lambda c: people[a["id"]].draw(
+                c, ax, kit.GROUND["stand"], SCALE, a.get("pose", "stand"), st["face"],
+                (st["pts"], st["at"]), st["look"], st["tilt"], st["facing"], t,
+                -1 if lx < ax else 1, held, st["turn"], st["walk"], st["dir"]))
         in_hand = {st["holds"] for st in states.values() if st["visible"]}
         for a in actors:
             if not a.get("front"):
@@ -355,8 +497,9 @@ def compose(cv, sh, people, prog, t, ow, oh, hero, vertical=False, thumb=False, 
         for pr in sh.get("props", []):
             if pr.get("pickup") and pr["type"] in in_hand:
                 continue
-            kit.draw_prop(cv, pr["type"], pr.get("x", 0.5) * kit.W, pr.get("y", 0.72) * kit.H,
-                          pr.get("size", 1.0), pr.get("hero", pr["type"] == hero), t)
+            outlined(cv, sh, lambda c, pr=pr: kit.draw_prop(
+                c, pr["type"], pr.get("x", 0.5) * kit.W, pr.get("y", 0.72) * kit.H,
+                pr.get("size", 1.0), pr.get("hero", pr["type"] == hero), t))
         kit.glow(cv, pal, lx, ly, strength=flick * (0.12 if thumb else 0.28))   # light spill on people
         if sh.get("frame") == "close" or thumb:                   # faces must read on a phone
             hx, hy = focus_point(sh, people, t)
@@ -486,11 +629,112 @@ def thumbnails(folder, data, people, font):
     print("Check each at phone size: face bright, clash clear, words readable.")
 
 
+# ------------------------------------------------------------ pop-in texts (speech bubbles, cards)
+def screen_head(sh, people, who, t, prog, ow, oh):
+    """Where the top of a speaker's head is on screen, or None if they are not visible."""
+    for panel, (bx, by, bw, bh) in zip(panels(sh), split_boxes(sh, ow, oh) if isinstance(sh.get("split"), dict)
+                                       else [(0, 0, ow, oh)]):
+        actor = next((a for a in panel.get("actors", []) if a.get("id") == who), None)
+        if actor is None or panel.get("frame") == "insert":
+            continue
+        cx, cy, vw, vh = camera(panel, people, prog, bw < bh * 1.2, t=t, aspect=bw / bh)
+        hx, hy = head_at(actor, people, t)
+        k = SCALE * people[who].scale
+        z = bh / vh
+        sy = lambda wy: by + bh / 2 + (wy - cy) * z
+        # head top, the line above the brows a bubble may reach, and the chin (beard included)
+        return (bx + bw / 2 + (hx - cx) * z, sy(hy - 80 * k), sy(hy - 35 * k), sy(hy + 95 * k),
+                (bx, by, bw, bh))
+    return None
+
+
+def text_events(sh, people, a, b, part_start, ow, oh, font):
+    """ASS events for the shot's texts, timed from the start of this rendered part."""
+    events, size = [], max(10, round(ow * 0.058 if ow < oh else oh * 0.052))
+    safe_top = oh * 0.15 if ow < oh else 14          # a vertical Short keeps its hook headline clear
+    for tx in sh.get("texts", []):
+        t0, t1 = tx["_t"] - part_start, tx["_end"] - part_start
+        if t1 <= 0:
+            continue
+        text = str(tx["text"]).replace("\n", " ").replace("{", "(").replace("}", ")")
+        z = type_size(font, size)
+        per_line = max(8, int((ow * 0.80 - z * 1.2) / (z * 0.50)))
+        rows = []
+        for word in text.split():
+            if rows and letters(rows[-1] + " " + word) <= per_line:
+                rows[-1] += " " + word
+            else:
+                rows.append(word)
+        text = "\\N".join(rows)
+        width = max(letters(r) for r in rows) * z * 0.50 + z * 1.2
+        height = len(rows) * z * 1.25 + z * 0.8
+        pop = f"\\fscx45\\fscy45\\t(0,160,\\fscx106\\fscy106)\\t(160,240,\\fscx100\\fscy100)"
+        fade = "\\fad(0,180)"
+        style = tx.get("style", "bubble")
+        where = tx.get("where", "top")
+        if style == "bubble":
+            prog = (tx["_t"] - a) / max(0.01, b - a)
+            head = screen_head(sh, people, tx["by"], tx["_t"], prog, ow, oh)
+            tail_up = False
+            if head:
+                hx, hy, hair, chin, (bx, by, bw, bh) = head
+                w = min(width, bw * 0.92)
+                x = min(max(hx, bx + w / 2 + 12), bx + bw - w / 2 - 12)
+                floor = by + bh - height - 14 - (oh * 0.25 if ow < oh else 0)    # clear of Short captions
+                gap = oh * 0.04
+                y = min(max(hy - gap - height, by + 14, safe_top), floor)
+                if y + height + gap * 0.7 > hair and chin + gap <= floor:
+                    y, tail_up = chin + gap, True         # it would cover the face: hang it below the chin
+                tail_x = min(max(hx, x - w / 2 + 30), x + w / 2 - 30) - x
+            else:                                  # speaker off screen: plain bubble at the top
+                w, x, y, tail_x = min(width, ow * 0.9), ow / 2, max(oh * 0.06, safe_top), None
+            r = min(oh * 0.026, height / 2)
+            l, rt, bot = -w / 2, w / 2, height
+            shape = f"m {l + r:.0f} 0 "
+            if tail_x is not None and tail_up:
+                tl = oh * 0.028
+                shape += f"l {tail_x - tl / 2:.0f} 0 l {tail_x:.0f} {-tl:.0f} l {tail_x + tl / 2:.0f} 0 "
+            shape += (f"l {rt - r:.0f} 0 b {rt:.0f} 0 {rt:.0f} 0 {rt:.0f} {r:.0f} "
+                      f"l {rt:.0f} {bot - r:.0f} b {rt:.0f} {bot:.0f} {rt:.0f} {bot:.0f} {rt - r:.0f} {bot:.0f} ")
+            if tail_x is not None and not tail_up:
+                tl = oh * 0.028
+                shape += f"l {tail_x + tl / 2:.0f} {bot:.0f} l {tail_x:.0f} {bot + tl:.0f} l {tail_x - tl / 2:.0f} {bot:.0f} "
+            shape += (f"l {l + r:.0f} {bot:.0f} b {l:.0f} {bot:.0f} {l:.0f} {bot:.0f} {l:.0f} {bot - r:.0f} "
+                      f"l {l:.0f} {r:.0f} b {l:.0f} 0 {l:.0f} 0 {l + r:.0f} 0")
+            org = f"\\org({x:.0f},{y + height:.0f})"
+            events.append(f"Dialogue: 2,{ass_time(max(0, t0))},{ass_time(t1)},S,{{\\an7\\pos({x:.0f},{y:.0f}){org}"
+                          f"\\bord{max(1, round(oh * 0.0045))}\\shad0\\1c&H00F2F6F8&\\3c&H00181014&{pop}{fade}\\p1}}{shape}\n")
+            events.append(f"Dialogue: 3,{ass_time(max(0, t0))},{ass_time(t1)},S,{{\\an5\\pos({x:.0f},{y + height / 2:.0f}){org}"
+                          f"\\q2\\bord0\\shad0\\1c&H00241A1C&\\fs{z}{pop}{fade}}}{text}\n")
+        else:                                      # card: a dark rounded label, for time, place or a key word
+            top = max(oh * 0.10, safe_top)
+            ys = {"top": top, "center": oh * 0.45, "bottom": oh * 0.70, "left": top, "right": top}
+            xs = {"left": ow * 0.06 + width / 2, "right": ow * 0.94 - width / 2}
+            x, y = xs.get(where, ow / 2), ys[where]
+            r = min(18, height / 2)
+            l, rt, bot = -width / 2, width / 2, height
+            shape = (f"m {l + r:.0f} 0 l {rt - r:.0f} 0 b {rt:.0f} 0 {rt:.0f} 0 {rt:.0f} {r:.0f} l {rt:.0f} {bot - r:.0f} "
+                     f"b {rt:.0f} {bot:.0f} {rt:.0f} {bot:.0f} {rt - r:.0f} {bot:.0f} l {l + r:.0f} {bot:.0f} "
+                     f"b {l:.0f} {bot:.0f} {l:.0f} {bot:.0f} {l:.0f} {bot - r:.0f} l {l:.0f} {r:.0f} b {l:.0f} 0 {l:.0f} 0 {l + r:.0f} 0")
+            org = f"\\org({x:.0f},{y + height / 2:.0f})"
+            events.append(f"Dialogue: 2,{ass_time(max(0, t0))},{ass_time(t1)},S,{{\\an7\\pos({x:.0f},{y:.0f}){org}"
+                          f"\\bord{max(1, round(oh * 0.0037))}\\shad0\\1c&H00281C14&\\1a&H20&\\3c&H0066D1FF&{pop}{fade}\\p1}}{shape}\n")
+            events.append(f"Dialogue: 3,{ass_time(max(0, t0))},{ass_time(t1)},S,{{\\an5\\pos({x:.0f},{y + height / 2:.0f}){org}"
+                          f"\\q2\\bord0\\shad0\\1c&H00FFFFFF&\\fs{z}{pop}{fade}}}{text}\n")
+    return events
+
+
 def render_part(job):
     """Render the frames of one shot to its own file. Runs in a separate process."""
     sh, prev, cast, hero, a, b, frames, p, out = job
     people = {k: kit.Person(v, seed=i + 1) for i, (k, v) in enumerate(cast.items())}
     w, h, fps = p["w"], p["h"], p["fps"]
+    overlay = []
+    if sh.get("texts"):
+        overlay = text_events(sh, people, a, b, p["start"] + frames[0] / fps, w, h, p["font"])
+    if overlay:
+        ass = out.with_suffix(".ass")
+        ass_file(ass, w, h, p["font"], overlay, 60)
     canvas, before = Canvas(w, h), None
     if sh.get("transition") == "dissolve" and prev is not None:
         before = Canvas(w, h)
@@ -498,9 +742,10 @@ def render_part(job):
     tmp = out.with_name(out.stem + ".tmp.mp4")
     log = out.with_suffix(".log")
     cmd = ["ffmpeg", "-y", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{w}x{h}", "-r", str(fps), "-i", "-",
-           "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-threads", "2", str(tmp)]
+           *(["-vf", f"ass={out.stem}.ass:fontsdir=../fonts"] if overlay else []),
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-threads", "2", tmp.name]
     with log.open("wb") as err:
-        proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=err, stdout=subprocess.DEVNULL)
+        proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=err, stdout=subprocess.DEVNULL, cwd=out.parent)
         for f in range(*frames):
             t = p["start"] + f / fps
             px = canvas.draw(sh, people, (t - a) / max(0.01, b - a), t, w, h, hero, vertical=p["vertical"])
@@ -525,6 +770,8 @@ def render_part(job):
         return log.read_text(errors="replace")[-1200:]
     tmp.replace(out)
     log.unlink()
+    if overlay:
+        out.with_suffix(".ass").unlink(missing_ok=True)
     return None
 
 
@@ -533,7 +780,8 @@ def code_version():
     return sha((here / "kit.py").read_text(encoding="utf-8"), (here / "render.py").read_text(encoding="utf-8"))
 
 
-def video(folder, data, people, spans, timings, out, w, h, fps, vertical=False, start=0.0, end=None, workers=None):
+def video(folder, data, people, spans, timings, out, w, h, fps, vertical=False, start=0.0, end=None, workers=None,
+          font="Hind Siliguri"):
     audio = folder / "final_audio.wav"
     if not audio.exists():
         audio = folder / "voice.wav"
@@ -559,12 +807,13 @@ def video(folder, data, people, spans, timings, out, w, h, fps, vertical=False, 
 
     cache = folder / "render_cache" / out.stem
     cache.mkdir(parents=True, exist_ok=True)
+    copy_fonts(folder / "render_cache")
     version, jobs, parts = code_version(), [], []
     for n, f0, f1 in ranges:
         a, b = spans[n]
         prev = shots[n - 1] if n and shots[n].get("transition") == "dissolve" else None
         p = {"w": w, "h": h, "fps": fps, "vertical": vertical, "start": start, "total": total,
-             "fade_out": end == total and n == len(shots) - 1}
+             "fade_out": end == total and n == len(shots) - 1, "font": font}
         name = sha(version, json.dumps([shots[n], prev, cast, hero, a, b, f0, f1, p], sort_keys=True)) + ".mp4"
         parts.append(cache / name)
         if not (cache / name).exists():
@@ -625,7 +874,7 @@ def short(folder, data, people, spans, timings, font, first, last, hook=None, wo
         die("a Short must be 3 minutes or less")
     out = folder / f"short_{first}_{last}.mp4"
     raw = folder / f"raw_{first}_{last}.mp4"
-    video(folder, data, people, spans, timings, raw, 1080, 1920, 24, True, start, end, workers)
+    video(folder, data, people, spans, timings, raw, 1080, 1920, 24, True, start, end, workers, font)
     events = caption_events(sent, first, last, start)
     if hook:
         events.append(f"Dialogue: 1,{ass_time(0)},{ass_time(end-start)},S,"
@@ -681,10 +930,11 @@ def main():
     if args.short:
         short(folder, data, people, spans, timings, cfg["font"], *args.short, args.hook, args.workers)
     elif args.draft:
-        video(folder, data, people, spans, timings, folder / "draft.mp4", 640, 360, 12, workers=args.workers)
+        video(folder, data, people, spans, timings, folder / "draft.mp4", 640, 360, 12, workers=args.workers,
+              font=cfg["font"])
     else:
         video(folder, data, people, spans, timings, folder / "video.mp4", 1920, 1080, cfg["fps"],
-              workers=args.workers)
+              workers=args.workers, font=cfg["font"])
 
 
 if __name__ == "__main__":
