@@ -20,7 +20,7 @@ Record only decisions the user approved (or an auto-run committed). Never change
 | 2026-12-18 | Voice audition | Sabbir only (Bengali-verified male, eleven_v4) | approved | 350 credits spent; balance ≈ 104,864 |
 | 2026-12-18 | Narrator voice | Sabbir (ElevenLabs 7PQ3ZU3VrV7ztRHM5ME7) set in studio/config.json | approved | user: "Sabbir রাখো" |
 | 2026-12-18 | Full narration | Sabbir + 7 delivery tags (tags.json); 4,378 credits actual (dry-run upper estimate 10,441); 12:19, 143 wpm | approved | user: "Add tags then generate"; listened and approved: "Narration approved" |
-| 2026-12-18 | Sound plan | Signature: phone buzz (4×) → ring at the end; 3 beds, 16 effects, esraj + tanpura score (6 sections, 170 s), silences at 4:21 and 11:25; dry run ≤ 5,553 credits | pending | studio/videos/002-ochena-taka/sound_plan.json |
+| 2026-12-18 | Sound plan | Signature: phone buzz (4×) → ring at the end; 3 beds, 16 effects, esraj + tanpura score (6 sections, 170 s), silences at 4:21 and 11:25; 5,553 credits spent | approved (generated) | studio/videos/002-ochena-taka/sound_plan.json |
 
 ## Change log
 - 2026-12-18: ledger created at Stage 0.
@@ -38,3 +38,4 @@ Record only decisions the user approved (or an auto-run committed). Never change
 - 2026-12-18: Sabbir chosen. Full narration dry run: up to 10,379 credits (account shows 105,060 left). Awaiting approval.
 - 2026-12-18: Narration generated (12:19). CLAUDE.md added with standing rules.
 - 2026-12-18: Narration approved by the user (12:19). Timings in timings.json are now the master timeline.
+- 2026-12-18: Sounds and score generated (5,553 credits). Full mix made; engine mixer stopped at −21.1 LUFS, so a gentle compressor (2.5:1) + two-pass loudnorm brought it to −15.0 LUFS, −1.4 dBTP. Test section 5:20–7:00 sent; awaiting the user's listening notes.
