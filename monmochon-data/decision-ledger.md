@@ -41,3 +41,4 @@ Record only decisions the user approved (or an auto-run committed). Never change
 - 2026-12-18: Narration approved by the user (12:19). Timings in timings.json are now the master timeline.
 - 2026-12-18: Sounds and score generated (5,553 credits). Full mix made; engine mixer stopped at −21.1 LUFS, so a gentle compressor (2.5:1) + two-pass loudnorm brought it to −15.0 LUFS, −1.4 dBTP. Test section 5:20–7:00 sent; awaiting the user's listening notes.
 - 2026-12-18: Test mix approved. Full mixed audio sent to the user. Next: the visual prototype.
+- 2026-12-18: Visual prototype made, no credits: 15 s gate scene (576.8–591.8 s, sentences 226–231), hand-built SVG + Playwright frames + ffmpeg, with the approved mix. Code in prototype/ (scene.js, render.js); the MP4 and stills were sent to the user. The engine's render.py (skia, not installed here) was not tried. Awaiting the user's review of the look and the D3 pipeline choice.
