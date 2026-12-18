@@ -14,6 +14,7 @@ Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Run
 | Film | **approved** (2026-12-18): hand-drawn SVG, 103 shots, 12:21.7, 1080p24 |
 | Stage 10 render check | **passed** (2026-12-18): stories/002/render-check.md |
 | Stage 11 publish pack | **approved** (2026-12-18): studio/videos/002-ochena-taka/upload.md |
+| Shorts S1–S3 | **approved** (2026-12-18): shorts-plan.md; files sent to the owner |
 
 ## Approved decisions
 - Stage-gated workflow with this skill.
@@ -53,4 +54,4 @@ None (no analytics supplied).
 Story 002 script v2 (approved, locked): 1,760 Bengali words ≈ 14.1 min at 125 wpm (estimate). 11 scenes, with a flash-forward cold open. Audit PASS (average 8.33; Bengali quality 7, originality 7). v1 (8.0) was revised on the user's editor notes. Files: stories/002/script.txt (voice copy), script-master.md (scenes, pronunciation, dialect, facts), audit.md.
 
 ## Exact next action
-The publish pack is ready (studio/videos/002-ochena-taka/upload.md, thumbnail_T1.jpg, thumbnail_T2.jpg). Next: the owner approves the pack and uploads (Claude doesn't upload), then the archive line goes into studio/archive.txt. Stage 12 starts when the 7-day and 28-day YouTube Studio figures arrive. The master video.mp4 is local only.
+Story 002 is complete: the film, the publish pack and 3 Shorts are all approved and sent. The owner uploads the film (upload.md checklist) and posts the Shorts on day 0, +2 and +4. Then add the archive line to studio/archive.txt. Stage 12 starts with the 7-day and 28-day YouTube Studio figures. The master video.mp4 and the Shorts exist only in the session container and in the copies sent to the owner.
