@@ -8,7 +8,7 @@ Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Run
 |---|---|
 | G1 Topic | **approved**: C2 widow / unknown monthly money (2026-12-18) |
 | G2 Story design | **approved** (2026-12-18) |
-| G3 Script | **awaiting user** (stories/002/script-master.md; audit PASS 8.0) |
+| G3 Script | **awaiting user** on v2 (REVISE applied; audit PASS 8.33) |
 | Packaging lock | not reached |
 | Production lock | not reached |
 
@@ -46,7 +46,7 @@ None yet.
 None (no analytics supplied).
 
 ## Script (Stage 6–7)
-Story 002 script: 1,579 Bengali words ≈ 12.6 min at 125 wpm (estimate). 11 scenes. Audit PASS at the skill default (average 8.0, no gate failed; Bengali quality 7, originality 7). Files: stories/002/script.txt (voice copy), script-master.md (scenes, pronunciation, dialect, facts), audit.md.
+Story 002 script v2: 1,765 Bengali words ≈ 14.1 min at 125 wpm (estimate). 11 scenes, with a flash-forward cold open. Audit PASS (average 8.33; Bengali quality 7, originality 7). v1 (8.0) was revised on the user's editor notes. Files: stories/002/script.txt (voice copy), script-master.md (scenes, pronunciation, dialect, facts), audit.md.
 
 ## Exact next action
 User answers G3 on the script. On APPROVE → Stage 8 packaging (titles, thumbnail, description) for the packaging lock. Production (voice, sound, video) waits for the production lock.

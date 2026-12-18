@@ -127,3 +127,6 @@ Small loops close before the big one. Every plant (the "আইছে?" line, Sel
 - **The custody line ("মিতু এখানেই থাকবে"):** a social custom voiced by one elder, not a legal claim. It is never tested.
 - **The "Selim alive" thought:** raised and closed in one beat, to respect the viewer and avoid a fake twist.
 - **Runtime:** ~14 min is an estimate at 125 wpm. TTS pace may differ.
+
+## Revision note (G3 round 2, 2026-12-18)
+Added at the user's request: a flash-forward cold open (gate scene, no names). Clarified that Selim volunteered for Nasir's shift and the scaffold failed from a loose bolt (Nasir's guilt is survivor's guilt). Added a Thursday-night sewing exchange before Friday. Beats, characters, reveals and ending are unchanged. See audit.md, round 2.

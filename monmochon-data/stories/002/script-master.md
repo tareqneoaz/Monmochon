@@ -1,46 +1,50 @@
 # গল্প ০০২ — মাস্টার স্ক্রিপ্ট (Stage 6)
 
-Date: 2026-12-18 · Based on: stories/002/architecture.md (G2 approved 2026-12-18) · Length: **1579 Bengali words ≈ 12.6 min at 125 wpm (estimate)** · Status: draft for G3
+Date: 2026-12-18 · Based on: stories/002/architecture.md (G2 approved 2026-12-18) · Length: **1765 Bengali words ≈ 14.1 min at 125 wpm (estimate)** · Status: revision round 2 (user's script-editor notes), for G3
 
 Working title only (packaging is not locked): **প্রতি মাসের পাঁচ তারিখ**. This is fiction; it must never be packaged as a true event.
 
 Format: one block per scene. Columns: time · story function · visual/action · SFX/music · speakers · narration. The clean voice copy is `script.txt`, built from these same narration blocks.
 
 
-## দৃশ্য 1: পাঁচ তারিখ  (0:00–0:45, 93 words)
+## দৃশ্য 1: পাঁচ তারিখ  (0:00–1:18, 162 words)
 
 | | |
 |---|---|
-| Story function | Hook. Opens L1 (who sends?) and L2 (why hidden?). Rehana acts for the first time. |
-| Visual / action | Sewing machine; phone buzzing on the table; SMS close-up (amount in words on screen, no digits read). Neighbour hanging washing beyond a bamboo fence. Rehana stops the wheel by hand. |
+| Story function | Flash-forward cold open (gate, Thursday night; no names) promises a reckoning and an insider who knew. Then hook: opens L1 (who sends?), L2 (why hidden?); money tied to Mitu's schooling. Rehana acts for the first time. |
+| Visual / action | Cold open: tin gate at night, torch beam, a silhouette outside, a woman's shape on the veranda steps (faces unseen). Then: sewing machine; Mitu's class-ten maths book beside it; phone buzzing on the table; SMS close-up (amount in words on screen, no digits read). Neighbour hanging washing beyond a bamboo fence. Rehana stops the wheel by hand. |
 | SFX / music | SFX: machine treadle, phone vibration, bus horn down the line, call cut. Music: none until the call ends, then a low single-note pad. |
 | Speakers | Neighbour (রশিদের মা), shop man (মিজান, unseen) |
 
 **Narration and dialogue**
 
-পাঁচ তারিখ সকালে সেলাই মেশিনের পাশে রাখা ফোনটা কেঁপে উঠল। রেহানা জানত কী এসেছে, তবু খুলে দেখল। ছয় হাজার টাকা ক্যাশ ইন। সেই অচেনা নম্বর। চৌদ্দ মাস ধরে একই নম্বর, একই অঙ্ক, একই তারিখ।
+বৃহস্পতিবার রাতে, এশার পরে, একজন মানুষ টিনের গেটের বাইরে এসে দাঁড়াল। চৌদ্দ মাস ধরে সে এই বাড়িতে টাকা পাঠিয়েছে, কিন্তু একবারও গেটের ভেতরে পা রাখেনি। তাকে ডেকেছিল রেহানা নিজে। আর বারান্দার সিঁড়িতে দাঁড়িয়ে ছিলেন এমন একজন, যিনি সব জানতেন, কিন্তু একটা কথাও বলেননি।
+
+অথচ সেই সপ্তাহের শুরুতেও রেহানা জানত না, টাকাটা কে পাঠায়।
+
+পাঁচ তারিখ সকালে সেলাই মেশিনের পাশে রাখা ফোনটা কেঁপে উঠল। রেহানা জানত কী এসেছে, তবু খুলে দেখল। ছয় হাজার টাকা ক্যাশ ইন। সেই অচেনা নম্বর। চৌদ্দ মাস ধরে একই নম্বর, একই অঙ্ক, একই তারিখ। মেশিনের পাশেই পড়ে ছিল মিতুর দশম শ্রেণির অঙ্ক বই, এই টাকায় কেনা। কোচিংয়ের বেতনও যায় এখান থেকে।
 
 বেড়ার ওপাশে রশিদের মা কাপড় মেলছিলেন। গলা না নামিয়েই পাশের জনকে বললেন, "আজ তো পাঁচ তারিখ। বিধবার ঘরে মাসে মাসে টাকা আসে কোত্থেকে, কে জানে।"
 
-রেহানা মেশিনের চাকা হাত দিয়ে থামাল। চৌদ্দ মাসে এই প্রথম নম্বরটায় ফোন করল। ওপাশে এক পুরুষের গলা, পেছনে বাসের হর্ন।
+রেহানা মেশিনের চাকা হাত দিয়ে থামাল। এই প্রথম সে নম্বরটায় ফোন করল। ওপাশে এক পুরুষের গলা, পেছনে বাসের হর্ন।
 
 "এটা বাসস্ট্যান্ডের বিকাশের দোকান, আপা। কে পাঠাইছে, আমি কী করে বলব?"
 
 লাইন কেটে গেল।
 
 
-## দৃশ্য 2: ফাটল  (0:45–1:58, 152 words)
+## দৃশ্য 2: ফাটল  (1:18–2:43, 177 words)
 
 | | |
 |---|---|
-| Story function | Backstory just in time; plants আইছে? and Selim's phone; gossip reaches Mitu. Opens L4 quietly. |
-| Visual / action | Construction-site silhouette (memory, no gore); coffin arriving; Jobeda folding a prayer mat; paan box opening; tin trunk with lungi and cap; Mitu at the tube well, then at dinner, eyes down. |
+| Story function | Backstory just in time; plants আইছে? and Selim's phone; gossip reaches Mitu. Plants Selim's habit of asking for night shifts (overtime for Mitu). Opens L4 quietly. |
+| Visual / action | Construction-site silhouette, scaffold section giving way (no bodies) (memory, no gore); coffin arriving; Jobeda folding a prayer mat; paan box opening; tin trunk with lungi and cap; Mitu at the tube well, then at dinner, eyes down. |
 | SFX / music | SFX: prayer-mat rustle, paan box lid, tube-well pump. Music: soft, sparse. |
 | Speakers | Jobeda, Mitu |
 
 **Narration and dialogue**
 
-সেলিম সৌদিতে একটা নির্মাণ সাইটে কাজ করত। দেড় বছর আগে রাতের শিফটে ভারা থেকে পড়ে মারা যায়। লাশ দেশে আসতে লেগেছিল পাঁচ সপ্তাহ। সরকার থেকে যে ক্ষতিপূরণ পাওয়া গিয়েছিল, তার পুরোটা গেছে বিদেশ যাওয়ার সময়ের ঋণ শোধ করতে।
+সেলিম সৌদিতে একটা নির্মাণ সাইটে কাজ করত। দেড় বছর আগে এক রাতে বারো তলার ভারার একটা অংশ খুলে পড়ে, সঙ্গে তিনজন শ্রমিক। সেলিম তাদের একজন। রাতের শিফট সেলিম নিজেই চেয়ে নিত। ফোনে বলত, রাতে ওভারটাইম বেশি, মিতুর কোচিংয়ের টাকা ওখান থেকেই আসে। লাশ দেশে আসতে লেগেছিল পাঁচ সপ্তাহ। সরকার থেকে যে ক্ষতিপূরণ পাওয়া গিয়েছিল, তার পুরোটা গেছে বিদেশ যাওয়ার সময়ের ঋণ শোধ করতে।
 
 তারপর এল প্রথম টাকাটা। রেহানা ফোনটা শাশুড়ির সামনে ধরেছিল। জোবেদা খাতুন জায়নামাজ ভাঁজ করতে করতে বলেছিলেন, "আল্লাহ পাঠায়। প্রশ্ন কইরো না।"
 
@@ -51,7 +55,7 @@ Format: one block per scene. Columns: time · story function · visual/action ·
 সেদিন বিকেলে মিতু স্কুল থেকে ফিরে ব্যাগ না নামিয়েই কলপাড়ে গেল। অনেকক্ষণ ধরে মুখে পানি দিল। রাতে ভাতের থালা থেকে চোখ না তুলে বলল, "রুমানা আজ সবার সামনে জিজ্ঞেস করল, আমার নতুন আব্বা কবে আসবে।"
 
 
-## দৃশ্য 3: শুক্রবারের শর্ত  (1:58–3:13, 158 words)
+## দৃশ্য 3: শুক্রবারের শর্ত  (2:43–3:59, 158 words)
 
 | | |
 |---|---|
@@ -81,7 +85,7 @@ Format: one block per scene. Columns: time · story function · visual/action ·
 রেহানা উত্তর দিল না। মেয়েকে সামনে বসিয়ে চুলের বেণি খুলে আবার বাঁধতে লাগল। ফিতাটা দুবার আঙুলে জড়িয়ে গেল।
 
 
-## দৃশ্য 4: উপজেলা সদর  (3:13–4:38, 176 words)
+## দৃশ্য 4: উপজেলা সদর  (3:59–5:23, 176 words)
 
 | | |
 |---|---|
@@ -111,11 +115,11 @@ Format: one block per scene. Columns: time · story function · visual/action ·
 বেঞ্চে বসে থাকতে থাকতে মাথায় একটা অদ্ভুত চিন্তা এল। যদি সেলিম কোনোভাবে... পরের মুহূর্তেই নিজেকে থামাল। জানাজার আগে কাফনের মুখ খুলে দেখেছিল। বাঁ ভুরুর ওপরের ছোট তিলটা। ওই মুখ সে ভুল দেখেনি। মরা মানুষ টাকা পাঠায় না। পাঠায় কোনো জীবিত মানুষ, যে তাকে চেনে।
 
 
-## দৃশ্য 5: নাসির রুম  (4:38–5:57, 165 words)
+## দৃশ্য 5: নাসির রুম  (5:23–6:52, 186 words)
 
 | | |
 |---|---|
-| Story function | Reveal 1: sender is Nasir; reason is guilt (the swapped shift). Closes L1, half of L2. |
+| Story function | Reveal 1: sender is Nasir; reason is survivor's guilt: Selim offered to take the shift, a loose bolt (no one's fault) dropped the scaffold. Closes L1, half of L2. |
 | Visual / action | Night; phone on the floor glowing; tin trunk opened; charging pin missing twice; lock screen photo of Mitu in school uniform; contact name appearing. |
 | SFX / music | SFX: breathing on the line, trunk hinge, charger click, phone boot chime. Music: tender, single instrument after 'নাসির রুম'. |
 | Speakers | Nasir (phone), Rehana |
@@ -148,10 +152,14 @@ Format: one block per scene. Columns: time · story function · visual/action ·
 
 "কেন?"
 
-"ওই রাতের শিফট আমার আছিল, ভাবি। আমার জ্বর, ভাইরে কইছিলাম বদলায়া দিতে। ভাই না করে নাই।"
+"ওই রাতের শিফট আমার আছিল, ভাবি। গায়ে জ্বর। ভাই নিজেই কইল, তুই ঘুমা, ওভারটাইমটা আমি নিই। আমি না করি নাই।"
+
+রেহানা কিছু বলল না।
+
+"ভারার নাট খুইলা গেছিল, ভাবি। আমি থাকলেও খুলত। খালি পড়তাম আমি, ভাই না।"
 
 
-## দৃশ্য 6: মিডপয়েন্ট  (5:57–6:59, 129 words)
+## দৃশ্য 6: মিডপয়েন্ট  (6:52–7:54, 129 words)
 
 | | |
 |---|---|
@@ -177,7 +185,7 @@ Format: one block per scene. Columns: time · story function · visual/action ·
 ফোন রাখার পরও রেহানা ট্রাংকের পাশে বসে রইল। পাশের ঘর থেকে তসবির দানার টুকটুক শব্দ আসছিল। প্রতি পাঁচ তারিখের ওই "আইছে?" এখন আর প্রশ্ন শোনাল না। শোনাল হিসাবের মতো।
 
 
-## দৃশ্য 7: রাতের মুখোমুখি  (6:59–8:09, 146 words)
+## দৃশ্য 7: রাতের মুখোমুখি  (7:54–9:04, 146 words)
 
 | | |
 |---|---|
@@ -215,7 +223,7 @@ Format: one block per scene. Columns: time · story function · visual/action ·
 তিনি দেয়ালের দিকে ফিরে শুয়ে পড়লেন। রেহানা দরজার চৌকাঠ ধরে দাঁড়িয়ে রইল, যতক্ষণ না তসবির শব্দ আবার শুরু হলো।
 
 
-## দৃশ্য 8: সিদ্ধান্ত  (8:09–9:27, 162 words)
+## দৃশ্য 8: সিদ্ধান্ত  (9:04–10:22, 162 words)
 
 | | |
 |---|---|
@@ -245,7 +253,7 @@ Format: one block per scene. Columns: time · story function · visual/action ·
 "উনি থাকবেন। আমিও থাকব।"
 
 
-## দৃশ্য 9: গেটে  (9:27–10:54, 181 words)
+## দৃশ্য 9: গেটে  (10:22–11:51, 186 words)
 
 | | |
 |---|---|
@@ -258,7 +266,7 @@ Format: one block per scene. Columns: time · story function · visual/action ·
 
 এশার পরে রেহানা শাশুড়ির ঘরে গিয়ে শুধু বলল, "আম্মা, গেটে একজন এসেছে। একবার বাইরে আসবেন।"
 
-টিনের গেটের ওপাশে টর্চের আলো। একটা রোগা ছেলে, গায়ে ঢিলা শার্ট, যেন অন্য কারো মাপের। চৌদ্দ মাস ধরে যে এই বাড়িতে টাকা পাঠিয়েছে, কিন্তু কোনোদিন গেটের ভেতরে পা রাখেনি।
+টিনের গেটের ওপাশে টর্চের আলো। একটা রোগা ছেলে, গায়ে ঢিলা শার্ট, যেন অন্য কারো মাপের। গেটের শিক থেকে এক হাত দূরে দাঁড়িয়ে আছে।
 
 জোবেদা বারান্দার সিঁড়িতে এসে দাঁড়ালেন। নাসিরকে দেখে থেমে গেলেন।
 
@@ -266,9 +274,9 @@ Format: one block per scene. Columns: time · story function · visual/action ·
 
 রেহানা আগে কথা বলল। গলা নিচু, কিন্তু পরিষ্কার।
 
-"আপনার জ্বর ছিল। উনি আপনার শিফট নিয়েছিলেন। আমার স্বামী কাজ করতে গিয়েছিল, কারো জন্য মরতে না। আপনার দোষ আমি রাখি না।"
+"আপনার জ্বর ছিল। রাতের শিফট উনি সবসময় নিজে চেয়ে নিতেন, মিতুর জন্য। সেদিনও নিজের ইচ্ছাতেই নিয়েছিলেন। আমার স্বামী কাজ করতে গিয়েছিল, কারো জন্য মরতে না। আপনার দোষ আমি রাখি না।"
 
-নাসির গেটের শিক ধরে মাথা নিচু করল। টর্চটা হাত থেকে পড়ে গিয়ে মাটিতে একপাশে আলো ফেলে রইল।
+নাসির এগিয়ে এসে গেটের শিক ধরে মাথা নিচু করল। টর্চটা হাত থেকে পড়ে গিয়ে মাটিতে একপাশে আলো ফেলে রইল।
 
 "টাকা আর পাঠাবেন না। মিতুর পড়ার খরচ আমি সেলাই করে চালাব।"
 
@@ -283,16 +291,22 @@ Format: one block per scene. Columns: time · story function · visual/action ·
 নাসির টর্চটা তুলে নিল। গেটের বাইরে থেকেই সালাম দিয়ে অন্ধকারে মিলিয়ে গেল।
 
 
-## দৃশ্য 10: শুক্রবার  (10:54–12:10, 158 words)
+## দৃশ্য 10: শুক্রবার  (11:51–13:29, 204 words)
 
 | | |
 |---|---|
-| Story function | Jobeda clears Rehana's name herself; refuses to forgive. Closes L3; L8 left open on purpose. |
+| Story function | Transition: Thursday-night sewing exchange and Friday-dawn trunk scene give Jobeda's turn its ground. Jobeda clears Rehana's name herself; refuses to forgive. Closes L3; L8 left open on purpose. |
 | Visual / action | Courtyard after jumma; mat spread; few people; neighbour at the fence with washing; Mitu gripping the anchal; Jobeda coming down the steps. |
-| SFX / music | SFX: courtyard quiet, throat clearing. Music: tension bed, released on 'দোষ আমার, বউমার না', then hollow on the refusal. |
+| SFX / music | SFX: courtyard quiet, throat clearing. Music: tension bed, released on 'দোষ আমার, বউমার না', then hollow on the refusal. Bara Mama's 'why' gets only silence. |
 | Speakers | বড় মামা, Jobeda, Rehana (silent) |
 
 **Narration and dialogue**
+
+অনেক রাত পর্যন্ত রেহানার মেশিন চলল। জোবেদা ঘর থেকে পানি খেতে বেরিয়ে মেশিনের দিকে তাকালেন। "রাইতেও কাম করতেছ?"
+
+"মিতুর খরচ তো থামে না, আম্মা।"
+
+জোবেদা গ্লাসটা নামিয়ে রাখলেন। আর কিছু বললেন না।
 
 শুক্রবার ফজরের আগেই জোবেদার ঘরে বাতি জ্বলল। রেহানা উঁকি দিয়ে দেখল, শাশুড়ি সেলিমের ট্রাংকের পাশে বসে আছেন, কালো ফোনটা হাতে। রেহানা কিছু জিজ্ঞেস করল না।
 
@@ -310,19 +324,23 @@ Format: one block per scene. Columns: time · story function · visual/action ·
 
 "সেলিমের রুমের পোলা। নাসির। ওর জায়গায় শিফট করতে গিয়া আমার পোলা মরছে। টাকা ও দেয়, আমি জানতাম, পরথম মাস থেইকা। আমিই কইছিলাম মুখ না দেখাইতে।" তিনি বড় ভাইয়ের দিকে তাকালেন। "দোষ আমার, বউমার না।"
 
-উঠোনে কেউ কিছু বলল না। বড় মামা গলা খাঁকারি দিলেন। "তাইলে তো মিটা গেল। পোলাটারে মাফ কইরা দে, জোবেদা।"
+উঠোনে কেউ কিছু বলল না। বড় মামা গলা খাঁকারি দিলেন। "তাইলে এতদিন বউমারে দোষ দিয়া রাখলি ক্যান?"
+
+জোবেদা উত্তর দিলেন না।
+
+বড় মামা গলা নামালেন। "পোলাটার তো দোষ নাই, জোবেদা। মাফ কইরা দে।"
 
 "ওরে মাফ করি নাই। করুমও না।"
 
 জোবেদা ঘরে ফিরে গেলেন। বেড়ার ওপাশ থেকে রশিদের মা সরে গেলেন, ভেজা কাপড় হাতে নিয়েই।
 
 
-## দৃশ্য 11: পরের পাঁচ তারিখ  (12:10–12:38, 59 words)
+## দৃশ্য 11: পরের পাঁচ তারিখ  (13:29–14:07, 79 words)
 
 | | |
 |---|---|
 | Story function | Ending image; pays off the আইছে? plant and the phone. Quiet new normal. |
-| Visual / action | Silent phone by the machine through the day; paan folded and set on the lid; night, Mitu's maths copy; phone screen showing the name; Rehana answering. |
+| Visual / action | Silent phone by the machine through the day; paan box closed, reopened; paan folded and set on the lid; night, Mitu's maths copy; phone screen showing the name; Rehana answering. |
 | SFX / music | SFX: phone ring (not vibration this time). Music: warm, light, ends on her line. |
 | Speakers | Jobeda, Rehana |
 
@@ -334,9 +352,9 @@ Format: one block per scene. Columns: time · story function · visual/action ·
 
 "না, আম্মা। আর আসবে না।"
 
-জোবেদা পানটা মুড়িয়ে বাটার ঢাকনার ওপর রাখলেন। মুখে দিলেন না।
+জোবেদা বাটার ঢাকনা বন্ধ করলেন। একটু পরে আবার খুললেন। পানটা মুড়িয়ে ঢাকনার ওপর রাখলেন, মুখে দিলেন না।
 
-রাতে রেহানা মিতুর অঙ্কের খাতা দেখছিল। ফোন বাজল। পর্দায় নাম, নাসির। এবার টাকার মেসেজ না, কল।
+রাতে রেহানা মিতুর অঙ্কের খাতা দেখছিল, পাশে ফোনটা। শুক্রবারের পর নাসিরের নম্বরটা সে মুছে ফেলেনি, নাম দিয়ে রেখে দিয়েছিল। ফোন বাজল। পর্দায় নাম, নাসির। এবার টাকার মেসেজ না, কল।
 
 রেহানা ফোনটা তুলল। "বলেন, নাসির ভাই।"
 
@@ -361,8 +379,9 @@ Ellipses (…) in dialogue mark a broken-off line. Read them as a short stop, no
 
 ## Dialect lines for a native-speaker check
 - Jobeda: আইছে? · প্রশ্ন কইরো না · মাইনষের বাড়িতে ধান ভাইনা · ও বাঁইচা আছে, আমার পোলা নাই · ওর টাকা নিমু, ওর মুখ দেখুম না · বউয়ের নামে কথা উঠে, আবার থাইমা যায় · শুক্রবার আমি কিছু কমু না · পরথম মাস থেইকা · ওরে মাফ করি নাই। করুমও না।
-- Bara Mama: গেরামে কথা উঠছে · জুম্মার পরে বসমু · চুপ থাকলে তো আমাগো বুঝতে হইব · তাইলে তো মিটা গেল · পোলাটারে মাফ কইরা দে
-- Nasir: ওই রাতের শিফট আমার আছিল · বদলায়া দিতে · আসছিলাম · ফিরা যাই নাই · খালাম্মা মানা করছিলেন
+- Bara Mama: গেরামে কথা উঠছে · জুম্মার পরে বসমু · চুপ থাকলে তো আমাগো বুঝতে হইব · তাইলে এতদিন বউমারে দোষ দিয়া রাখলি ক্যান? · পোলাটার তো দোষ নাই, জোবেদা। মাফ কইরা দে।
+- Jobeda (added): রাইতেও কাম করতেছ? (তুমি form, kept consistent; not তুই)
+- Nasir: ওই রাতের শিফট আমার আছিল · তুই ঘুমা, ওভারটাইমটা আমি নিই · ভারার নাট খুইলা গেছিল · আসছিলাম · ফিরা যাই নাই · খালাম্মা মানা করছিলেন
 - Mizan and the shopkeeper: পাঠাইছে · পৌঁছায়া দিব · দিয়া দিছি · বইসা থাকব না (town speech, half standard; check it doesn't sound mixed)
 
 ## Fact and plausibility notes
@@ -375,4 +394,5 @@ Ellipses (…) in dialogue mark a broken-off line. Read them as a short stop, no
 | Nasir's home number saved in Selim's phone as "নাসির রুম" | ASSUMPTION: roommates often keep each other's home numbers. A minor plausibility risk. |
 | Mizan passing the message on the same day | plausible: he knows a regular customer who comes every month |
 | "বিকাশ" | a real brand, used once in a neutral way, the way people speak. No claim about the company. Can be replaced with "টাকা পাঠানোর দোকান" if preferred. |
+| How Selim died | A section of scaffolding gives way at night when a bolt comes loose; no person is blamed and no company is named. Selim habitually asked for night shifts for the overtime. INTERPRETATION: a plausible construction accident; no real incident is described. |
 | Fiction status | Invented story and characters. Must never be packaged as a true event. |

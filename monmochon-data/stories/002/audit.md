@@ -71,3 +71,42 @@ Round 1 changes: one Nasir line about the scaffold, the Friday dawn scene, two s
 - The audit was done by the same model that wrote the script. It catches structure well and idiom and dialect less well. **A native-speaker read-through before voicing is recommended**, especially of the dialect lines, kinship terms (আম্মা for the mother-in-law, বড় মামা, ভাবি) and "ধান ভাইনা".
 - Sensitive content: a death in migrant labour (no gore, no amounts), widow slander, and a custody threat voiced as custom, not law.
 - A real brand ("বিকাশ") is mentioned once in a neutral way.
+
+---
+
+# Revision round 2 — user's script-editor notes (G3: REVISE)
+
+Date: 2026-12-18 · Trigger: user's G3 review (11 points) · Length now **1,765 words ≈ 14.1 min** (estimate), inside 10–15 min
+
+## Changes made
+| User note | Change | Where |
+|---|---|---|
+| 1. Nasir's guilt has no basis | Selim *himself* offered to take the shift ("তুই ঘুমা, ওভারটাইমটা আমি নিই"). A loose bolt brought the scaffold down: no one's fault. Nasir's guilt is survivor's guilt: "আমি থাকলেও খুলত। খালি পড়তাম আমি, ভাই না।" | scenes 2, 5 |
+| 2. Weak hook | Added a flash-forward cold open (Thursday night at the gate). **I deliberately didn't use the name Nasir or Jobeda's rule there.** If both were revealed in the first 20 seconds, the first half's two reveals (Reveal 1 ≈ 7:00, Reveal 2 ≈ 7:50) would be lost. Instead the opening promises a sender who never came inside and "someone who knew everything but said nothing". | scene 1 |
+| 3. Why Rehana doesn't blame Nasir | Planted in scene 2 that Selim always asked for night shifts for Mitu's coaching money. At the gate Rehana says: "সেদিনও নিজের ইচ্ছাতেই নিয়েছিলেন।" | scenes 2, 9 |
+| 4. Mitu's link to the money | Mitu was already in scenes 2 and 3, but the link to the money was missing. Added in scene 1: the maths book bought with this money and the coaching fees. The last scene's maths copy now echoes it. | scene 1 |
+| 5. Jobeda's change is unprepared | Added your suggested scene on Thursday night: "রাইতেও কাম করতেছ?" / "মিতুর খরচ তো থামে না, আম্মা।" The dawn scene by the trunk is kept. **Language fix:** your "করস" is a তুই form, and Jobeda uses তুমি with Rehana throughout, so it's "করতেছ". | scene 10 |
+| 6. Bara Mama's line | "তাইলে এতদিন বউমারে দোষ দিয়া রাখলি ক্যান?" Jobeda **doesn't answer**. I didn't use "সত্যিটা কইলে আমার নিজের মুখ থাকত না", for the reason you gave yourself: it over-explains. Then: "পোলাটার তো দোষ নাই… মাফ কইরা দে।" → "ওরে মাফ করি নাই। করুমও না।" | scene 10 |
+| 7. Paan box | "বাটার ঢাকনা বন্ধ করলেন। একটু পরে আবার খুললেন।" No explanation added. | scene 11 |
+| 8. Before the phone call | "শুক্রবারের পর নাসিরের নম্বরটা সে মুছে ফেলেনি, নাম দিয়ে রেখে দিয়েছিল।" The last line "বলেন, নাসির ভাই।" is unchanged. | scene 11 |
+
+**Unchanged (per note 9):** Rehana's restraint, "ওরে মাফ করি নাই। করুমও না।", the torch falling, the paan-box scene, the final call and line. Also unchanged: all 11 beats, the characters, both reveals and the ending direction.
+
+## Re-scored categories
+| Category | Before → after | Reason |
+|---|---|---|
+| Opening hook | 8 → 9 | The first 30 s promise a confrontation and a hidden insider |
+| Character depth | 8 → 9 | All three griefs now have a stated basis (widow, mother, survivor) |
+| Conflict | 8 → 9 | Nasir's responsibility is clear: he isn't at fault, but he feels at fault |
+| Climax | 8 → 9 | Rehana's absolution rests on a plant, not only on her goodness |
+| Overall coherence | 8 → 9 | The cause of death, the money's use and Jobeda's turn are all grounded |
+| Unchanged | | Central question 8, premise 8, progression 9, retention 8, Bengali 7, dialogue 8, emotional progression 8, ending 9, identity 8, originality 7 |
+| **Average** | **8.0 → 8.33** | **PASS** (no gate failed, none below 6) |
+
+## New risks introduced
+- **The cold open primes suspicion.** "Someone who knew" on the veranda steps points at an elder in the house, so Reveal 2 (Jobeda) may land as confirmation, not surprise. The trade is a stronger first 30 s. If you prefer surprise, the fix is to cut that one sentence.
+- Length rose by 186 words to 1,765 (about 14.1 min), near the top of the range. If needed, cut the beat 4 wait first.
+- New dialect lines need native review: "রাইতেও কাম করতেছ", "ক্যান", "নাট খুইলা গেছিল".
+
+## Mechanical check (round 2)
+1,765 words; 356 sentences, average 5.9 words, max 22; dialogue 31.6%; যেন ×2; no repeated 4-word phrases, stock phrases, সাধু tokens, Latin words or digits. The clean copy matches the master (checked). Two revision rounds have now been used, so further changes need your direction.
