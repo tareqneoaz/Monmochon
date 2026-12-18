@@ -50,4 +50,5 @@ None (no analytics supplied).
 Story 002 script v2 (approved, locked): 1,760 Bengali words ≈ 14.1 min at 125 wpm (estimate). 11 scenes, with a flash-forward cold open. Audit PASS (average 8.33; Bengali quality 7, originality 7). v1 (8.0) was revised on the user's editor notes. Files: stories/002/script.txt (voice copy), script-master.md (scenes, pronunciation, dialect, facts), audit.md.
 
 ## Exact next action
-On the user's computer: monmochon-engine setup (setup_check.py, workspace init). The user types the ElevenLabs key into .env and turns off overage and top-up. Then a male-voice audition on stories/002/voice-test.txt, with the cost quoted first.
+The user listens to the Sabbir audition (studio/videos/002-ochena-taka/voice/, not in git). If chosen: set voice_id in studio/config.json, run voice.py --list (free), then a dry run of the full narration (~10,400 credits) for approval.
+Workspace: studio/ (monmochon-engine). Audio files are git-ignored and live only in the cloud container until moved.
