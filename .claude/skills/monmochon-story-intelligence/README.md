@@ -80,6 +80,9 @@ The sample stereo YouTube delivery starting point is approximately -16 to -14 LU
 
 ## Version history
 
+### 2.3.2
+Text cards are smaller (about two-thirds of a bubble) and move on their own to a clear spot when they would cover a face or a held prop.
+
 ### 2.3.1
 One screen layout for long-form and Shorts: burned-in captions in both (same style), hook band, caption band and bubbles/cards placed so they never overlap; captions pause under a speech bubble. New `render.py --test FIRST LAST` for a quick full-quality landscape test clip.
 

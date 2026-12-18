@@ -32,6 +32,7 @@ SHOT_CHANGE = ("on", "at", "delay", "over", "door", "lift")
 TEXT_STYLES = ("bubble", "card")
 TEXT_KEYS = ("on", "at", "delay", "until", "for", "text", "style", "by", "where", "talk", "_t", "_end")
 WHERES = ("top", "center", "bottom", "left", "right")
+CARD_SCALE = 0.68                # text cards are smaller labels than speech bubbles
 OUTLINE = 3.5                    # default outline width, in picture units (1920 wide)
 OUTLINE_COLOUR = "#141018"
 SECONDS = {"face": 0.35, "arms": 0.7, "turn": 0.5, "look": 0.4, "tilt": 0.6, "door": 1.3, "lift": 1.2}
@@ -649,6 +650,30 @@ def screen_head(sh, people, who, t, prog, ow, oh):
     return None
 
 
+def held_zones(sh, people, t, prog, ow, oh):
+    """Screen boxes (x0, y0, x1, y1) of faces, of what people are holding and of insert props, so a card can avoid them."""
+    zones = []
+    boxes = split_boxes(sh, ow, oh) if isinstance(sh.get("split"), dict) else [(0, 0, ow, oh)]
+    for panel, (bx, by, bw, bh) in zip(panels(sh), boxes):
+        if panel.get("frame") == "insert":
+            zones.append((bx + bw * 0.25, by + bh * 0.15, bx + bw * 0.75, by + bh * 0.95))
+            continue
+        cx, cy, vw, vh = camera(panel, people, prog, bw < bh * 1.2, t=t, aspect=bw / bh)
+        z = bh / vh
+        for a in panel.get("actors", []):
+            st = actor_state(a, people[a["id"]], t)
+            if not st["visible"]:
+                continue
+            hx, hy = head_at(a, people, t)
+            k = SCALE * people[a["id"]].scale
+            sx = lambda wx: bx + bw / 2 + (wx - cx) * z
+            sy = lambda wy: by + bh / 2 + (wy - cy) * z
+            zones.append((sx(hx - 100 * k), sy(hy - 85 * k), sx(hx + 100 * k), sy(hy + 95 * k)))       # face
+            if st["holds"]:
+                zones.append((sx(hx - 120 * k), sy(hy + 110 * k), sx(hx + 120 * k), sy(hy + 265 * k)))
+    return zones
+
+
 def screen_layout(ow, oh, font, captions, hook):
     """One layout for long-form and Shorts: hook band at the top, caption band at the bottom,
     speech bubbles and text cards in between, so nothing ever overlaps."""
@@ -694,8 +719,10 @@ def text_events(sh, people, a, b, part_start, ow, oh, font, lay):
         if t1 <= 0:
             continue
         text = str(tx["text"]).replace("\n", " ").replace("{", "(").replace("}", ")")
-        z = type_size(font, size)
-        per_line = max(8, int((ow * 0.80 - z * 1.2) / (z * 0.50)))
+        card = tx.get("style", "bubble") == "card"
+        z = type_size(font, round(size * (CARD_SCALE if card else 1.0)))    # a card is a small label
+        pad = 0.9 if card else 1.2
+        per_line = max(8, int((ow * 0.80 - z * pad) / (z * 0.50)))
         rows = []
         for word in text.split():
             if rows and letters(rows[-1] + " " + word) <= per_line:
@@ -703,8 +730,8 @@ def text_events(sh, people, a, b, part_start, ow, oh, font, lay):
             else:
                 rows.append(word)
         text = "\\N".join(rows)
-        width = max(letters(r) for r in rows) * z * 0.50 + z * 1.2
-        height = len(rows) * z * 1.25 + z * 0.8
+        width = max(letters(r) for r in rows) * z * 0.50 + z * pad
+        height = len(rows) * z * 1.25 + z * (0.5 if card else 0.8)
         pop = f"\\fscx45\\fscy45\\t(0,160,\\fscx106\\fscy106)\\t(160,240,\\fscx100\\fscy100)"
         fade = "\\fad(0,180)"
         style = tx.get("style", "bubble")
@@ -749,6 +776,14 @@ def text_events(sh, people, a, b, part_start, ow, oh, font, lay):
             ys = {"top": top, "center": min(oh * 0.45, low), "bottom": low, "left": top, "right": top}
             xs = {"left": ow * 0.06 + width / 2, "right": ow * 0.94 - width / 2}
             x, y = xs.get(where, ow / 2), ys[where]
+            zones = held_zones(sh, people, tx["_t"], (tx["_t"] - a) / max(0.01, b - a), ow, oh)
+            def cover(xx, yy):
+                return sum(max(0, min(xx + width / 2, z1) - max(xx - width / 2, z0)) *
+                           max(0, min(yy + height, zb) - max(yy, za)) for z0, za, z1, zb in zones)
+            if cover(x, y):                        # it would hide a face or what someone holds: find a clear spot
+                spots = [(ow / 2, ys["top"]), (ow / 2, ys["bottom"]), (xs["left"], ys["left"]),
+                         (xs["right"], ys["right"]), (ow / 2, ys["center"])]
+                x, y = min(spots, key=lambda q: cover(*q))
             r = min(18, height / 2)
             l, rt, bot = -width / 2, width / 2, height
             shape = (f"m {l + r:.0f} 0 l {rt - r:.0f} 0 b {rt:.0f} 0 {rt:.0f} 0 {rt:.0f} {r:.0f} l {rt:.0f} {bot - r:.0f} "
