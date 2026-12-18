@@ -13,7 +13,7 @@ Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Run
 | Production lock | **approved** (2026-12-18): ElevenLabs, male narrator, prototype first, −15 LUFS |
 | Film | **approved** (2026-12-18): hand-drawn SVG, 103 shots, 12:21.7, 1080p24 |
 | Stage 10 render check | **passed** (2026-12-18): stories/002/render-check.md |
-| Stage 11 publish pack | **prepared** (2026-12-18), awaiting owner approval: studio/videos/002-ochena-taka/upload.md |
+| Stage 11 publish pack | **approved** (2026-12-18): studio/videos/002-ochena-taka/upload.md |
 
 ## Approved decisions
 - Stage-gated workflow with this skill.
