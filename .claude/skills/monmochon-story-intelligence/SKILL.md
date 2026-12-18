@@ -1,8 +1,8 @@
 ---
 name: monmochon-story-intelligence
-description: Dedicated editorial, audience-intelligence and production system for Monmochon (মনমোচন), a Bengali YouTube storytelling channel about the hidden psychological and emotional side of human life. Use for any Monmochon strategy, research, topic selection, story development, architecture, Bengali scriptwriting, audit, titles, thumbnails, production planning, render checks, Shorts, publishing pack, analytics review, archive/originality check, or next-story decision. Trigger on DISCOVER, AUTO TOPIC, FULL REPORT, COMPETITOR ANALYSIS, AUDIENCE INSIGHTS, DEVELOP, STORY ARCHITECTURE, WRITE SCRIPT, REVISE, AUDIT, PACKAGE, PRODUCTION, CHECK, SHORTS, PUBLISH, VIDEO REVIEW, LEARN, NEXT STORY, ARCHIVE CHECK, EXPORT, CONTINUE, HELP, and natural English or Bengali equivalents. Never apply to other channels.
+description: Dedicated editorial, audience-intelligence and production system for Monmochon (মনমোচন), a Bengali YouTube storytelling channel about the hidden psychological and emotional side of human life. Use for any Monmochon strategy, research, topic selection, story development, architecture, Bengali scriptwriting, audit, titles, thumbnails, production planning, render checks, Shorts, publishing pack, analytics review, archive/originality check, or next-story decision, and for actually producing the episode: Bangla voiceover, sound effects and music with the ElevenLabs API, the audio mix, a code-drawn animated video, thumbnails and Shorts. Trigger on DISCOVER, AUTO TOPIC, FULL REPORT, COMPETITOR ANALYSIS, AUDIENCE INSIGHTS, DEVELOP, STORY ARCHITECTURE, WRITE SCRIPT, REVISE, AUDIT, PACKAGE, PRODUCTION, SETUP, VOICE, SOUND, MIX, RENDER, STATUS, CHECK, SHORTS, PUBLISH, VIDEO REVIEW, LEARN, NEXT STORY, ARCHIVE CHECK, EXPORT, CONTINUE, HELP, and natural English or Bengali equivalents. Never apply to other channels.
 metadata:
-  version: "2.1.1"
+  version: "2.2.0"
 ---
 
 # Monmochon Story Intelligence
@@ -78,6 +78,12 @@ Commands are case-insensitive. Infer intent from natural English or Bengali; use
 | AUDIT | Critically score a script | Scorecard, failure gates, exact revisions |
 | PACKAGE | Titles, thumbnails and publishing copy | Packaging set tied to approved script |
 | PRODUCTION | Turn approved script into a production plan | Scene/shot plan, audio, visual and asset register |
+| SETUP | Prepare the computer and channel workspace for production (once) | Tool check, workspace, font test, voice choice |
+| VOICE | Generate the Bengali narration with ElevenLabs | `voice.wav`, `timings.json`, `captions.srt` after a cost dry run |
+| SOUND | Design and generate this episode's ambience, effects and score | Approved `sound_plan.json`, generated sounds after a cost dry run |
+| MIX | Mix narration, sound and music to delivery loudness | `test_mix.mp3`, then `final_audio.wav` + `mix_report.json` |
+| RENDER | Draw and encode the animated video, thumbnails and Shorts | Approved preview sheet, then `video.mp4`, `thumbnail_*.png`, `short_*.mp4` |
+| STATUS | Say where an episode stands and resume | Files present, gates passed, first missing step |
 | CHECK | Inspect the finished render | Three-pass quality report with timestamps |
 | SHORTS | Adapt a long story or create a standalone Short | Self-contained Short scripts and packaging |
 | PUBLISH | Prepare publishing materials | Description, chapters, tags, playlist, pinned comment, checks |
@@ -250,6 +256,18 @@ For every scene record: scene ID, actual start/end, narration, emotional intenti
 
 Asset register: source URL/provider, asset description, creator, licence/usage status, required credit, local filename and scene use. Mark unknown licence as unresolved; do not assume “found online” means free to use.
 
+### Execution toolchain — SETUP, VOICE, SOUND, MIX, RENDER, STATUS
+
+The skill carries a working production toolchain in `scripts/`: `setup_check.py`, `voice.py`, `sound.py`, `mix.py`, `render.py` (with the drawing kit `kit.py`, ElevenLabs client `api.py` and `common.py`), plus `assets/config.default.json` and the bundled Hind Siliguri fonts. Read `references/voice-and-sound-production.md` before SETUP, VOICE, SOUND or MIX, and `references/video-rendering.md` before RENDER. Run each as `python "<this skill's folder>/scripts/NAME.py" ...`.
+
+Order: SETUP (once) → VOICE → SOUND → MIX → RENDER (preview, then final video, thumbnails, Shorts) → CHECK. The narration's real timing is the master timeline: sound cues, shots and Shorts are written against sentence numbers from `sentences.txt`, never against estimated durations.
+
+Stop for the user at: the cost of each paid step (every paid script dry-runs first; add `--yes` only after a clear yes to that figure), the chosen voice, listening to the narration, the sound map, the test mix, the preview sheet, and the finished video. Approval of one step is not approval of the next. If the script changes after the voice was made, the scripts stop: regenerate only the changed voice parts, then re-mix and re-render.
+
+Hard rules: only the user's own ElevenLabs plan; never ask for, print, log, copy or commit the API key (the user types it into the workspace `.env`); never enable usage-based billing or top-up, or raise `per_video_credit_cap`, without a yes; never overwrite the user's own files; report only what the scripts measured and what you looked at in still frames. You cannot hear audio or watch playback: those checks are **passed (reported by user)** or **not checked**.
+
+**STATUS**, or any return to unfinished work: read which files exist in the episode folder and `monmochon-data/decision-ledger.md`, say where it stands in two or three lines, and continue from the first missing step. Never redo a paid or approved step just because the conversation is new.
+
 ### CHECK
 Inspect a finished render only when the file is available and the relevant inspection capability exists. Use three passes:
 - **Pass 1 — visual/stills:** opening matches title and thumbnail; no cut-off text, inconsistent characters, visual continuity errors, unexplained symbols, unreadable mobile text, accidental watermarks or mismatched scenes.
@@ -260,7 +278,7 @@ Use the universal statuses **passed (checked)**, **passed (reported by user)**, 
 
 ## 13. Shorts
 
-A Short adapted from a long story must work independently and preserve the original story's truth. A standalone Short needs its own complete dramatic movement. Aim for 20–60 seconds unless the user specifies otherwise. Provide:
+A Short adapted from a long story must work independently and preserve the original story's truth. A standalone Short needs its own complete dramatic movement. Aim for 20–60 seconds unless the user specifies otherwise. A Short cut from the episode is rendered with `render.py --short FIRST LAST --hook "..."` (see `references/video-rendering.md`). Provide:
 - first-second visual/hook;
 - concise Bengali narration and scene/visual plan;
 - one clear question or tension;
@@ -320,6 +338,8 @@ If a persistent project folder exists, maintain `monmochon-data/`:
 - `research/source-log-YYYY-MM-DD.md`
 - `production/asset-register.csv` and scene plan as needed.
 
+The production workspace created by SETUP lives beside it: `config.json`, `.env` (the user's key, never committed), `pronunciation.json`, `usage.csv`, `library/` and one folder per episode under `videos/NNN-short-name/` holding `script.txt`, voice, sound, mix, render and packaging files. `archive.txt` and `performance.csv` there are the production-side counterparts of the archive index and learning log: keep them in step.
+
 Update state after each significant stage. In plain chat, persistence across sessions is not guaranteed. Offer the updated state/project record as a file after significant milestones and ask the user to re-upload it when continuing in a new chat.
 
 **EXPORT** must include date, skill version, current project/stage, all gate statuses, approved decisions, full fact/source notes, topic and originality rationale, title/thumbnail decisions, complete approved script or attached file, production status, asset/licence register, learning record, unresolved questions and exact next action.
@@ -333,6 +353,7 @@ Update state after each significant stage. In plain chat, persistence across ses
 - No analytics: request relevant Studio exports/screenshots and explain the exact data needed.
 - No archive: do not claim archive originality clearance.
 - No production file: provide a production plan, not a render inspection.
+- No local Python/ffmpeg/skia, no ElevenLabs key or no network to ElevenLabs: deliver the voice direction, `sound_plan.json` and `shots.json` as plans, and say that VOICE, SOUND, MIX and RENDER need the user's own computer with Claude Code.
 - No audio playback or measurement tools: do not claim audio passed; provide a measurement checklist and mark those checks NOT CHECKED.
 - No bash: calculate manually and label approximate counts.
 - No persistent folder: offer a portable state file; do not claim cross-session persistence.

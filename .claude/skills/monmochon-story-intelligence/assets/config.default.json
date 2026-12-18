@@ -1,0 +1,18 @@
+{
+ "channel": "Monmochon",
+ "voice_id": "",
+ "tts_model": "eleven_v4",
+ "tts_endpoint": "dialogue",
+ "language_code": "bn",
+ "voice_settings": null,
+ "send_context": false,
+ "chunk_chars": 1700,
+ "paragraph_gap": 0.35,
+ "output_format": "mp3_44100_192",
+ "sfx_model": "eleven_text_to_sound_v3",
+ "music_model": "music_v2_5",
+ "per_video_credit_cap": 30000,
+ "font": "Hind Siliguri",
+ "fps": 24,
+ "target_minutes": [25, 35]
+}

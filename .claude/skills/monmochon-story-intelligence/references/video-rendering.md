@@ -1,0 +1,136 @@
+# Video Rendering (bundled code-drawn renderer)
+
+This is the hands-on companion to `visual-style-and-animation-system.md` (the visual bible) and `production-and-render-check.md` (scene records and the CHECK passes). Read all three before RENDER.
+
+The bundled renderer (`scripts/render.py` with the drawing kit `scripts/kit.py`) draws every frame in code with Skia and encodes with ffmpeg. Its look: flat 2D vector shapes, adult near-natural proportions, one motivated warm light against cool shadows, a muted navy/charcoal/slate/beige/amber palette, and **red only on the Hero Prop**. The pictures serve the narration: the listener should see who, where and what changed.
+
+## 0. Where it stands against the visual bible
+
+| Visual bible item | Bundled renderer |
+|---|---|
+| Adult proportions, restrained palette, motivated light, atmosphere | Yes |
+| Reusable characters with fixed look per video, expression library, inserts, camera moves | Yes (cast block, 10 faces, 9 arm poses, 5 frames, 5 camera moves) |
+| Blinking, breathing, head turns, eye-lines, gestures, walking | Yes |
+| Clean moderately weighted outlines | **No**: shapes are outline-free |
+| Lip-sync for dialogue | **No** (narration does not need it) |
+| Side views, turning around, sitting down/standing up inside a shot, two people touching | **No**: cut to a new shot instead |
+| Sets | 11 (dining, room, bedroom, kitchen, courtyard, street, rooftop, hospital, office, tea_stall, plain) |
+
+Tell the user about the gaps that matter for a given story. A story that needs something missing can extend the kit (section 7). The Remotion + React + SVG path in the visual bible remains the route to a fuller system; the bundled renderer is the working default.
+
+## 1. Preconditions
+
+- Python 3.10+, ffmpeg/ffprobe with libass, `numpy`, `skia-python` (`setup_check.py` reports them) and the channel workspace from `voice-and-sound-production.md`.
+- `timings.json` from VOICE (the narration is the master timeline) and, for the final render, `final_audio.wav` from MIX. Without the mix the renderer uses `voice.wav` and says so.
+- G3 and the packaging lock are passed, or the user explicitly asked for a provisional render.
+- Run scripts as `python "<this skill's folder>/scripts/render.py" <video folder> ...`.
+
+## 2. What you write: `shots.json`
+
+```json
+{
+ "cast": {
+  "mitu": {"type": "woman", "age": "young", "hair": "bun", "outfit": "kameez", "color": "#3d5a63"},
+  "abba": {"type": "man", "age": "elder", "hair": "short", "beard": "full", "outfit": "panjabi", "color": "#a9b4c2"}
+ },
+ "hero_prop": "envelope",
+ "shots": [
+  {"from": 1, "to": 1, "set": "dining", "light": "lamp", "frame": "wide", "camera": "push_in",
+   "actors": [{"id": "mitu", "x": 0.47, "pose": "sit", "face": "sad", "holds": "envelope", "tilt": 4},
+              {"id": "abba", "x": 0.80, "face": "worried"}]},
+  {"from": 2, "to": 3, "frame": "insert", "light": "lamp", "prop": "envelope"}
+ ],
+ "thumbnails": [
+  {"set": "dining", "light": "lamp", "frame": "close",
+   "actors": [{"id": "mitu", "x": 0.47, "pose": "sit", "face": "shocked", "holds": "envelope", "arms": "show"}],
+   "text": {"headline": "খুলো না", "side": "left"}}
+ ]
+}
+```
+
+`from`/`to` are sentence numbers from `sentences.txt`. Shots follow each other without gaps and together cover every sentence in `timings.json`. The `cast` block is the project's model sheet: record it in the visual bible and keep it fixed for the video. A 25–35-minute episode needs roughly 200–350 shots: write them scene by scene from the approved scene records (a small script that builds the JSON is fine) and run `--check` as you go.
+
+## 3. Vocabulary
+
+| Field | Values |
+|---|---|
+| cast `type` | man, woman, boy, girl (`age`: "elder" greys and ages) |
+| cast `hair` | short, side, bald, bun, long, hijab, ghomta |
+| cast `outfit` | shirt, tshirt, fotua, panjabi, lungi, kameez, saree |
+| cast extras | `beard` (none, stubble, mustache, full), `glasses`, `color`, `color2`, `cover` (hijab/ghomta colour), `skin`, `hair_color`, `legs` |
+| `set` | dining, room, bedroom, kitchen, courtyard, street, rooftop, hospital, office, tea_stall, plain |
+| `light` | lamp (night, warm), bulb (hard night: confrontation), blue (entrapment, rain, hospital), warm (memory, tenderness), dawn (aftermath), day |
+| `frame` | wide, medium, close, two, insert (a prop in two hands; set `prop`) |
+| `camera` | push_in (default), pull_out, pan_left, pan_right, still |
+| actor `face` | neutral, sad, worried, angry, shocked, crying, smile, eyes_closed, suspicious, tired |
+| actor `arms` | down, hold, show, face, folded, point, reach, chest, phone |
+| actor other | `x` (0–1 across the picture), `pose` (stand, sit), `holds` (a prop), `look` (-1 to 1), `turn` (head turned, -1 to 1), `tilt` (degrees), `facing` (1 right, -1 left), `hidden` (not there yet), `front` (draw in front of a table or counter) |
+| props | envelope, letter, deed, phone, photo, cup, bag, suitcase, key, money, medicine, bangles, box, lamp, notebook, food_plate |
+| loose props | `"props": [{"type": "cup", "x": 0.6, "y": 0.72, "size": 1}]` |
+| `fx` | rain, dust, flicker, shake |
+| `transition` | cut (default), dissolve (time passes), fade |
+
+`dining`, `office` and `tea_stall` have a table or counter in front: seat people with `x` between 0.3 and 0.7. Elsewhere seat people on the bed (`bedroom`, x about 0.72) or the bench (`hospital`, x 0.35–0.65).
+
+Map the visual bible's colour rules to `light`: warm memory → `warm`; neutral everyday → `day` or `lamp`; cool isolation → `blue`; restrained contrast for tension → `bulb`; aftermath → `dawn`. Do not make every scene dark.
+
+## 4. Movement inside a shot
+
+Add `changes` to an actor or a shot. Each has a time, `"on": 14` (when sentence 14 starts) or `"at": 1.5` (seconds into the shot), optionally `delay` and `over` (how long the movement takes).
+
+| What moves | Write |
+|---|---|
+| expression | actor: `{"on": 14, "face": "shocked"}` |
+| head turn | actor: `{"on": 14, "turn": 0.8, "look": 0.8}` (negative = left, 0 = front) |
+| hands | actor: `{"at": 1.0, "arms": "show"}` |
+| picking something up | shot `"props": [{"type": "envelope", "x": 0.57, "y": 0.735, "pickup": true}]`; actor: `{"at": 0.4, "arms": "reach"}`, then `{"at": 1.2, "holds": "envelope", "arms": "show"}` |
+| object rising into view | insert shot: `"changes": [{"at": 0.3, "lift": true}]` |
+| walking | actor (standing): `{"at": 0.5, "walk_to": 0.5}` |
+| door | sets `room` and `courtyard`: shot `"door": "closed"`, then `"changes": [{"at": 0.5, "door": "open"}]` |
+| someone entering | `"hidden": true` at `x` 0.83, door opens, `{"at": 1.4, "show": true}`, then `walk_to` |
+
+```json
+{"from": 14, "to": 15, "set": "room", "frame": "wide", "camera": "still", "door": "closed",
+ "changes": [{"on": 14, "door": "open"}],
+ "actors": [
+  {"id": "abba", "x": 0.83, "hidden": true, "face": "worried",
+   "changes": [{"on": 14, "delay": 0.9, "show": true}, {"on": 14, "delay": 1.4, "walk_to": 0.5}]},
+  {"id": "mitu", "x": 0.2, "changes": [{"on": 15, "turn": 0.7, "face": "shocked"}]}
+ ]}
+```
+
+Use movement where it tells the story: in most shots of the first 30 seconds, and at the clue, the reveal and the climax; elsewhere about one shot in three. One main movement at a time, then let it rest. Use `"camera": "still"` or a slow push when a person or hand moves. This is the visual bible's "restrained, purposeful motion".
+
+## 5. Directing
+
+- **First 30 seconds:** open inside the incident, a new shot every 3–6 seconds, show the Hero Prop early. This is where viewers leave.
+- Afterwards 5–12 seconds a shot (`--check` notes shots that hold too long). Something visible changes with the story: framing, face, light or place.
+- Rhythm: wide to establish, medium for dialogue, close for the moment a feeling lands, insert for a clue. Not the same set and frame three times in a row.
+- Cast looks are fixed for the whole video. A flashback uses `light: "warm"`.
+- Reveal: go close, `still`, let the face change. Climax: shorter shots, `bulb` light.
+- CTA lines: a quiet shot, nothing new to follow.
+- Vary the opening shot, sets and thumbnail layout from video to video, so the channel does not look mass-produced from one template.
+
+## 6. RENDER — run it
+
+1. `render.py <video folder> --check` validates the shot list against `timings.json` and prints pacing notes.
+2. `--preview` writes `preview_01.png`, `preview_02.png` and so on (a shot with movement shows a before and an after picture). **Look at every page** and fix what reads wrong: wrong face, people overlapping, a hidden prop, a floating person, a palette that contradicts the beat. Then show it to the user and stop for approval: this is the visual lock for the episode.
+3. `--draft` (640×360, 12 fps) if movement needs checking, then no flag for `video.mp4` (1920×1080, `fps` from config, default 24). A full episode can take an hour or more, longer than a normal command may run: **start it in the background** and check on it. If it stops, run it again; finished shots are kept in `render_cache/`, and after a correction only changed shots are rendered again. `--workers N` limits processor use.
+4. Do not report it done until the file exists. Then run the CHECK passes from `production-and-render-check.md`; at minimum extract frames from the opening, the reveal and the end (`ffmpeg -ss 5 -i video.mp4 -frames:v 1 check.png`), look at them, and confirm with ffprobe that resolution, frame rate, duration and the audio stream match the plan. Playback with sound is **not checked** until the user watches it.
+
+### Thumbnails
+Write two or three entries in the `thumbnails` list (same vocabulary plus `"text": {"headline": "...", "side": "left"}`), each paired with a title direction from the packaging lock, then `render.py <video folder> --thumbnails` for `thumbnail_A.png`, `_B`, `_C` (1280×720). Look at each at phone size: face bright, conflict clear, Bengali words joined and readable. Text follows `packaging.md`: short, concrete, complementary to the title, never a promise the story does not keep.
+
+### Shorts
+`render.py <video folder> --short FIRST LAST --hook "৩–৫টি শব্দ"` (sentence numbers) makes a vertical 1080×1920 clip from that stretch of the episode, with phrase-by-phrase Bangla captions burned in and the hook at the top. The stretch must work on its own and preserve the story's truth (section 13 of SKILL.md). A standalone Short with its own script needs its own video folder and voice. Look at a frame before handing it over.
+
+## 7. Extending the kit
+
+If a story needs a place, prop or pose that is missing, add one small drawing function to `scripts/kit.py` in the same style and register its name (`SETS` or `PROPS` in `kit.py`, `ARMS` in `render.py`). Test it with `--preview`, tell the user what you added, and record it in the visual bible so later episodes reuse it rather than redraw it. Changing the drawing code invalidates cached shots, which are then rendered again.
+
+## 8. Files in a video folder
+
+```
+shots.json  preview_NN.png  draft.mp4  render_cache/  video.mp4
+thumbnail_A.png  thumbnail_B.png  thumbnail_C.png  short_FIRST_LAST.mp4
+```

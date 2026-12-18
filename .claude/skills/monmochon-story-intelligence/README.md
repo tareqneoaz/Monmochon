@@ -1,4 +1,4 @@
-# Monmochon Story Intelligence v2.1.3
+# Monmochon Story Intelligence v2.2.0
 
 An editorial, audience-intelligence, Bengali storytelling and production system for the Monmochon | মনমোচন YouTube channel. This release preserves the v2.0.0 editorial foundation and adds a dedicated Audio Engineering & Sound Design Engine.
 
@@ -13,6 +13,7 @@ An editorial, audience-intelligence, Bengali storytelling and production system 
 - **Locked visual identity:** Mature Cinematic 2D Vector Story Animation, with reusable adult character designs, expressive faces, atmospheric backgrounds, muted cinematic palette and restrained purposeful motion. Includes a visual bible and a Claude Code-friendly Remotion/React/TypeScript/SVG/FFmpeg implementation path.
 - Scene planning, visual continuity, asset/licence tracking and render inspection.
 - **Audio engineering:** recording/source assessment, voice direction, dialogue editing, noise control, EQ, de-essing, compression, music ducking/automation, foley/ambience, loudness and true-peak management, mastering, export and listening QA.
+- **Production toolchain:** Bangla voiceover, sound effects and a per-episode score with the ElevenLabs API (cost dry run before every paid step), a narration-first mix to about -14 LUFS, and a code-drawn animated video renderer with thumbnails and vertical Shorts with burned-in Bangla captions.
 - Analytics learning, archive continuity, portable project handoff and helper scripts.
 
 ## Directory structure
@@ -24,6 +25,8 @@ monmochon-story-intelligence/
 ├── references/
 │   ├── visual-style-and-animation-system.md
 │   ├── audio-engineering-and-sound-design.md
+│   ├── voice-and-sound-production.md
+│   ├── video-rendering.md
 │   ├── production-and-render-check.md
 │   ├── workflow.md
 │   ├── research-methodology.md
@@ -37,9 +40,14 @@ monmochon-story-intelligence/
 │   ├── analytics-and-learning.md
 │   ├── qa-checklist.md
 │   └── examples.md
-├── assets/
-└── scripts/
+├── assets/            templates, config.default.json, fonts/ (Hind Siliguri, OFL)
+└── scripts/           editorial helpers + production toolchain:
+                       setup_check.py, voice.py, sound.py, mix.py, render.py, kit.py, api.py, common.py
 ```
+
+## Production toolchain
+
+Runs on the user's own computer through Claude Code: Python 3.10+, ffmpeg/ffprobe with libass, `numpy`, `skia-python`, and the user's own paid ElevenLabs plan with the key in the workspace `.env` (never in chat). Order: `setup_check.py --init` → `voice.py` → `sound.py` → `mix.py` → `render.py --preview` → `render.py` → `--thumbnails` / `--short`. Every paid script dry-runs first and needs `--yes` after the user approves the figure. See `references/voice-and-sound-production.md` and `references/video-rendering.md`.
 
 ## Core workflow
 
@@ -71,6 +79,9 @@ The sample stereo YouTube delivery starting point is approximately -16 to -14 LU
 - Run the helper-script regression checks from the package root with `python scripts/test_skill.py`; these tests cover core calculations and selected input-validation cases, not every possible runtime environment.
 
 ## Version history
+
+### 2.2.0
+Added the production toolchain: ElevenLabs narration with sentence timings and captions, per-episode sound design and score, narration-first mix, and the bundled code-drawn renderer with preview sheets, thumbnails and Shorts (ported from the retired monmochon-engine). New commands SETUP, VOICE, SOUND, MIX, RENDER and STATUS; runtime target in the toolchain aligned to 25-35 minutes; visual bible now names the bundled renderer and its gaps.
 
 ### 2.1.3
 Locked Monmochon to Mature Cinematic 2D Vector Story Animation, replacing earlier exploratory semi-realistic 2D/motion-comic guidance. Added a visual bible, reusable character/asset consistency rules, scene-data contract, motion language, exclusions, Claude Code + Remotion production architecture and staged prototype/approval workflow.
