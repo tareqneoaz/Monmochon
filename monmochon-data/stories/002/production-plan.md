@@ -14,43 +14,44 @@ Status: **plan only.** Nothing has been generated, recorded or rendered, and no 
 | Open factual, rights and safety issues | none blocking. bKash appears as a neutral brand mention (see script-master.md facts). |
 | Native-speaker read of the dialect lines | **recommended, not done** |
 
-## 1. Decisions needed for the production lock
-| # | Decision | Options | Recommendation |
-|---|---|---|---|
-| D1 | Voice source | (a) the repo's own `tts.py` (Gemini TTS, voice Charon by default) · (b) ElevenLabs via the monmochon-engine plugin · (c) a human narrator | **(a) for the test**. It already exists, uses your own key, and costs at most a few test requests. Decide after listening; ElevenLabs only if Gemini's Bengali sounds wrong. |
-| D2 | Narrator voice | male (Charon) · female | **Test both.** The story stays close to Rehana, so a restrained female narrator may suit it better. This is a listening decision, not a rule. |
-| D3 | Video pipeline | (a) Remotion + React + SVG (the skill's default for the channel look) · (b) the monmochon-engine plugin's code-drawn renderer · (c) an outside editor with your own artwork | **Decide after a visual prototype.** The skill requires a 10–15 s prototype (three characters, one home interior) to be approved before any long-form render. |
-| D4 | Mix target | −16 to −14 LUFS integrated, true peak ≤ −1 dBTP | **−15 LUFS, −1 dBTP**, as a documented project target. This is a starting point, not a YouTube rule. |
+## 1. Production decisions (chosen by the user, 2026-12-18)
+| # | Decision | Choice |
+|---|---|---|
+| D1 | Voice source | **ElevenLabs**, through the monmochon-engine plugin's VOICE stage |
+| D2 | Narrator voice | **Male** |
+| D3 | Video pipeline | **Visual prototype first** (10–15 s gate scene, three characters); choose the pipeline after reviewing it |
+| D4 | Mix target | **−15 LUFS integrated, true peak ≤ −1 dBTP** (project target, not a YouTube rule) |
 
-**Where it runs:** voice, sound and render need your computer, with your API key in `.env`. This cloud container has no key, and I won't ask for one in chat. Once you approve, I can prepare everything in the repo; the paid or keyed steps run on your machine, or here if you connect it.
+**Where it runs:** voice, sound and render need your computer. ElevenLabs is reached with your own key, which **you** type into the workspace `.env`. I never ask for it in chat and never open that file. This cloud container has no key.
 
-## 2. Voice plan
-**Files**
-- `voice-tts.txt`: the approved text with 7 delivery tags in `tts.py`'s `[tag]` format. With the tags removed it is identical to `script.txt` (checked). The tags are on the cold open, Jobeda's grief speech, Rehana's two gate lines, Jobeda's Friday blame and refusal, and the last line. Everything else uses the default calm narrator.
-- `voice-test.txt`: 6 paragraphs (cold open, Jobeda's speech, Nasir's dialect line, the ending) for a cheap test before the full run.
+## 2. Voice plan (ElevenLabs, male narrator)
+**Setup on your machine (monmochon-engine "First run")**
+1. Run `setup_check.py` (Python, ffmpeg, etc.). Install only after you agree.
+2. Initialise the workspace with `--init <folder>`.
+3. You create a key and type it into `.env`. If you restrict the key, it needs Text to Speech, Sound Effects, Music and read access to Voices and User.
+4. In ElevenLabs billing, **turn off usage beyond the plan and automatic top-up**.
 
-**Test procedure**
-1. Copy `voice-test.txt` into `scripts/`.
-2. Run `python tts.py --voice Charon`, then the same with a female voice, e.g. `--voice Kore`.
-3. Listen for:
-   - names (রেহানা, জোবেদা, নাসির, মিজান) and dialect forms (কমু, দেখুম, পরথম, খুইলা);
-   - whether the ellipses and line breaks come out as natural pauses;
-   - any skipped or repeated sentences, a known TTS risk;
-   - whether the dialogue sounds like a different person without caricature.
+**Voice choice and audition**
+- Shortlist 2–3 male Bengali-capable voices from your ElevenLabs library.
+- Audition each on `voice-test.txt` (6 paragraphs). It's a small, quoted cost, run only on your yes. You choose by ear.
+- Check for:
+  - names (রেহানা, জোবেদা, নাসির, মিজান) and dialect forms (কমু, দেখুম, পরথম, খুইলা);
+  - natural pauses at ellipses and line breaks;
+  - no skipped or repeated sentences;
+  - dialogue lines sounding different without caricature.
+- Fix mispronunciations with the workspace `pronunciation.json`, not by changing the locked script.
 
-**Full run**
-- Only after you choose a voice. Expect about 4 requests (the script stitches up to 4,000 characters per request when the style is the same; the 7 tags split it into roughly 15 pieces).
-- The cost depends on your Google AI plan or free tier. Check it before running. I can't see your quota.
-
-**Known limits**
-- `tts.py` writes 24 kHz, 16-bit mono WAV. Convert once to 48 kHz for the video timeline and never upsample it twice.
-- One narrator voices every character.
-- A transcript-vs-audio check is needed: TTS sometimes drops or repeats a line.
+**Full narration**
+- Source text: `script.txt` (the locked text).
+- The `[tag]` lines in `voice-tts.txt` were written for `tts.py`/Gemini and **are not used with ElevenLabs** unless the engine's voice guide says its model accepts such tags. That file stays as a backup for the Gemini route.
+- Run the engine's **dry run first**. It reports the character count and cost; you approve that figure, and only then does `--yes` run.
+- Unchanged parts are reused from cache at no cost.
 
 **After the voice exists**
 - Measure the real duration.
+- Check the transcript against the audio for skips and repeats.
 - Retime every scene.
-- Make subtitles from the final take, not from the script.
+- Make subtitles from the final take.
 
 ## 3. Visual bible (draft for the prototype)
 Style: Mature Cinematic 2D Vector Story Animation. Muted navy, charcoal, slate, beige and warm brown, with a restrained amber accent. Adult proportions and clean outlines. No anime, 3D, photoreal AI video or slideshow-only zooms.
@@ -137,14 +138,14 @@ Any asset of unknown licence is **unresolved**, not cleared. Your own generated 
 
 ## 7. Mix, export and subtitles
 - **Stems:** narration, music, SFX, ambience, master.
-- **Mix target:** −15 LUFS integrated, ≤ −1 dBTP (to be confirmed at D4). Measure it; a target is not a pass.
+- **Mix target:** −15 LUFS integrated, ≤ −1 dBTP (D4, chosen). Measure it; a target is not a pass.
 - **Narration chain (starting points only):**
   - gentle high-pass;
   - small low-mid cut if muddy;
   - de-ess the স/শ only if harsh;
   - 2:1–3:1 compression with a few dB on the louder phrases;
   - a limiter only as a safety net.
-  - TTS output is usually clean, so expect little or no denoising.
+  - ElevenLabs output is usually clean, so expect little or no denoising.
 - **Video:** 1920×1080, 25 or 30 fps (choose one and keep it), H.264.
 - **Audio:**
   - archive master: WAV 48 kHz, 24-bit;
@@ -169,13 +170,14 @@ Three passes. Each item gets **passed (checked) / passed (reported by user) / fa
 - **Limit:** I can inspect still frames and measure files with ffmpeg. **I can't listen.** Every listening check is yours, or is marked "not checked".
 
 ## 9. Build order after the production lock
-1. Voice test (D1, D2): `voice-test.txt` in two voices. You listen and choose.
-2. Full narration. Measure the duration; run a transcript check for skips and repeats.
-3. Visual prototype (D3): three characters (Rehana, Jobeda, Nasir) and the gate scene, about 15 s. Review it, then lock the model sheets.
-4. Scene JSON from the real audio timings; asset register filled.
-5. Build the components, then a polished 60–90 s sample (the cold open plus scene 1).
-6. Full render, mix, subtitles.
-7. Stage 10 render check, then Stage 11 publish (disclosure setting checked against the current YouTube policy).
+1. Engine setup on your machine; key in `.env` by you; billing overage and top-up off.
+2. Male-voice audition on `voice-test.txt` (quoted cost, your yes). You choose the voice by ear.
+3. Full narration (dry-run cost, your yes). Measure the duration; run a transcript check for skips and repeats.
+4. Visual prototype (D3): three characters (Rehana, Jobeda, Nasir) and the gate scene, about 15 s. Review it, then lock the model sheets.
+5. Scene JSON from the real audio timings; asset register filled.
+6. Build the components, then a polished 60–90 s sample (the cold open plus scene 1).
+7. Full render, mix (−15 LUFS / −1 dBTP), subtitles.
+8. Stage 10 render check, then Stage 11 publish (disclosure setting checked against the current YouTube policy).
 
-## Decision needed (production lock)
-Approve this plan, together with D1–D4 or your alternatives. After that, the first action is the voice test. It is paid or keyed, so it runs only on your yes.
+## Production lock — APPROVED 2026-12-18 with the user's choices D1–D4
+Every paid step (voice audition, full narration, sound effects, music) still needs its own quoted cost and your yes.

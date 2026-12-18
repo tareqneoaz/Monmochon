@@ -1,6 +1,6 @@
 # Monmochon Portable Project Record (EXPORT)
 
-Date: 2026-12-18 · Skill: Monmochon Story Intelligence v2.1.3 · Milestone: script and packaging locked
+Date: 2026-12-18 · Skill: Monmochon Story Intelligence v2.1.3 · Milestone: script, packaging and production plan locked
 Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Runtime: 10–15 min (~1,300–1,900 words)
 
 ## Gate status
@@ -10,7 +10,7 @@ Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Run
 | G2 Story design | **approved** (2026-12-18) |
 | G3 Script | **approved** (2026-12-18), v2 with the confession split, 1,760 words |
 | Packaging lock | **approved** (2026-12-18): title A + thumbnail T1 |
-| Production lock | **awaiting user** (stories/002/production-plan.md) |
+| Production lock | **approved** (2026-12-18): ElevenLabs, male narrator, prototype first, −15 LUFS |
 
 ## Approved decisions
 - Stage-gated workflow with this skill.
@@ -21,7 +21,8 @@ Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Run
 - G2: 11-beat architecture (stories/002/architecture.md).
 
 ## Pending decisions
-- Production lock: approve the plan and D1–D4 (voice source, narrator, video pipeline, mix target). Voice test is the first keyed step and needs the user's yes.
+- ElevenLabs voice audition cost (quoted after setup) needs the user's yes.
+- Video pipeline: chosen after the visual prototype.
 - Native-speaker read of the dialect lines before voicing (recommended).
 - bKash SMS format: no longer needed (the script finds the shop via the call-back).
 - Monmochon channel handle (baseline; optional vidIQ connection).
@@ -49,4 +50,4 @@ None (no analytics supplied).
 Story 002 script v2 (approved, locked): 1,760 Bengali words ≈ 14.1 min at 125 wpm (estimate). 11 scenes, with a flash-forward cold open. Audit PASS (average 8.33; Bengali quality 7, originality 7). v1 (8.0) was revised on the user's editor notes. Files: stories/002/script.txt (voice copy), script-master.md (scenes, pronunciation, dialect, facts), audit.md.
 
 ## Exact next action
-User answers the production lock. On approval: voice test with voice-test.txt (Charon + one female voice) on the user's machine, using their own key.
+On the user's computer: monmochon-engine setup (setup_check.py, workspace init). The user types the ElevenLabs key into .env and turns off overage and top-up. Then a male-voice audition on stories/002/voice-test.txt, with the cost quoted first.
