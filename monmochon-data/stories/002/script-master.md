@@ -1,6 +1,6 @@
 # গল্প ০০২ — মাস্টার স্ক্রিপ্ট (Stage 6)
 
-Date: 2026-12-18 · Based on: stories/002/architecture.md (G2 approved 2026-12-18) · Length: **1765 Bengali words ≈ 14.1 min at 125 wpm (estimate)** · Status: revision round 2 (user's script-editor notes), for G3
+Date: 2026-12-18 · Based on: stories/002/architecture.md (G2 approved 2026-12-18) · Length: **1760 Bengali words ≈ 14.1 min at 125 wpm (estimate)** · Status: revision round 2 + user line edit (scene 10), for G3
 
 Working title only (packaging is not locked): **প্রতি মাসের পাঁচ তারিখ**. This is fiction; it must never be packaged as a true event.
 
@@ -291,7 +291,7 @@ Format: one block per scene. Columns: time · story function · visual/action ·
 নাসির টর্চটা তুলে নিল। গেটের বাইরে থেকেই সালাম দিয়ে অন্ধকারে মিলিয়ে গেল।
 
 
-## দৃশ্য 10: শুক্রবার  (11:51–13:29, 204 words)
+## দৃশ্য 10: শুক্রবার  (11:51–13:27, 199 words)
 
 | | |
 |---|---|
@@ -322,7 +322,11 @@ Format: one block per scene. Columns: time · story function · visual/action ·
 
 বারান্দা থেকে জোবেদা নেমে এলেন। সবাই ফিরে তাকাল।
 
-"সেলিমের রুমের পোলা। নাসির। ওর জায়গায় শিফট করতে গিয়া আমার পোলা মরছে। টাকা ও দেয়, আমি জানতাম, পরথম মাস থেইকা। আমিই কইছিলাম মুখ না দেখাইতে।" তিনি বড় ভাইয়ের দিকে তাকালেন। "দোষ আমার, বউমার না।"
+"সেলিমের রুমের পোলা। নাসির।"
+
+চাচাতো ভাইদের একজন কিছু বলতে মুখ খুলল। জোবেদা হাত তুলে থামালেন।
+
+"আমি জানতাম। পরথম মাস থেইকা।" তিনি বড় ভাইয়ের দিকে তাকালেন। "দোষ আমার, বউমার না।"
 
 উঠোনে কেউ কিছু বলল না। বড় মামা গলা খাঁকারি দিলেন। "তাইলে এতদিন বউমারে দোষ দিয়া রাখলি ক্যান?"
 
@@ -335,7 +339,7 @@ Format: one block per scene. Columns: time · story function · visual/action ·
 জোবেদা ঘরে ফিরে গেলেন। বেড়ার ওপাশ থেকে রশিদের মা সরে গেলেন, ভেজা কাপড় হাতে নিয়েই।
 
 
-## দৃশ্য 11: পরের পাঁচ তারিখ  (13:29–14:07, 79 words)
+## দৃশ্য 11: পরের পাঁচ তারিখ  (13:27–14:05, 79 words)
 
 | | |
 |---|---|
@@ -378,7 +382,7 @@ Format: one block per scene. Columns: time · story function · visual/action ·
 Ellipses (…) in dialogue mark a broken-off line. Read them as a short stop, not a long pause.
 
 ## Dialect lines for a native-speaker check
-- Jobeda: আইছে? · প্রশ্ন কইরো না · মাইনষের বাড়িতে ধান ভাইনা · ও বাঁইচা আছে, আমার পোলা নাই · ওর টাকা নিমু, ওর মুখ দেখুম না · বউয়ের নামে কথা উঠে, আবার থাইমা যায় · শুক্রবার আমি কিছু কমু না · পরথম মাস থেইকা · ওরে মাফ করি নাই। করুমও না।
+- Jobeda: আইছে? · প্রশ্ন কইরো না · মাইনষের বাড়িতে ধান ভাইনা · ও বাঁইচা আছে, আমার পোলা নাই · ওর টাকা নিমু, ওর মুখ দেখুম না · বউয়ের নামে কথা উঠে, আবার থাইমা যায় · শুক্রবার আমি কিছু কমু না · আমি জানতাম। পরথম মাস থেইকা। · ওরে মাফ করি নাই। করুমও না।
 - Bara Mama: গেরামে কথা উঠছে · জুম্মার পরে বসমু · চুপ থাকলে তো আমাগো বুঝতে হইব · তাইলে এতদিন বউমারে দোষ দিয়া রাখলি ক্যান? · পোলাটার তো দোষ নাই, জোবেদা। মাফ কইরা দে।
 - Jobeda (added): রাইতেও কাম করতেছ? (তুমি form, kept consistent; not তুই)
 - Nasir: ওই রাতের শিফট আমার আছিল · তুই ঘুমা, ওভারটাইমটা আমি নিই · ভারার নাট খুইলা গেছিল · আসছিলাম · ফিরা যাই নাই · খালাম্মা মানা করছিলেন

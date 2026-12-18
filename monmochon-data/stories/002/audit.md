@@ -110,3 +110,9 @@ Date: 2026-12-18 · Trigger: user's G3 review (11 points) · Length now **1,765 
 
 ## Mechanical check (round 2)
 1,765 words; 356 sentences, average 5.9 words, max 22; dialogue 31.6%; যেন ×2; no repeated 4-word phrases, stock phrases, সাধু tokens, Latin words or digits. The clean copy matches the master (checked). Two revision rounds have now been used, so further changes need your direction.
+
+## User line edit (after round 2): Jobeda's Friday confession
+The user's note: the line gave out too much information at once. It was one speech: the name, the shift, the money, "I knew", and "I told him not to show his face". Now it comes in two short pieces, with a cousin's interrupted reaction between them.
+- Kept: "সেলিমের রুমের পোলা। নাসির।" / "আমি জানতাম। পরথম মাস থেইকা।" / "দোষ আমার, বউমার না।"
+- Cut: "ওর জায়গায় শিফট করতে গিয়া আমার পোলা মরছে" (the viewer already knows this from scenes 5 and 7, and it would argue against Rehana's absolution) and "আমিই কইছিলাম মুখ না দেখাইতে" (this is implied, and Bara Mama's unanswered "ক্যান?" now carries it).
+- 1,760 words ≈ 14.1 min. Scores are unchanged, with a small gain for dialogue and restraint. The clean copy matches the master.
