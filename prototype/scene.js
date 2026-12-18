@@ -191,7 +191,7 @@ function nasir(t, part) {
     // head (bows around the neck)
     s += `<g transform="translate(0,${(9 * bow).toFixed(2)}) translate(0,-284) scale(1,${(1 - 0.12 * bow).toFixed(3)}) translate(0,284)">`;
     s += `<ellipse cx="-19" cy="-305" rx="3.5" ry="6" fill="#74584a"/><ellipse cx="19" cy="-305" rx="3.5" ry="6" fill="#6a4f42"/>`;
-    s += `<ellipse cx="0" cy="-305" rx="19" ry="23" fill="#8a6a52"/>`;
+    s += `<ellipse cx="0" cy="-305" rx="19" ry="23" fill="#8a6a52" stroke="#141018" stroke-width="2.5"/>`;
     s += `<path d="M6,-326 Q19,-318 18,-292 Q12,-284 6,-283 Z" fill="#000" opacity=".15"/>`;
     s += `<path d="M-15,-292 Q0,-280 15,-292 Q13,-284 0,-282 Q-13,-284 -15,-292 Z" fill="#2a2420" opacity=".35"/>`; // stubble
     s += `<path d="M-20,-308 Q-22,-334 -2,-332 Q18,-336 21,-312 Q18,-322 6,-324 Q-6,-320 -14,-324 Q-18,-318 -20,-308 Z" fill="#141414"/>`;
@@ -258,18 +258,18 @@ function rehana(t, lit) {
   const breath = 1 + 0.006 * Math.sin(t * 2 * Math.PI / 4.2);
   let s = `<g transform="translate(790,1078)">`;
   // salwar + feet
-  s += `<path d="M-54,-200 L-60,-14 L-14,-14 L-4,-200 Z" fill="#552a2e"/><path d="M4,-200 L12,-14 L56,-14 L52,-200 Z" fill="#4d2629"/>`;
+  s += `<path d="M-54,-200 L-60,-14 L-14,-14 L-4,-200 Z" fill="#4a302d"/><path d="M4,-200 L12,-14 L56,-14 L52,-200 Z" fill="#442b29"/>`;
   s += `<path d="M-60,-16 L-14,-16 L-12,0 L-64,0 Z" fill="#3a2a24"/><path d="M12,-16 L56,-16 L60,0 L10,0 Z" fill="#33251f"/>`;
   s += `<g transform="translate(0,-180) scale(1,${breath}) translate(0,180)">`;
   // kameez
-  s += `<path d="M-66,-500 Q0,-516 62,-498 L58,-390 L76,-172 L-82,-172 L-58,-390 Z" fill="#6e3438"/>`;
+  s += `<path d="M-66,-500 Q0,-516 62,-498 L58,-390 L76,-172 L-82,-172 L-58,-390 Z" fill="#5f3b37"/>`;
   s += `<path d="M12,-505 Q40,-503 62,-498 L58,-390 L76,-172 L22,-172 Z" fill="#000" opacity=".2"/>`;
-  s += `<path d="M-30,-380 L-38,-176 M18,-370 L26,-176 M-4,-300 L-6,-176" stroke="#561f24" stroke-width="3" fill="none" opacity=".7"/>`;
-  s += `<path d="M-82,-172 L76,-172" stroke="#4a1d21" stroke-width="4"/>`;
+  s += `<path d="M-30,-380 L-38,-176 M18,-370 L26,-176 M-4,-300 L-6,-176" stroke="#4b2f2c" stroke-width="3" fill="none" opacity=".7"/>`;
+  s += `<path d="M-82,-172 L76,-172" stroke="#3f2826" stroke-width="4"/>`;
   // arms
-  s += `<path d="M-64,-484 Q-84,-420 -78,-312" stroke="#64302f" stroke-width="30" stroke-linecap="round" fill="none"/>`;
-  s += `<path d="M60,-484 Q78,-420 72,-316" stroke="#552628" stroke-width="28" stroke-linecap="round" fill="none"/>`;
-  s += `<ellipse cx="-78" cy="-298" rx="11" ry="16" fill="#8f6a52"/><ellipse cx="72" cy="-302" rx="10" ry="15" fill="#6f523f"/>`;
+  s += `<path d="M-64,-484 Q-84,-420 -78,-312" stroke="#141018" stroke-width="35" stroke-linecap="round" fill="none"/><path d="M-64,-484 Q-84,-420 -78,-312" stroke="#573734" stroke-width="30" stroke-linecap="round" fill="none"/>`;
+  s += `<path d="M60,-484 Q78,-420 72,-316" stroke="#141018" stroke-width="33" stroke-linecap="round" fill="none"/><path d="M60,-484 Q78,-420 72,-316" stroke="#4c302d" stroke-width="28" stroke-linecap="round" fill="none"/>`;
+  s += `<ellipse cx="-78" cy="-298" rx="11" ry="16" fill="#8f6a52" stroke="#141018" stroke-width="2.5"/><ellipse cx="72" cy="-302" rx="10" ry="15" fill="#6f523f" stroke="#141018" stroke-width="2.5"/>`;
   // orna: over the head, across both shoulders, wide hem at mid-back
   s += `<path d="M-46,-566 Q-86,-520 -84,-470 Q-86,-430 -80,-392 Q-20,-368 30,-376 Q62,-384 70,-400 Q72,-440 68,-480 Q60,-530 40,-566 Z" fill="#55626a"/>`;
   s += `<path d="M14,-566 Q60,-530 68,-480 Q72,-440 70,-400 Q52,-382 30,-376 Q40,-460 14,-566 Z" fill="#000" opacity=".22"/>`;
@@ -293,48 +293,92 @@ function rehana(t, lit) {
 }
 
 function jobeda(t) {
+  // standing on the veranda step (script: "জোবেদা বারান্দার সিঁড়িতে এসে দাঁড়ালেন")
   const freeze = t > T.drop + 0.1;
   const look = ss(T.drop + 0.1, T.drop + 1.2, t);
   const bl = blink(t, [3.1, 8.0, 13.2]);
-  let s = `<g transform="translate(360,750)">`;
-  // seated on the veranda edge, 3/4 toward the gate: lap, shins down to the step
-  s += `<path d="M-48,-40 Q-52,10 -30,16 L62,18 Q78,14 76,-8 Q70,-34 40,-38 Z" fill="#cbc4b4"/>`;
-  s += `<path d="M6,10 L62,12 L66,54 L2,54 Z" fill="#bdb6a6"/>`;
-  s += `<path d="M2,54 L66,54" stroke="#4c6a4b" stroke-width="5"/>`;
-  s += `<ellipse cx="20" cy="58" rx="15" ry="5" fill="#6d5241"/><ellipse cx="50" cy="58" rx="14" ry="5" fill="#5e4638"/>`;
-  s += `<path d="M-30,16 L62,18" stroke="#4c6a4b" stroke-width="4" opacity=".8"/>`;
-  // torso + pallu
-  s += `<path d="M-50,-186 Q-34,-218 -2,-216 Q32,-216 42,-184 L50,-36 Q8,-22 -54,-36 Z" fill="#d6d0c2"/>`;
-  s += `<path d="M18,-212 Q38,-204 42,-184 L50,-36 Q34,-30 20,-30 Z" fill="#000" opacity=".14"/>`;
-  s += `<path d="M42,-184 L50,-36" stroke="#4c6a4b" stroke-width="5"/>`;
-  s += `<path d="M-50,-186 Q-60,-110 -54,-36" stroke="#e8a85c" stroke-width="3" fill="none" opacity=".45"/>`;
-  // hands + tasbih
+  const breath = 1 + 0.005 * Math.sin(t * 2 * Math.PI / 4.6 + 1);
+  const O = 'stroke="#141018" stroke-width="2.5"';
+  let s = `<g transform="translate(440,802) scale(0.8)">`;
+  s += `<ellipse cx="-14" cy="0" rx="13" ry="5" fill="#6d5241"/><ellipse cx="16" cy="0" rx="13" ry="5" fill="#5e4638"/>`;
+  s += `<g transform="translate(0,-150) scale(1,${breath}) translate(0,150)">`;
+  s += `<path d="M-38,-292 Q-4,-306 34,-292 L44,-180 L52,-6 Q0,4 -52,-6 L-44,-180 Z" fill="#d6d0c2"/>`;
+  s += `<path d="M14,-298 Q30,-296 34,-292 L44,-180 L52,-6 Q36,-2 22,-2 Z" fill="#000" opacity=".14"/>`;
+  s += `<path d="M-52,-6 Q0,4 52,-6" stroke="#4c6a4b" stroke-width="6" fill="none"/>`;
+  s += `<path d="M6,-160 L12,-4 M18,-160 L26,-4" stroke="#b9b2a3" stroke-width="2.5"/><path d="M-2,-160 L0,-4" stroke="#4c6a4b" stroke-width="4"/>`;
+  // pallu: from the head down across the chest to the right hip
+  s += `<path d="M-38,-292 Q10,-250 44,-180 L40,-150 Q0,-210 -40,-250 Z" fill="#cdc6b6" ${O}/>`;
+  s += `<path d="M44,-180 L40,-150" stroke="#4c6a4b" stroke-width="5"/>`;
+  s += `<path d="M-44,-280 Q-54,-200 -46,-120" stroke="#e8a85c" stroke-width="3" fill="none" opacity=".45"/>`;
+  // arms (covered by the sari) to clasped hands
+  s += `<path d="M-34,-280 L-44,-206 L-6,-172" stroke="#141018" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`;
+  s += `<path d="M-34,-280 L-44,-206 L-6,-172" stroke="#d2cbbb" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`;
+  s += `<path d="M30,-280 L40,-206 L16,-172" stroke="#141018" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`;
+  s += `<path d="M30,-280 L40,-206 L16,-172" stroke="#c6bfaf" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`;
   const step = freeze ? Math.floor((T.drop + 0.1) / 1.4) : Math.floor(t / 1.4);
   const frac = freeze ? 0 : ss(0, 0.25, (t % 1.4));
-  s += `<ellipse cx="34" cy="-40" rx="14" ry="10" fill="#8e6b54"/><ellipse cx="14" cy="-40" rx="13" ry="9" fill="#9a765d"/>`;
   for (let i = 0; i < 11; i++) {
     const a = ((i + step + frac) / 11) * Math.PI * 1.1 + 0.2;
-    const bx = 26 + Math.sin(a) * 16, by = -34 + (1 - Math.cos(a)) * 22;
-    s += `<circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="3" fill="#3d2a20"/>`;
+    const bx = 6 + Math.sin(a) * 14, by = -164 + (1 - Math.cos(a)) * 26;
+    s += `<circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="3.2" fill="#3d2a20"/>`;
   }
-  // head, turned 3/4 toward the gate (right)
-  s += `<g transform="translate(0,20) rotate(${(6 * look).toFixed(2)},4,-236) translate(0,${(3 * look).toFixed(1)})">`;
-  s += `<path d="M-30,-262 Q-34,-318 6,-322 Q40,-320 40,-284 L42,-236 Q10,-226 -30,-236 Z" fill="#d6d0c2"/>`;          // sari over head (back)
-  s += `<ellipse cx="12" cy="-266" rx="22" ry="27" fill="#8a6a54"/>`;
-  s += `<path d="M-8,-290 Q12,-300 32,-288 Q20,-292 -8,-286 Z" fill="#b8b3aa"/>`;                                           // grey hair
-  s += `<path d="M-28,-262 Q-30,-310 6,-314 Q36,-312 38,-286" stroke="#4c6a4b" stroke-width="4" fill="none"/>`;            // green border on the head
+  s += `<ellipse cx="-2" cy="-170" rx="12" ry="9" fill="#8e6b54" ${O}/><ellipse cx="14" cy="-168" rx="11" ry="8.5" fill="#9a765d" ${O}/>`;
+  s += `</g>`;
+  // head, 3/4 toward the gate; drops a little toward the torch light
+  s += `<g transform="translate(-6,-59) rotate(${(6 * look).toFixed(2)},4,-236) translate(0,${(3 * look).toFixed(1)})">`;
+  s += `<path d="M-30,-262 Q-34,-318 6,-322 Q40,-320 40,-284 L42,-236 Q10,-226 -30,-236 Z" fill="#d6d0c2" ${O}/>`;
+  s += `<ellipse cx="12" cy="-266" rx="22" ry="27" fill="#8a6a54" ${O}/>`;
+  s += `<path d="M-8,-290 Q12,-300 32,-288 Q20,-292 -8,-286 Z" fill="#b8b3aa"/>`;
+  s += `<path d="M-28,-262 Q-30,-310 6,-314 Q36,-312 38,-286" stroke="#4c6a4b" stroke-width="4" fill="none"/>`;
   s += `<path d="M-14,-268 Q-30,-250 -26,-236" stroke="#c9c2b2" stroke-width="10" fill="none"/>`;
-  // face details (looks toward the gate, then down to the light)
   const ey = -270 + 3 * look, eyR = (1.7 * bl + 0.2).toFixed(2);
   s += `<ellipse cx="14" cy="${ey}" rx="2.4" ry="${eyR}" fill="#16110e"/><ellipse cx="28" cy="${ey}" rx="2.2" ry="${eyR}" fill="#16110e"/>`;
   s += `<circle cx="14" cy="-270" r="7" fill="none" stroke="#1d1d1d" stroke-width="1.6"/><circle cx="29" cy="-270" r="6.5" fill="none" stroke="#1d1d1d" stroke-width="1.6"/><line x1="21" y1="-271" x2="22.5" y2="-271" stroke="#1d1d1d" stroke-width="1.6"/>`;
-  s += `<path d="M7,-268 Q-4,-250 2,-226" stroke="#9a948a" stroke-width="1" fill="none"/>`;                                // glasses string
+  s += `<path d="M7,-268 Q-4,-250 2,-226" stroke="#9a948a" stroke-width="1" fill="none"/>`;
   s += `<path d="M24,-266 L27,-256 L23,-255" stroke="#5c4434" stroke-width="1.5" fill="none"/>`;
   s += `<path d="M17,-246 Q23,-247.5 28,-246" stroke="#4e392d" stroke-width="1.6" fill="none"/>`;
-  s += `<path d="M30,-252 q3,4 1,8 M5,-252 q-2,4 0,8 M9,-279 q6,-2 10,0" stroke="#6a4f3e" stroke-width="1" fill="none"/>`;  // age lines
-  s += `</g>`;
-  s += `</g>`;
+  s += `<path d="M30,-252 q3,4 1,8 M5,-252 q-2,4 0,8 M9,-279 q6,-2 10,0" stroke="#6a4f3e" stroke-width="1" fill="none"/>`;
+  s += `</g></g>`;
   return s;
+}
+
+// ---------- text on screen (Hind Siliguri) ----------
+// narration captions for the clip (clip seconds), from captions.srt cues 226–231; cue 228 is shown as a bubble
+const CUES = [
+  [0.0, 2.12, 'সেদিনও নিজের ইচ্ছাতেই নিয়েছিলেন।'],
+  [2.133, 5.16, 'আমার স্বামী কাজ করতে গিয়েছিল, কারো জন্য মরতে না।'],
+  [7.04, 10.28, 'নাসির এগিয়ে এসে গেটের শিক ধরে মাথা নিচু করল।'],
+  [10.36, 14.04, 'টর্চটা হাত থেকে পড়ে গিয়ে মাটিতে একপাশে আলো ফেলে রইল।'],
+  [14.31, 15.75, 'টাকা আর পাঠাবেন না।'],
+];
+const BUBBLE = { from: 5.24, to: 7.0, lines: ['আপনার দোষ', 'আমি রাখি না।'] };
+function chunks(text, from, to) {
+  const w = text.split(/\s+/);
+  const n = Math.ceil(w.length / 4), per = Math.ceil(w.length / n);
+  const parts = [];
+  for (let i = 0; i < w.length; i += per) parts.push(w.slice(i, i + per).join(' '));
+  const total = parts.reduce((a, p) => a + p.length, 0);
+  let t0 = from; return parts.map((p) => { const d = (to - from) * p.length / total; const r = [t0, t0 + d, p]; t0 += d; return r; });
+}
+const CAPS = CUES.flatMap(([a, b, txt]) => chunks(txt, a, b));
+function captions(t) {
+  if (t >= BUBBLE.from && t < BUBBLE.to) return '';     // captions pause while the bubble shows the line
+  const c = CAPS.find(([a, b]) => t >= a && t < b);
+  if (!c) return '';
+  return `<text x="960" y="1012" text-anchor="middle" font-family="Hind Siliguri" font-weight="600" font-size="58" fill="#ffffff" stroke="#141018" stroke-width="9" stroke-linejoin="round" paint-order="stroke">${c[2]}</text>`;
+}
+function bubble(t, cam, ox, oy) {
+  if (t < BUBBLE.from || t >= BUBBLE.to) return '';
+  const k = t - BUBBLE.from;
+  const pop = k < 0.12 ? lerp(0.4, 1.08, k / 0.12) : k < 0.24 ? lerp(1.08, 1, (k - 0.12) / 0.12) : (BUBBLE.to - t < 0.1 ? lerp(0.6, 1, (BUBBLE.to - t) / 0.1) : 1);
+  const head = [ox + (812 - ox) * cam, oy + (450 - oy) * cam];   // Rehana's head (world → screen)
+  const cx = 1000, cy = 300, w = 330, h = 150;
+  let s = `<g transform="translate(${cx},${cy}) scale(${pop.toFixed(3)}) translate(${-cx},${-cy})">`;
+  s += `<path d="M${cx - 70},${cy + h / 2 - 6} L${head[0] + 10},${head[1] - 26} L${cx - 20},${cy + h / 2 - 6} Z" fill="#F8F6F2" stroke="#1C1A24" stroke-width="3" stroke-linejoin="round"/>`;
+  s += `<rect x="${cx - w / 2}" y="${cy - h / 2}" width="${w}" height="${h}" rx="34" fill="#F8F6F2" stroke="#1C1A24" stroke-width="3"/>`;
+  s += `<rect x="${cx - 69}" y="${cy + h / 2 - 8}" width="48" height="8" fill="#F8F6F2"/>`;
+  BUBBLE.lines.forEach((ln, i) => { s += `<text x="${cx}" y="${cy - 10 + i * 54}" text-anchor="middle" font-family="Hind Siliguri" font-weight="600" font-size="44" fill="#1C1A24">${ln}</text>`; });
+  return s + `</g>`;
 }
 
 function defs() {
@@ -352,6 +396,7 @@ function defs() {
   <linearGradient id="wedgeG" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#fff0c4" stop-opacity=".55"/><stop offset=".5" stop-color="#f3d99c" stop-opacity=".2"/><stop offset="1" stop-color="#f3d99c" stop-opacity="0"/></linearGradient>
   <linearGradient id="barLit" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e9cf8e"/><stop offset="1" stop-color="#e9cf8e" stop-opacity="0"/></linearGradient>
   <radialGradient id="vig" cx="50%" cy="48%" r="75%"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#05070b" stop-opacity=".72"/></radialGradient>
+  <filter id="ol" x="-15%" y="-15%" width="130%" height="130%"><feMorphology in="SourceAlpha" operator="dilate" radius="3.5" result="d"/><feFlood flood-color="#141018"/><feComposite in2="d" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <filter id="soft" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
   <pattern id="check" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#56616d"/><rect width="14" height="3" fill="#6f7b88"/><rect width="3" height="14" fill="#6f7b88"/><rect y="7" width="14" height="1.5" fill="#414a55"/><rect x="7" width="1.5" height="14" fill="#414a55"/></pattern>
 </defs>`;
@@ -365,12 +410,13 @@ function scene(t) {
   let s = `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">${defs()}`;
   s += `<g transform="translate(${ox},${oy}) scale(${cam}) translate(${-ox},${-oy})">`;
   s += sky(t) + far() + wall() + clothesline() + ground();
-  s += n.svg + tr.beam + tr.svg;
-  s += gate(tr.lit) + nasir(t, 'front').svg;
+  s += `<g filter="url(#ol)">${n.svg}</g>` + tr.beam + `<g filter="url(#ol)">${tr.svg}</g>`;
+  s += gate(tr.lit) + `<g filter="url(#ol)">${nasir(t, 'front').svg}</g>`;
   s += veranda(t);
   s += `<circle cx="300" cy="205" r="140" fill="url(#bulbAir)"/>`;
-  s += jobeda(t) + rehana(t, tr.lit);
+  s += `<g filter="url(#ol)">${jobeda(t)}</g><g filter="url(#ol)">${rehana(t, tr.lit)}</g>`;
   s += `</g><rect width="1920" height="1080" fill="url(#vig)"/>`;
+  s += bubble(t, cam, ox, oy) + captions(t);
   // fade in / out
   const fade = Math.max(1 - ss(0, 0.5, t), ss(14.3, 15, t));
   if (fade > 0) s += `<rect width="1920" height="1080" fill="#000" opacity="${fade.toFixed(3)}"/>`;

@@ -41,5 +41,7 @@ Bangla psychological story channel. These rules come from the owner's feedback o
 - Audio and video files are git-ignored (`studio/.gitignore`). The cloud container is temporary, so send finished audio to the owner.
 
 ## Visuals
-- Channel look: Mature Cinematic 2D Vector Story Animation (muted navy, charcoal and beige, amber accent).
+- **Follow `monmochon-data/visual-style-brief.md`** (the owner's style brief) for every film: flat 2D vector, `#141018` outlines about 3.5 px on characters and props only, muted navy/charcoal/slate/beige/brown with one motivated amber light, red only on the Hero Prop, slow camera, 24 fps, Hind Siliguri for all Bangla text (captions, a few speech bubbles, text cards), 1920×1080 long-form and 1080×1920 Shorts.
+- Check every scene against the script's stage directions (who stands or sits where, what each object is).
+- Hind Siliguri (OFL) is in `prototype/fonts/`; install it into `~/.local/share/fonts` and run `fc-cache` before rendering.
 - Build a short visual prototype before any long render.

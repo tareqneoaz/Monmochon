@@ -13,7 +13,7 @@ const { scene } = require('./scene.js');
   await page.setContent('<html><body style="margin:0;background:#000"><div id="s"></div></body></html>');
   const times = mode === 'video'
     ? [...Array(360).keys()].map((i) => i / 24)
-    : [1.0, 6.0, 9.5, 10.5, 12.5];
+    : [1.0, 3.5, 6.0, 9.5, 10.5, 12.5];
   for (let i = 0; i < times.length; i++) {
     const svg = scene(times[i]);
     await page.evaluate((h) => { document.getElementById('s').innerHTML = h; }, svg);
