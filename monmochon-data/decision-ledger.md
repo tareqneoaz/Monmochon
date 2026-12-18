@@ -15,6 +15,7 @@ Record only decisions the user approved (or an auto-run committed). Never change
 | 2026-12-18 | G3 script (v2) | Revision round 2 + Jobeda confession split: 1,760 words ≈ 14.1 min; audit PASS 8.33; flash-forward hook without names | approved | user: "স্ক্রিপ্ট অনুমোদন"; stories/002/script.txt is the locked text |
 | 2026-12-18 | Packaging spend | No vidIQ credits for packaging | approved | user: "ক্রেডিট ছাড়া শুরু" |
 | 2026-12-18 | Packaging lock | Title A "বিধবার ফোনে প্রতি মাসে অচেনা টাকা, কে পাঠায়?" + thumbnail T1 (the gate, text "১৪ মাস পর"); B/C and T2 allowed only as same-promise tests | approved | user: "A আর T1 লক" |
+| 2026-12-18 | Production lock | Production plan with D1 voice (tts.py/Gemini test), D2 narrator gender (test both), D3 video pipeline (after prototype), D4 −15 LUFS / −1 dBTP | pending production lock | stories/002/production-plan.md |
 
 ## Change log
 - 2026-12-18: ledger created at Stage 0.
@@ -26,3 +27,4 @@ Record only decisions the user approved (or an auto-run committed). Never change
 - 2026-12-18: G3 approved. Script locked (stories/002/script.txt). Next: Stage 8 packaging; production waits for the production lock.
 - 2026-12-18: Stage 8 packaging drafted without vidIQ; awaiting packaging lock.
 - 2026-12-18: Packaging lock approved (A + T1). Next: Stage 9 production plan → production lock.
+- 2026-12-18: Stage 9 production plan drafted (plan only, nothing generated); awaiting production lock.

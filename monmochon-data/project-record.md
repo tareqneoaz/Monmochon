@@ -10,7 +10,7 @@ Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Run
 | G2 Story design | **approved** (2026-12-18) |
 | G3 Script | **approved** (2026-12-18), v2 with the confession split, 1,760 words |
 | Packaging lock | **approved** (2026-12-18): title A + thumbnail T1 |
-| Production lock | not reached |
+| Production lock | **awaiting user** (stories/002/production-plan.md) |
 
 ## Approved decisions
 - Stage-gated workflow with this skill.
@@ -21,7 +21,7 @@ Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Run
 - G2: 11-beat architecture (stories/002/architecture.md).
 
 ## Pending decisions
-- Stage 9 production plan (voice, sound, visuals) → production lock. No paid generation before that lock.
+- Production lock: approve the plan and D1–D4 (voice source, narrator, video pipeline, mix target). Voice test is the first keyed step and needs the user's yes.
 - Native-speaker read of the dialect lines before voicing (recommended).
 - bKash SMS format: no longer needed (the script finds the shop via the call-back).
 - Monmochon channel handle (baseline; optional vidIQ connection).
@@ -49,4 +49,4 @@ None (no analytics supplied).
 Story 002 script v2 (approved, locked): 1,760 Bengali words ≈ 14.1 min at 125 wpm (estimate). 11 scenes, with a flash-forward cold open. Audit PASS (average 8.33; Bengali quality 7, originality 7). v1 (8.0) was revised on the user's editor notes. Files: stories/002/script.txt (voice copy), script-master.md (scenes, pronunciation, dialect, facts), audit.md.
 
 ## Exact next action
-Stage 9: production plan for story 002 (voice, sound, visuals, render), presented for the production lock. Any paid tool use needs a quoted cost and the user's yes.
+User answers the production lock. On approval: voice test with voice-test.txt (Charon + one female voice) on the user's machine, using their own key.
