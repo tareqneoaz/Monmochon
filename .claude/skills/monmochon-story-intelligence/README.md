@@ -1,4 +1,4 @@
-# Monmochon Story Intelligence v2.3.4
+# Monmochon Story Intelligence v2.3.5
 
 An editorial, audience-intelligence, Bengali storytelling and production system for the Monmochon | মনমোচন YouTube channel. This release preserves the v2.0.0 editorial foundation and adds a dedicated Audio Engineering & Sound Design Engine.
 
@@ -79,6 +79,9 @@ The sample stereo YouTube delivery starting point is approximately -16 to -14 LU
 - Run the helper-script regression checks from the package root with `python scripts/test_skill.py`; these tests cover core calculations and selected input-validation cases, not every possible runtime environment.
 
 ## Version history
+
+### 2.3.5
+Speech bubble words are back to plain dark text with no outline.
 
 ### 2.3.4
 Speech bubble words are white with a thin dark outline (thinner than the captions, so letters stay open).
