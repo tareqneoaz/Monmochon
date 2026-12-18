@@ -30,7 +30,8 @@ Bangla psychological story channel. These rules come from the owner's feedback o
 - No energetic or "excited" delivery unless the story calls for it; the house tone is calm and restrained.
 - After generating:
   - report the real duration and pace;
-  - send the audio to the owner to listen to the tagged lines and names;
+  - send the audio to the owner **loudness-normalised to about −15 LUFS** (two-pass ffmpeg loudnorm, true peak −1.5), because raw ElevenLabs output is around −27 LUFS and sounds too quiet; keep the raw file untouched;
+  - ask them to listen to the tagged lines and names;
   - fix words with `pronunciation.json`, glitches with `--retake N`.
 - Mix target: −15 LUFS integrated, true peak ≤ −1 dBTP.
 
