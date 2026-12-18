@@ -50,4 +50,4 @@ None (no analytics supplied).
 Story 002 script v2 (approved, locked): 1,760 Bengali words ≈ 14.1 min at 125 wpm (estimate). 11 scenes, with a flash-forward cold open. Audit PASS (average 8.33; Bengali quality 7, originality 7). v1 (8.0) was revised on the user's editor notes. Files: stories/002/script.txt (voice copy), script-master.md (scenes, pronunciation, dialect, facts), audit.md.
 
 ## Exact next action
-Narration approved (12:19, Sabbir); it is the master timeline. Next: the sound plan (free draft, then a dry-run cost for a yes) and the visual prototype (free, about 15 s gate scene).
+Audio done: narration (Sabbir) + sounds + score, mixed to −15.0 LUFS (studio/videos/002-ochena-taka/final_audio_-15LUFS.wav, git-ignored; MP3 copy sent to the user). Next: the visual prototype (about 15 s gate scene, Rehana, Jobeda, Nasir) to choose the video pipeline (D3).
