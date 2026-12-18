@@ -28,13 +28,14 @@ The test variants below are for YouTube Studio's "Test & compare" only. Each ope
 | File | Pairs with | Picture | Text |
 |---|---|---|---|
 | `thumbnail_T1.jpg` | Title A (main) | Night gate, a man's silhouette behind the bars, a dropped torch lying in its own light, Rehana's back in the foreground | ১৪ মাস পর |
-| `thumbnail_T2.jpg` | Test only | Rehana on the floor of her dark room, her face lit by the phone; the red back of the phone (the Hero Prop) is at her chest | অচেনা নম্বর |
+| `thumbnail_T5.jpg` | Title A, tested against T1 | One night scene: Rehana in a pale-grey sari under the veranda, her face lit from below by the phone; three blurred villagers, one pointing at her; a popup with ৳, an unknown-caller avatar and «?» | টাকা আসে, / নাম নেই! |
+| `thumbnail_T2.jpg` | Spare | Rehana on the floor of her dark room, her face lit by the phone; the red back of the phone (the Hero Prop) is at her chest | অচেনা নম্বর |
 
-- Both thumbnails show scenes from the film.
-- Neither text repeats the title.
+- T1 and T2 show scenes from the film. T5 is a staged poster: Rehana wears a pale-grey sari, not her film costume, at the owner's request.
+- No thumbnail text repeats the title.
 - The bottom-right corner is empty.
-- Both were checked at phone size (320×180).
-- Neither shows the sender's face, so the title's question stays open.
+- All were checked at phone size (320×180).
+- None shows the sender's face, so the title's question stays open.
 
 ## Description
 
@@ -119,7 +120,7 @@ Sources: [YouTube Help: Disclosing use of altered or synthetic content](https://
 3. Audience: not made for kids. Altered content: No (see above). Category: Film & Animation, or Entertainment.
 4. Playlist: create «চুপ থাকার দাম» and add the video.
 5. End screen: keep it to YouTube's 5-second minimum, from 12:16 to the end. Put the subscribe button and the one video (story 001, the only one in the archive) in the **left half**. The last speech bubble, «বলেন, নাসির ভাই।», is at the upper right and should stay clear.
-6. Optional: in Studio's "Test & compare", test T1 against T2 with title A (thumbnails only), or titles A, B and C with T1. Change one thing at a time.
+6. **Thumbnail test (owner's decision 2026-12-18):** in Studio's "Test & compare", upload `thumbnail_T1.jpg` and `thumbnail_T5.jpg` with title A and test thumbnails only. Keep the title fixed until the test ends; YouTube picks the winner by watch time share. Test titles later, with the winning thumbnail.
 7. After publishing, post the pinned comment and pin it. Reply to early comments in the first few hours.
 8. Add the archive line to `studio/archive.txt`. That step happens in the repo; I can do it.
 9. After 7 and 28 days, send the YouTube Studio figures (impressions, CTR, 30-second retention, average view duration, the retention graph) for Stage 12.

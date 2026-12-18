@@ -9,7 +9,7 @@ Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Run
 | G1 Topic | **approved**: C2 widow / unknown monthly money (2026-12-18) |
 | G2 Story design | **approved** (2026-12-18) |
 | G3 Script | **approved** (2026-12-18), v2 with the confession split, 1,760 words |
-| Packaging lock | **approved** (2026-12-18): title A + thumbnail T1 |
+| Packaging lock | **approved** (2026-12-18): title A + thumbnail T1; T5 added 2026-12-18 as an A/B test against T1 (Test & compare, thumbnails only) |
 | Production lock | **approved** (2026-12-18): ElevenLabs, male narrator, prototype first, −15 LUFS |
 | Film | **approved** (2026-12-18): hand-drawn SVG, 103 shots, 12:21.7, 1080p24 |
 | Stage 10 render check | **passed** (2026-12-18): stories/002/render-check.md |
