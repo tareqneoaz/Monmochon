@@ -32,7 +32,8 @@ SHOT_CHANGE = ("on", "at", "delay", "over", "door", "lift")
 TEXT_STYLES = ("bubble", "card")
 TEXT_KEYS = ("on", "at", "delay", "until", "for", "text", "style", "by", "where", "talk", "_t", "_end")
 WHERES = ("top", "center", "bottom", "left", "right")
-CARD_SCALE = 0.68                # text cards are smaller labels than speech bubbles
+BUBBLE_SCALE = 0.78              # speech bubble text, relative to the base text size
+CARD_SCALE = 0.62                # text cards are smaller labels than speech bubbles
 OUTLINE = 3.5                    # default outline width, in picture units (1920 wide)
 OUTLINE_COLOUR = "#141018"
 SECONDS = {"face": 0.35, "arms": 0.7, "turn": 0.5, "look": 0.4, "tilt": 0.6, "door": 1.3, "lift": 1.2}
@@ -710,6 +711,23 @@ def caption_events(lines, part_start, part_end, ow, oh, lay, hide):
     return events
 
 
+def balanced_rows(text, per_line):
+    """Break text into the fewest lines that fit, with the lines about equally long (no lone last word)."""
+    words = text.split()
+    count = max(1, math.ceil(letters(text) / per_line))
+    while True:
+        target, rows = letters(text) / count, []
+        for word in words:
+            if rows and letters(rows[-1] + " " + word) <= max(target * 1.15, letters(word)) \
+                    and letters(rows[-1] + " " + word) <= per_line:
+                rows[-1] += " " + word
+            else:
+                rows.append(word)
+        if len(rows) <= count or count >= len(words):
+            return rows
+        count += 1
+
+
 def text_events(sh, people, a, b, part_start, ow, oh, font, lay):
     """ASS events for the shot's texts, timed from the start of this rendered part."""
     events, size = [], max(10, round(ow * 0.058 if ow < oh else oh * 0.052))
@@ -720,18 +738,13 @@ def text_events(sh, people, a, b, part_start, ow, oh, font, lay):
             continue
         text = str(tx["text"]).replace("\n", " ").replace("{", "(").replace("}", ")")
         card = tx.get("style", "bubble") == "card"
-        z = type_size(font, round(size * (CARD_SCALE if card else 1.0)))    # a card is a small label
-        pad = 0.9 if card else 1.2
+        z = type_size(font, round(size * (CARD_SCALE if card else BUBBLE_SCALE)))
+        pad = 0.9 if card else 1.0
         per_line = max(8, int((ow * 0.80 - z * pad) / (z * 0.50)))
-        rows = []
-        for word in text.split():
-            if rows and letters(rows[-1] + " " + word) <= per_line:
-                rows[-1] += " " + word
-            else:
-                rows.append(word)
+        rows = balanced_rows(text, per_line)
         text = "\\N".join(rows)
         width = max(letters(r) for r in rows) * z * 0.50 + z * pad
-        height = len(rows) * z * 1.25 + z * (0.5 if card else 0.8)
+        height = len(rows) * z * 1.25 + z * (0.5 if card else 0.6)
         pop = f"\\fscx45\\fscy45\\t(0,160,\\fscx106\\fscy106)\\t(160,240,\\fscx100\\fscy100)"
         fade = "\\fad(0,180)"
         style = tx.get("style", "bubble")
@@ -752,16 +765,16 @@ def text_events(sh, people, a, b, part_start, ow, oh, font, lay):
                 tail_x = min(max(hx, x - w / 2 + 30), x + w / 2 - 30) - x
             else:                                  # speaker off screen: plain bubble at the top
                 w, x, y, tail_x = min(width, ow * 0.9), ow / 2, max(oh * 0.06, safe_top), None
-            r = min(oh * 0.026, height / 2)
+            r = min(oh * 0.02, height / 2)
             l, rt, bot = -w / 2, w / 2, height
             shape = f"m {l + r:.0f} 0 "
             if tail_x is not None and tail_up:
-                tl = oh * 0.028
+                tl = oh * 0.022
                 shape += f"l {tail_x - tl / 2:.0f} 0 l {tail_x:.0f} {-tl:.0f} l {tail_x + tl / 2:.0f} 0 "
             shape += (f"l {rt - r:.0f} 0 b {rt:.0f} 0 {rt:.0f} 0 {rt:.0f} {r:.0f} "
                       f"l {rt:.0f} {bot - r:.0f} b {rt:.0f} {bot:.0f} {rt:.0f} {bot:.0f} {rt - r:.0f} {bot:.0f} ")
             if tail_x is not None and not tail_up:
-                tl = oh * 0.028
+                tl = oh * 0.022
                 shape += f"l {tail_x + tl / 2:.0f} {bot:.0f} l {tail_x:.0f} {bot + tl:.0f} l {tail_x - tl / 2:.0f} {bot:.0f} "
             shape += (f"l {l + r:.0f} {bot:.0f} b {l:.0f} {bot:.0f} {l:.0f} {bot:.0f} {l:.0f} {bot - r:.0f} "
                       f"l {l:.0f} {r:.0f} b {l:.0f} 0 {l:.0f} 0 {l + r:.0f} 0")

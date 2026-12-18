@@ -80,6 +80,9 @@ The sample stereo YouTube delivery starting point is approximately -16 to -14 LU
 
 ## Version history
 
+### 2.3.3
+Speech bubbles are smaller (text, padding, corners and tail) and their lines are balanced.
+
 ### 2.3.2
 Text cards are smaller (about two-thirds of a bubble) and move on their own to a clear spot when they would cover a face or a held prop.
 
