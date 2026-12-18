@@ -1,12 +1,12 @@
 # Monmochon Portable Project Record (EXPORT)
 
-Date: 2026-12-18 · Skill: Monmochon Story Intelligence v2.1.3 · Milestone: Stage 2 complete, waiting at G1
+Date: 2026-12-18 · Skill: Monmochon Story Intelligence v2.1.3 · Milestone: G1 approved, Stage 4 DEVELOP drafted
 Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Runtime: 10–15 min (~1,300–1,900 words)
 
 ## Gate status
 | Gate | Status |
 |---|---|
-| G1 Topic | **awaiting user** (recommendation: C3) |
+| G1 Topic | **approved**: C2 widow / unknown monthly money (2026-12-18) |
 | G2 Story design | not reached |
 | G3 Script | not reached |
 | Packaging lock | not reached |
@@ -16,9 +16,10 @@ Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Run
 - Stage-gated workflow with this skill.
 - vidIQ: 40 credits first pass (25 spent) + 45 credits Stage 1 Lean (45 spent). Balance 1,747. No further spend approved.
 - Runtime 10–15 min.
+- G1 topic: C2 (user's choice; C3 had been recommended).
 
 ## Pending decisions
-- G1: approve / revise / challenge the topic.
+- DEVELOP changes: opponent → mother-in-law; pillar → Unspoken Truths.
 - Monmochon channel handle (baseline; optional vidIQ connection).
 
 ## Research summary (Mode B)
@@ -41,4 +42,4 @@ None yet.
 None (no analytics supplied).
 
 ## Exact next action
-User answers G1. On APPROVE → Stage 3 lock + Stage 4 DEVELOP (15-field opportunity, originality check) → stop at G2. No script before G2 approval.
+User reviews stories/002/develop.md → Stage 5 architecture (beats, arcs, retention and payoff maps) → G2. No script before G2 approval.

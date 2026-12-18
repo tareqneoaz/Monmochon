@@ -8,8 +8,10 @@ Record only decisions the user approved (or an auto-run committed). Never change
 | 2026-12-18 | Research spend | Up to 40 vidIQ credits for first research pass | approved | 25 spent |
 | 2026-12-18 | Runtime target | 10–15 min (~1,300–1,900 words) | approved | user choice via question |
 | 2026-12-18 | Stage 1 research spend | Lean plan, ~45 vidIQ credits | approved | 45 spent; balance 1,747 |
-| 2026-12-18 | Topic (G1) | Recommended: C3 mother / stolen cash / Romania flight (8.1, Medium confidence) | pending G1 | see topics/g1-topic-2026-12-18.md; runners-up C2, C1 |
+| 2026-12-18 | Topic (G1) | C2: widow receives money monthly from an unknown number | approved | user chose C2 over the C3 recommendation (all three tied at 8.1) |
+| 2026-12-18 | Story 002 development | Opponent → mother-in-law (grief), pillar → Unspoken Truths | pending | proposed in stories/002/develop.md; needs user OK |
 
 ## Change log
 - 2026-12-18: ledger created at Stage 0.
 - 2026-12-18: runtime and Stage 1 budget approved; Stage 1 + Stage 2 done; G1 recommendation recorded as pending.
+- 2026-12-18: G1 approved (C2). Stage 4 DEVELOP drafted.
