@@ -1,6 +1,6 @@
 # Monmochon Portable Project Record (EXPORT)
 
-Date: 2026-12-18 · Skill: Monmochon Story Intelligence v2.1.3 · Milestone: G2 approved, script written and audited, awaiting G3
+Date: 2026-12-18 · Skill: Monmochon Story Intelligence v2.1.3 · Milestone: G3 approved, script locked
 Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Runtime: 10–15 min (~1,300–1,900 words)
 
 ## Gate status
@@ -8,7 +8,7 @@ Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Run
 |---|---|
 | G1 Topic | **approved**: C2 widow / unknown monthly money (2026-12-18) |
 | G2 Story design | **approved** (2026-12-18) |
-| G3 Script | **awaiting user** on v2 (REVISE applied; audit PASS 8.33) |
+| G3 Script | **approved** (2026-12-18), v2 with the confession split, 1,760 words |
 | Packaging lock | not reached |
 | Production lock | not reached |
 
@@ -21,7 +21,7 @@ Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Run
 - G2: 11-beat architecture (stories/002/architecture.md).
 
 ## Pending decisions
-- G3: approve / revise / challenge the script (stories/002/script-master.md, audit.md). Five optional fixes listed in the audit.
+- Stage 8 packaging: start, and whether to spend vidIQ credits on title/thumbnail scoring.
 - Native-speaker read of the dialect lines before voicing (recommended).
 - bKash SMS format: no longer needed (the script finds the shop via the call-back).
 - Monmochon channel handle (baseline; optional vidIQ connection).
@@ -46,7 +46,7 @@ None yet.
 None (no analytics supplied).
 
 ## Script (Stage 6–7)
-Story 002 script v2: 1,765 Bengali words ≈ 14.1 min at 125 wpm (estimate). 11 scenes, with a flash-forward cold open. Audit PASS (average 8.33; Bengali quality 7, originality 7). v1 (8.0) was revised on the user's editor notes. Files: stories/002/script.txt (voice copy), script-master.md (scenes, pronunciation, dialect, facts), audit.md.
+Story 002 script v2 (approved, locked): 1,760 Bengali words ≈ 14.1 min at 125 wpm (estimate). 11 scenes, with a flash-forward cold open. Audit PASS (average 8.33; Bengali quality 7, originality 7). v1 (8.0) was revised on the user's editor notes. Files: stories/002/script.txt (voice copy), script-master.md (scenes, pronunciation, dialect, facts), audit.md.
 
 ## Exact next action
-User answers G3 on the script. On APPROVE → Stage 8 packaging (titles, thumbnail, description) for the packaging lock. Production (voice, sound, video) waits for the production lock.
+Stage 8 packaging (titles, thumbnail concept, description) → packaging lock. Production (voice, sound, video) only after the production lock. Script must not change without the user's approval.
