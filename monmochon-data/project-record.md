@@ -9,7 +9,7 @@ Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Run
 | G1 Topic | **approved**: C2 widow / unknown monthly money (2026-12-18) |
 | G2 Story design | **approved** (2026-12-18) |
 | G3 Script | **approved** (2026-12-18), v2 with the confession split, 1,760 words |
-| Packaging lock | not reached |
+| Packaging lock | **awaiting user** (stories/002/packaging.md; A + T1 recommended) |
 | Production lock | not reached |
 
 ## Approved decisions
@@ -21,7 +21,7 @@ Project: new video (002; the torn-deed story is 001) · Mode: stage-gated · Run
 - G2: 11-beat architecture (stories/002/architecture.md).
 
 ## Pending decisions
-- Stage 8 packaging: start, and whether to spend vidIQ credits on title/thumbnail scoring.
+- Packaging lock: choose a title direction and a thumbnail concept (no vidIQ used, by choice).
 - Native-speaker read of the dialect lines before voicing (recommended).
 - bKash SMS format: no longer needed (the script finds the shop via the call-back).
 - Monmochon channel handle (baseline; optional vidIQ connection).

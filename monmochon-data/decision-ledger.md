@@ -13,6 +13,8 @@ Record only decisions the user approved (or an auto-run committed). Never change
 | 2026-12-18 | G2 story design | 11-beat architecture, ~1,740 words / ~14 min | approved | stories/002/architecture.md; "Approve and write" |
 | 2026-12-18 | G3 script (v1) | Script 002, 1,579 words; audit PASS 8.0 | superseded | user chose REVISE with 11 editor notes |
 | 2026-12-18 | G3 script (v2) | Revision round 2 + Jobeda confession split: 1,760 words ≈ 14.1 min; audit PASS 8.33; flash-forward hook without names | approved | user: "স্ক্রিপ্ট অনুমোদন"; stories/002/script.txt is the locked text |
+| 2026-12-18 | Packaging spend | No vidIQ credits for packaging | approved | user: "ক্রেডিট ছাড়া শুরু" |
+| 2026-12-18 | Packaging lock | Title A + thumbnail T1 recommended | pending packaging lock | stories/002/packaging.md |
 
 ## Change log
 - 2026-12-18: ledger created at Stage 0.
@@ -22,3 +24,4 @@ Record only decisions the user approved (or an auto-run committed). Never change
 - 2026-12-18: G2 approved. Stage 6 script written; Stage 7 audit PASS (1 revision round); awaiting G3.
 - 2026-12-18: G3 REVISE by user (script-editor notes). Round 2 applied; awaiting G3.
 - 2026-12-18: G3 approved. Script locked (stories/002/script.txt). Next: Stage 8 packaging; production waits for the production lock.
+- 2026-12-18: Stage 8 packaging drafted without vidIQ; awaiting packaging lock.
