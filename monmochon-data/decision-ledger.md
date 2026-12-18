@@ -18,6 +18,7 @@ Record only decisions the user approved (or an auto-run committed). Never change
 | 2026-12-18 | Production lock | D1 ElevenLabs (monmochon-engine), D2 male narrator, D3 visual prototype first, D4 −15 LUFS / −1 dBTP | approved | user changed D1 (from Gemini) and D2 (from test both); each paid step still needs a quoted cost and a yes |
 | 2026-12-18 | ElevenLabs connection | Key saved as a network secret on the personal "Monmochon" cloud environment; Creator plan, 105,214 credits left, no overage | approved | user: "ক্লাউডে যোগ করো" |
 | 2026-12-18 | Voice audition | Sabbir only (Bengali-verified male, eleven_v4) | approved | 350 credits spent; balance ≈ 104,864 |
+| 2026-12-18 | Narrator voice | Sabbir (ElevenLabs 7PQ3ZU3VrV7ztRHM5ME7) set in studio/config.json | approved | user: "Sabbir রাখো" |
 
 ## Change log
 - 2026-12-18: ledger created at Stage 0.
@@ -32,3 +33,4 @@ Record only decisions the user approved (or an auto-run committed). Never change
 - 2026-12-18: Stage 9 production plan drafted (plan only, nothing generated); awaiting production lock.
 - 2026-12-18: Production lock approved with the user's D1–D4. Next: ElevenLabs setup and male-voice audition on the user's machine.
 - 2026-12-18: ElevenLabs connected; Sabbir audition generated (350 credits). Awaiting the user's listening verdict.
+- 2026-12-18: Sabbir chosen. Full narration dry run: up to 10,379 credits (account shows 105,060 left). Awaiting approval.
