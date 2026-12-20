@@ -20,7 +20,7 @@ Skill: Monmochon Story Intelligence (package v2.1.3; SKILL.md metadata says 2.1.
 - Earlier research today: research/source-log-2026-12-18.md (web + vidIQ YouTube search + rising keywords).
 
 ## Current stage
-- Stage: Story 003 — shot list approved; all 126 shots built, preview sheets awaiting approval
+- Stage: Story 003 — previews approved; full render in progress
 - Research: research/discover-2026-12-18.md; topics: topics/g1-topic-2026-12-18.md
 
 ## Open conflicts to resolve
