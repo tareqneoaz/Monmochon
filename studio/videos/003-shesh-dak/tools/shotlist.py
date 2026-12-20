@@ -1,0 +1,156 @@
+"""Build monmochon-data/stories/003/shot-list.md from timings.json (each shot starts on a sentence and ends where the next starts)."""
+import json, pathlib
+HERE = pathlib.Path(__file__).resolve().parent.parent
+T = json.load(open(HERE / 'timings.json'))
+S, DUR = T['sentences'], T['duration']
+# (first sentence, scene, place/light, frame/camera, action, on screen)
+SHOTS = [
+ (1,1,'R1 crossroads, dawn fog','wide / slow push','Nameless mother and son at the roadside; she holds the red pouch to her chest; far off a headlight grows in the fog. No faces (silhouettes).',''),
+ (3,1,'R1 crossroads, dawn fog','medium / slow push','Her hands pressing the red pouch to her chest; face out of light.',''),
+ (4,1,'R1 crossroads, dawn fog','medium / still','The young man, a new suitcase at his feet.',''),
+ (5,1,'R1 crossroads, dawn fog','close / still','He looks at the pouch as if it would burn his hand.',''),
+ (6,1,'R1 crossroads, dawn fog','wide / still','The bus stands in the fog, door open; a conductor hangs from it and shouts (silhouette).',''),
+ (8,1,'R1 crossroads, dawn fog','wide / slow pull back, fade','Fog swallows the frame: back to the night before.',''),
+ (9,2,'H1 house, lamp night','wide / still (fade in)','Anowara on the floor by the open suitcase, packing.','card: আগের রাত'),
+ (10,2,'insert, lamp','insert / still','Three shirts, two trousers, the borrowed winter jacket go in.',''),
+ (11,2,'insert, lamp','insert / slow push','The white towel; «রাসেল» embroidered in blue thread in the corner (plant).',''),
+ (12,2,'H1 house, lamp night','medium / still','Rasel puts on the jacket at the mirror, pleased.',''),
+ (15,2,'H1 house, lamp night','two-shot / still','She gets up and fixes his collar.',''),
+ (17,2,'H1 house, lamp night','medium / slow pan','The jute sacks of Hok Rice Mill piled by the door: her work (plant); the mill where Rasel keeps the books.',''),
+ (20,2,'memory, warm','insert / still','Last month: the red pay pouch, its neck band torn (plant).',''),
+ (21,2,'memory, warm','insert / still','Her needle pulls thick black stitches across the band; a knot on the reverse, her habit (signature sound).',''),
+ (23,2,'H1 house, lamp night','medium / still','Harun on the chouki counting papers: mortgage, samiti loan.',''),
+ (25,2,'H1 house, lamp night','close / still','Harun, for the third time: the six o\'clock bus.',''),
+ (28,2,'insert, lamp','insert / still','Rasel\'s phone rings; the screen reads «জসিম ভাই».','screen: জসিম ভাই'),
+ (30,2,'H1 house, lamp night','wide / still','Rasel takes the phone out to the yard; fourth call tonight.',''),
+ (32,3,'H1 doorway, night','two-shot / still','The neighbour\'s wife at the door, voice low: Bappi taken by the police; the week\'s pay stolen.',''),
+ (35,3,'H1 house, lamp night','medium / still','Rasel back from the yard hears it, says nothing, sits to eat with his head down.',''),
+ (39,3,'H1 house, lamp night','close / slow push','Anowara\'s spoon stops at the name.',''),
+ (41,3,'memory, desaturated','wide / still','Twelve years ago: a new bicycle broken in Hok\'s yard; a boy (Bappi) stands with his head down and takes the blame; young Anowara watches from far off. No beating shown.',''),
+ (45,4,'H1 house, lamp night','wide / still','Rasel goes out to say goodbye to friends.',''),
+ (46,4,'insert, lamp','insert / still','She unties the knot in her anchal: three thousand taka saved from sewing.',''),
+ (48,4,'H1 house, lamp night','medium / still','She goes to his cot, the old habit of leaving money under his mattress.',''),
+ (49,4,'insert, lamp','insert / still','Her hand lifts the mattress: red cloth (Hero Prop).',''),
+ (51,4,'insert, lamp','insert / slow push','Close: black thick stitches, the knot on the reverse. Her own stitch.',''),
+ (53,4,'insert, lamp','insert / still','She counts the notes. Once. Again. (plain notes, no real currency art)',''),
+ (56,4,'H1 house, lamp night','close / slow push','Her face. Two lakh forty thousand. Then the held silence.',''),
+ (57,4,'H1 house, lamp night','medium / still','A dog barks outside; she lowers the mattress, lifts it again.',''),
+ (60,4,'insert, lamp','insert / still','First thing she does: pushes the pouch deep under the twine in her sewing basket.',''),
+ (62,4,'H1 house, lamp night','close / still','Her hands shake but know what to do; they knew twelve years ago too.',''),
+ (64,4,'H1 house, lamp night','two-shot / still','Harun looks up: "মুখটা এমন ক্যান?" / "কিছু না। গরম।"',''),
+ (68,4,'H1 house, lamp night','wide / still','December night. Harun asks nothing more; he only wants the dawn.',''),
+ (71,4,'H1 house, lamp night','medium / still','Basket at her feet, she sits by the suitcase and refolds the towel.',''),
+ (73,4,'insert, lamp','insert / still','Her finger on the blue letters «রাসেল».',''),
+ (74,5,'H1 doorway, night','medium / still','A knock at half past ten: Kulsum, red eyes, a tiffin bowl.',''),
+ (77,5,'H1 house, lamp night','two-shot / still','Kulsum: the thana at dawn; the boy hasn\'t eaten since yesterday.',''),
+ (79,5,'H1 house, lamp night','wide / still','On the chouki together; the basket sits between their feet.',''),
+ (81,5,'H1 house, lamp night','close / still','Kulsum gives Hok\'s condition: the money back and the name, or no withdrawal.',''),
+ (84,5,'H1 house, lamp night','close / still','Anowara says nothing.',''),
+ (85,5,'H1 house, lamp night','two-shot / still','"What will my boy say?" Kulsum\'s hand falls on hers.',''),
+ (88,5,'H1 house, lamp night','close / still','Kulsum asks her to come to Hok after Fajr.',''),
+ (90,5,'insert, lamp','insert / still','In the basket, under the twine: the red pouch.',''),
+ (91,5,'H1 house, lamp night','close / still','"যামু," Anowara says.',''),
+ (92,5,'H1 doorway, night','medium / still','At the door Kulsum turns back: blessings for Rasel abroad.',''),
+ (95,6,'H1 house, lamp night','wide / still','Half past eleven: Rasel comes in; his mother sits on his cot, the red pouch on the mattress.',''),
+ (98,6,'H1 house, lamp night','two-shot / still','Nobody speaks (held silence).',''),
+ (99,6,'H1 house, lamp night','close / still','"আম্মা, এইটা..." She looks up; he doesn\'t finish.',''),
+ (102,6,'H1 house, lamp night','medium / still','He eases the door shut so Abba won\'t hear; back against the wall.',''),
+ (104,6,'H1 house, lamp night','medium / slow push','"I\'ll pay it back. First three months. All of it."',''),
+ (107,6,'H1 house, lamp night','two-shot / still','"ক্যামনে নিলি?" / "The office key is with me."',''),
+ (109,6,'H1 house, lamp night','close / still','Eyes on the floor: Thursday night, the drawer, Bappi at the front gate.',''),
+ (113,6,'H1 house, lamp night','close / still','"বাপ্পী থানায়।"',''),
+ (114,6,'H1 house, lamp night','medium / still','"They\'ll let him go. No proof. Two or three days."',''),
+ (117,6,'H1 house, lamp night','close / slow push','Her silence; then his voice breaks: the land, the six lakh, everything.',''),
+ (122,6,'insert, lamp','insert / slow push','She takes the pouch; her thumb runs over her own stitches (signature, memory).',''),
+ (124,6,'H1 house, lamp night','close / slow push','She has heard these words before, twelve years ago, inside herself.',''),
+ (126,7,'insert, night','insert / still','One o\'clock: «জসিম ভাই» again; Rasel doesn\'t answer; it keeps ringing.','card: রাত একটা'),
+ (130,7,'H1 house, lamp night','close / still','On the third call Anowara picks it up herself; a hurried man\'s voice (never seen).',''),
+ (132,7,'H1 house, lamp night','close / still','Rasel watches her listen; Jasim\'s demand: two lakh at the airport at nine, or no flight, no passport, no six lakh.',''),
+ (135,7,'H1 house, lamp night','two-shot / still','She cuts the call. "আরো দুই লাখ?"',''),
+ (137,7,'H1 house, lamp night','medium / still','Rasel: told three days ago; ticket and contract; the passport and visa are with Jasim.',''),
+ (141,7,'H1 house, lamp night','close / slow push','"I didn\'t tell Abba. Abba has nothing left."',''),
+ (144,7,'H1 house, lamp night','close / slow push','The pouch still in her lap. Not one note has gone anywhere.',''),
+ (148,7,'H1 house, lamp night','close / still','Hok\'s condition comes back to her: the money with the name. She sets it aside.',''),
+ (150,7,'H1 house, lamp night','two-shot / still','"The money goes back to the mill tonight. Nobody will know who took it."',''),
+ (152,7,'H1 house, lamp night','close / still','"তাইলে আমি যামু ক্যামনে, আম্মা?"',''),
+ (154,7,'H1 house, lamp night','close / slow push','She doesn\'t answer: her familiar road, quietly fixing things.',''),
+ (157,8,'K1 yard path, deep night','wide / slow pan','Half past two: she walks out with the basket; the path runs past Kulsum\'s house.','card: রাত আড়াইটা'),
+ (160,8,'K1 Kulsum\'s veranda, kupi','medium / still','Kulsum on the veranda by the kupi, awake; looks up at the footsteps.',''),
+ (163,8,'K1 Kulsum\'s veranda, kupi','two-shot / still','"কে? বুবু? এত রাতে?"',''),
+ (166,8,'K1 Kulsum\'s veranda, kupi','wide / still','No way to pass now. She sits beside her, the basket in her lap.',''),
+ (170,8,'K1 Kulsum\'s veranda, kupi','close / slow push','Kulsum, very quietly: "I never told anyone, Bubu." (music stops)',''),
+ (171,8,'K1 Kulsum\'s veranda, kupi','close / still','THE REVEAL, voice alone: at the thana window Bappi said he saw Rasel behind the office that night.',''),
+ (172,8,'insert, kupi','insert / still','Anowara\'s fingers grip the basket rim.',''),
+ (173,8,'K1 Kulsum\'s veranda, kupi','close / still','"Tell the police." "No, Ma. Rasel is going abroad."','bubble (s176): ওর কপাল আমি খারাপ করমু না।'),
+ (177,8,'K1 Kulsum\'s veranda, kupi','two-shot / still','"Just like when he was small. The bicycle too."',''),
+ (180,8,'K1 Kulsum\'s veranda, kupi','close / slow push','She knew. All these years Kulsum knew.',''),
+ (182,8,'K1 Kulsum\'s veranda, kupi','close / still','"Does Rasel know anything, Bubu? Do you?"',''),
+ (184,8,'K1 Kulsum\'s veranda, kupi','close / slow push','Anowara looks at the basket and sees clearly what a nameless return would do.',''),
+ (186,8,'imagined, desaturated','wide / still','The money found in the morning; Hok decides the thief got scared; the only thief he has is Bappi (thana gate, a small figure inside).',''),
+ (189,8,'K1 Kulsum\'s veranda, kupi','close / still','Bappi would take Rasel\'s blame again, for life.',''),
+ (191,8,'K1 Kulsum\'s veranda, kupi','close / still','"না," then the lie (held silence after it).','bubble (s192): কিছু জানি না।'),
+ (193,8,'K1 yard path, deep night','wide / still','She hears how it sounds; walks home with the basket.',''),
+ (195,9,'H1 house, before dawn','medium / still','Before Fajr, Harun returns from wudu; she sits in the dark, the red pouch in her lap.',''),
+ (197,9,'H1 house, before dawn','two-shot / still','She tells him everything in short pieces; he never stops her.',''),
+ (200,9,'H1 house, before dawn','medium / still','He lifts the pouch, feels its weight, sets it down.',''),
+ (201,9,'H1 house, before dawn','close / still','"চুপ থাক। পোলাটা যাক..." Bappi will be out in two days.',''),
+ (205,9,'H1 house, before dawn','close / slow push','How easy. How familiar. Twelve years ago she thought exactly this.',''),
+ (209,9,'H1 house, before dawn','two-shot / still','She says it.','bubble (s209): বাপ্পীও কারো পোলা।'),
+ (210,9,'H1 house, before dawn','medium / still','Harun turns to the window; outside, the Fajr azan begins (not heard in the mix).',''),
+ (213,10,'H1 house, before dawn','medium / still','She takes the pouch to Rasel: awake, on the floor by the suitcase, head on his knees.',''),
+ (216,10,'H1 house, before dawn','two-shot / still','"আম্মা, তুমি কী করবা?" She sits beside him.',''),
+ (218,10,'H1 house, before dawn','two-shot / slow push','"For years I decided for you. No more. Today you decide."','bubble (s219): আর না।'),
+ (221,10,'H1 house, before dawn','close / still','He says nothing, but lifts his head.',''),
+ (223,11,'R1 crossroads, dawn fog','wide / still','Just before six, the three stand at the crossroads; suitcase, Harun\'s bag; a headlight grows.',''),
+ (226,11,'R1 crossroads, dawn fog','two-shot / still','She takes the red pouch from under her anchal and puts it in both his hands.',''),
+ (227,11,'R1 crossroads, dawn fog','close / slow push','He stares: this money is the passport at nine; this money is Romania.',''),
+ (230,11,'R1 crossroads, dawn fog','two-shot / still','"I won\'t hide anything any more." She tells him Kulsum\'s words: the thana window.',''),
+ (233,11,'R1 crossroads, dawn fog','close / slow push','"ওর কপাল আমি খারাপ করমু না।" He didn\'t know; she sees it in his face.',''),
+ (236,11,'R1 crossroads, bus','wide / still','The bus stops; the conductor shouts: Dhaka Airport, last call (same line as the open).',''),
+ (239,11,'R1 crossroads, bus','medium / still','Harun steps forward with the suitcase: "রাসেল, ওঠ।"',''),
+ (241,11,'R1 crossroads, bus','two-shot / still','"Which way you go, you decide. If you want to give it back, I\'ll go with you."',''),
+ (243,11,'R1 crossroads, bus','close / still','Rasel presses the pouch to his chest (mirrors the open).',''),
+ (244,11,'R1 crossroads, bus','wide / still','The door open; the conductor calls again (held silence).',''),
+ (246,11,'R1 crossroads, bus','medium / still','Rasel takes one step back.',''),
+ (247,11,'R1 crossroads, dawn fog','wide / still','The bus goes into the fog with one empty seat.',''),
+ (248,12,'M1 mill office veranda, morning','wide / still','Hok counts the money twice; Anowara stands right behind Rasel.',''),
+ (250,12,'M1 mill office veranda, morning','close / still','Rasel\'s voice shakes but doesn\'t stop.','bubble (s250): চাচা, টাকা আমি নিছিলাম।'),
+ (252,12,'M1 mill office veranda, morning','medium / still','"Bappi did nothing. He only saw me. He told no one."',''),
+ (255,12,'M1 mill office veranda, morning','close / still','Hok, a long silence: "I\'ll withdraw the case. Don\'t come to the mill again."',''),
+ (258,12,'T1 thana gate, noon','wide / still','Bappi walks out of the thana gate; Kulsum holds her son.',''),
+ (260,12,'T1 thana gate, noon','wide / still','Across the road, Anowara stands.',''),
+ (262,12,'T1 thana gate, noon','medium / still','Kulsum looks, says nothing, takes her son\'s hand and walks the other way.',''),
+ (265,12,'insert, day','insert / still','Jasim\'s number rings eleven more times; nobody picks up.',''),
+ (267,12,'H1 house, day','insert / still','The six lakh never came back: the mortgage papers on the chouki.',''),
+ (268,12,'H2 doorstep, afternoon','wide / still','A week later Anowara sews sacks at the door; another village mill\'s sacks.','card: এক সপ্তাহ পরে'),
+ (270,12,'H2 doorstep, afternoon','wide / still','A shadow falls. Kulsum.',''),
+ (272,12,'H2 doorstep, afternoon','two-shot / still','Without a word she sits, takes a needle from the basket.',''),
+ (274,12,'insert, afternoon','insert / still','Two pairs of hands closing a sack together (signature sound, shared).',''),
+ (275,12,'H2 doorstep, afternoon','wide / slow pull back','They don\'t speak for a long time.',''),
+ (276,12,'M1 mill shed, day','wide / still','Rasel now hauls sacks at a market warehouse.',''),
+ (277,12,'H1 house, day','medium / still','The land papers are still at the samiti; Harun talks less now.',''),
+ (279,12,'H1 house, day','wide / slow push','In the corner, the suitcase is still packed.',''),
+ (280,12,'insert, day','insert / slow push, fade','On top, the white towel; in blue thread, «রাসেল». Hold, fade to black.',''),
+]
+def mmss(t): return f"{int(t//60)}:{t%60:04.1f}"
+rows = []
+for i, (s, sc, place, frame, act, txt) in enumerate(SHOTS):
+    a = 0 if i == 0 else S[s - 1]['start']
+    b = S[SHOTS[i + 1][0] - 1]['start'] if i + 1 < len(SHOTS) else DUR + 3.0
+    last = SHOTS[i + 1][0] - 1 if i + 1 < len(SHOTS) else len(S)
+    rows.append(f"| {i+1} | {sc} | {s}–{last} | {mmss(a)}–{mmss(b)} | {b-a:.1f}s | {place} | {frame} | {act} | {txt} |")
+out = pathlib.Path('/home/user/Monmochon/monmochon-data/stories/003/shot-list.md')
+hdr = f"""# Story 003 «শেষ ডাক»: shot list (from the paced narration timings)
+
+{len(SHOTS)} shots over {mmss(DUR + 3.0)} (13:10 voice + 3 s end hold). Each shot starts on a sentence and ends where the next starts. Built by `studio/videos/003-shesh-dak/tools/shotlist.py`.
+
+Places: **R1** foggy crossroads at dawn · **H1** Anowara's one-room house (lamp night / before dawn / day) · **K1** Kulsum's veranda by the kupi, and the yard path · **M1** Hok Rice Mill office veranda and shed · **T1** thana gate (no insignia) · **H2** the doorstep a week later · memory and imagined shots desaturated or warm.
+Rules: red only on the pouch · Jasim is only a voice and a name on the screen · no beating, no police violence shown · 5 speech bubbles (s176, 192, 209, 219, 250) · 5 small time cards · the azan isn't in the mix.
+
+| # | Sc | Sentences | Start–end | Len | Place / light | Frame / camera | Action | On screen (besides captions) |
+|---|---|---|---|---|---|---|---|---|
+"""
+out.write_text(hdr + "\n".join(rows) + "\n", encoding='utf-8')
+L=[float(r.split('|')[5].strip()[:-1]) for r in rows]
+print(len(SHOTS), 'shots; shortest', min(L), 'longest', max(L), 'avg', round(sum(L)/len(L),1))
+print([ (SHOTS[i][0],L[i]) for i in range(len(L)) if L[i]>14 or L[i]<2])
