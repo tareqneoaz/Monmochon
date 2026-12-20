@@ -1,6 +1,6 @@
 # Monmochon Project Context
 
-Last updated: 2026-12-18
+Last updated: 2026-12-20
 Skill: Monmochon Story Intelligence (package v2.1.3; SKILL.md metadata says 2.1.1)
 
 ## Channel
@@ -12,7 +12,7 @@ Skill: Monmochon Story Intelligence (package v2.1.3; SKILL.md metadata says 2.1.
 ## Tools available this session
 - Web search: yes   Page fetch: via fetch agent (YouTube pages untested)   Bash: yes (Python 3.13, ffmpeg)
 - vidIQ: connected, account linked to the Era Overlay channel only (2 subs, 23 videos). Monmochon is NOT connected, so channel-specific tools (video idea, audit, analytics) cannot read Monmochon.
-- vidIQ credits: 1,747 (resets 2027-01-16). Bengali is not a supported language in vidIQ outlier search.
+- vidIQ credits: 1,767 after Story 003 research (25 approved and spent 2026-12-20).
 - Paid-credit authorization: 40 credits (first pass, 25 spent) and 45 credits (Stage 1 Lean, 45 spent). No further spend approved.
 
 ## Files supplied
@@ -20,7 +20,7 @@ Skill: Monmochon Story Intelligence (package v2.1.3; SKILL.md metadata says 2.1.
 - Earlier research today: research/source-log-2026-12-18.md (web + vidIQ YouTube search + rising keywords).
 
 ## Current stage
-- Stage: production: look approved, D3 hand-drawn → shot list awaiting approval   Mode: stage-gated
+- Stage: Story 003 — G1 topic recommendation (C3) awaiting approval   Mode: stage-gated
 - Research: research/discover-2026-12-18.md; topics: topics/g1-topic-2026-12-18.md
 
 ## Open conflicts to resolve

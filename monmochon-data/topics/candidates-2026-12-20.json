@@ -1,0 +1,262 @@
+{
+ "candidates": [
+  {
+   "name": "C1 Father with dementia keeps saying 'I didn't push her'; daughter uncovers her own childhood act he took the blame for",
+   "pillar": "inner_world",
+   "scores": {
+    "demand": 7,
+    "drama": 7,
+    "emotion": 9,
+    "curiosity": 9,
+    "retention": 8,
+    "identity": 10,
+    "originality": 7
+   },
+   "evidence": "supported",
+   "archive_checked": true
+  },
+  {
+   "name": "C3 Night before son's Romania flight, mother finds stolen factory cash under his mattress; neighbour's son is in jail for it",
+   "pillar": "moral_dilemma",
+   "scores": {
+    "demand": 8,
+    "drama": 9,
+    "emotion": 8,
+    "curiosity": 8,
+    "retention": 8,
+    "identity": 9,
+    "originality": 7
+   },
+   "evidence": "supported",
+   "archive_checked": true
+  },
+  {
+   "name": "C4 Father who gave his building to his sons lives as a tenant in it; must decide whether to reclaim his right to live there",
+   "pillar": "unspoken_truths",
+   "scores": {
+    "demand": 6,
+    "drama": 7,
+    "emotion": 8,
+    "curiosity": 8,
+    "retention": 7,
+    "identity": 9,
+    "originality": 5
+   },
+   "evidence": "tentative",
+   "archive_checked": true
+  },
+  {
+   "name": "C5 Couple who have not spoken to each other in 12 years under one roof must stand together at their daughter's wedding",
+   "pillar": "relationships",
+   "scores": {
+    "demand": 7,
+    "drama": 6,
+    "emotion": 8,
+    "curiosity": 8,
+    "retention": 7,
+    "identity": 9,
+    "originality": 7
+   },
+   "evidence": "supported",
+   "archive_checked": true
+  },
+  {
+   "name": "C6 Teenage stepdaughter sets out to prove her stepmother is stealing from her father and finds what the money is really for",
+   "pillar": "relationships",
+   "scores": {
+    "demand": 7,
+    "drama": 8,
+    "emotion": 8,
+    "curiosity": 8,
+    "retention": 8,
+    "identity": 8,
+    "originality": 6
+   },
+   "evidence": "supported",
+   "archive_checked": true
+  },
+  {
+   "name": "C7 Young bank employee realises her mentor takes credit for her work and drove out the woman before her",
+   "pillar": "dark_side",
+   "scores": {
+    "demand": 4,
+    "drama": 7,
+    "emotion": 6,
+    "curiosity": 6,
+    "retention": 6,
+    "identity": 7,
+    "originality": 7
+   },
+   "evidence": "tentative",
+   "archive_checked": true
+  },
+  {
+   "name": "C8 Migrant returns after 9 years abroad; his youngest does not know him and his wife's brother has spent the savings",
+   "pillar": "unspoken_truths",
+   "scores": {
+    "demand": 8,
+    "drama": 7,
+    "emotion": 9,
+    "curiosity": 7,
+    "retention": 7,
+    "identity": 9,
+    "originality": 5
+   },
+   "evidence": "supported",
+   "archive_checked": true
+  },
+  {
+   "name": "C9 Younger brother is the only kidney match for his elder brother; his wife forbids it",
+   "pillar": "moral_dilemma",
+   "scores": {
+    "demand": 6,
+    "drama": 8,
+    "emotion": 8,
+    "curiosity": 6,
+    "retention": 7,
+    "identity": 8,
+    "originality": 4
+   },
+   "evidence": "tentative",
+   "archive_checked": true
+  },
+  {
+   "name": "C10 Scam-call worker, paying for his mother's treatment, is assigned a lonely retired man who keeps calling back just to talk",
+   "pillar": "moral_dilemma",
+   "scores": {
+    "demand": 5,
+    "drama": 8,
+    "emotion": 8,
+    "curiosity": 8,
+    "retention": 8,
+    "identity": 9,
+    "originality": 9
+   },
+   "evidence": "tentative",
+   "archive_checked": true
+  },
+  {
+   "name": "C11 Schoolteacher must testify against his childhood friend, now a local fixer, who once saved his life",
+   "pillar": "moral_dilemma",
+   "scores": {
+    "demand": 7,
+    "drama": 9,
+    "emotion": 7,
+    "curiosity": 7,
+    "retention": 8,
+    "identity": 8,
+    "originality": 7
+   },
+   "evidence": "supported",
+   "archive_checked": true
+  },
+  {
+   "name": "C12 Mother moves herself into an old-age home to save her son's marriage",
+   "pillar": "unspoken_truths",
+   "scores": {
+    "demand": 7,
+    "drama": 4,
+    "emotion": 7,
+    "curiosity": 5,
+    "retention": 5,
+    "identity": 7,
+    "originality": 3
+   },
+   "evidence": "supported",
+   "archive_checked": true,
+   "gate_failures": [
+    "depends almost entirely on sadness; very familiar trope"
+   ]
+  },
+  {
+   "name": "C13 Teenage son secretly works night deliveries to pay off the gambling debt his 'reformed' father still runs up",
+   "pillar": "dark_side",
+   "scores": {
+    "demand": 6,
+    "drama": 8,
+    "emotion": 8,
+    "curiosity": 7,
+    "retention": 7,
+    "identity": 8,
+    "originality": 7
+   },
+   "evidence": "tentative",
+   "archive_checked": true
+  },
+  {
+   "name": "N1 A father back after 14 years in Saudi learns his 17-year-old son has paid a broker for the boat route to Italy via Libya; he has two days and no authority over a son who barely knows him",
+   "pillar": "moral_dilemma",
+   "scores": {
+    "demand": 8,
+    "drama": 8,
+    "emotion": 9,
+    "curiosity": 7,
+    "retention": 7,
+    "identity": 9,
+    "originality": 8
+   },
+   "evidence": "supported",
+   "archive_checked": true
+  },
+  {
+   "name": "N2 The whole village thinks Shafiq has been in Dubai for three years; his wife finds his passport in the house. He never left: cheated by the agent, he works in Dhaka and sends the money as 'remittance'",
+   "pillar": "unspoken_truths",
+   "scores": {
+    "demand": 7,
+    "drama": 8,
+    "emotion": 8,
+    "curiosity": 10,
+    "retention": 9,
+    "identity": 9,
+    "originality": 6
+   },
+   "evidence": "supported",
+   "archive_checked": true
+  },
+  {
+   "name": "N3 Two brothers at their mother's last days: one sent money from Malaysia for 10 years, the other stayed and nursed her; she must say who gets the homestead",
+   "pillar": "relationships",
+   "scores": {
+    "demand": 8,
+    "drama": 7,
+    "emotion": 9,
+    "curiosity": 7,
+    "retention": 7,
+    "identity": 9,
+    "originality": 5
+   },
+   "evidence": "supported",
+   "archive_checked": true
+  },
+  {
+   "name": "N4 A migrant's wife who keeps the family accounts sees 40,000 taka a month vanish; the trail leads to her father-in-law repaying a secret debt from her husband's visa",
+   "pillar": "dark_side",
+   "scores": {
+    "demand": 7,
+    "drama": 7,
+    "emotion": 7,
+    "curiosity": 8,
+    "retention": 7,
+    "identity": 8,
+    "originality": 5
+   },
+   "evidence": "supported",
+   "archive_checked": true
+  },
+  {
+   "name": "N5 A visa agent's daughter discovers that one of the boys her father sent abroad died there, and that her father has been hiding it from the boy's mother for a year",
+   "pillar": "moral_dilemma",
+   "scores": {
+    "demand": 7,
+    "drama": 8,
+    "emotion": 8,
+    "curiosity": 8,
+    "retention": 8,
+    "identity": 8,
+    "originality": 6
+   },
+   "evidence": "tentative",
+   "archive_checked": true
+  }
+ ]
+}
