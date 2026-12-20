@@ -58,3 +58,6 @@ Record only decisions the user approved (or an auto-run committed). Never change
 
 - 2026-12-18 — Thumbnail T5 made from the owner's revised brief (`studio/videos/002-ochena-taka/thumbnail_T5.jpg`, built by `studio/film/thumb_t5.js`). One continuous night scene: Rehana in a pale-grey sari (differs from her film costume, as the owner asked), cyan phone light on hands and face with no halo, warm rim on the outer edge, three blurred villager silhouettes (one pointing) against amber courtyard light, ৳ / avatar / «?» popup, headline «টাকা আসে, / নাম নেই!» in white and gold (red stays reserved for the Hero Prop). Whether T5 replaces T1 or is A/B tested against it is still the owner's call.
 - 2026-12-18: Owner chose to A/B test T5 against T1 (YouTube "Test & compare", thumbnails only, title A fixed). Packaging lock is now title A + a T1/T5 thumbnail test; T2 is a spare. upload.md updated.
+
+## Story 003
+- 2026-12-20: Owner typed IDEA → Story 003 opened at Stage 0. Context read: 2-day-old research (discover-2026-12-18, Mode B), 13 scored candidates from 2026-12-18 (C3 scored highest but story 002 used C2), archive now 2 stories (fingerprint 002 added). vidIQ: +50 free daily credits claimed, balance 1,792. No paid research approved yet.
