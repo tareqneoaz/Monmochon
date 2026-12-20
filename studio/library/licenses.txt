@@ -29,3 +29,4 @@
 003-shesh-dak/effects/steps_earth.mp3 | ElevenLabs, generated on a paid plan | 2026-12-20 | slow footsteps on a packed earth village path at night, bare feet in sandals, close, quiet
 003-shesh-dak/effects/bus_stop.mp3 | ElevenLabs, generated on a paid plan | 2026-12-20 | an old diesel bus pulling up and stopping on a village road, brakes hissing, engine idling, door rattling open
 003-shesh-dak/music/score.mp3 | ElevenLabs, generated on a paid plan | 2026-12-20 | a thick needle pulled through jute, her stitch: the sound of how she mends things; a village house on a December night, a fogged dawn crossroads; a lone dotara over a low bowed cello
+003-shesh-dak/music/score.mp3 | ElevenLabs, generated on a paid plan | 2026-12-20 | a thick needle pulled through jute, her stitch: the sound of how she mends things; a village house on a December night, a fogged dawn crossroads; a lone bansuri over a soft tanpura drone
