@@ -78,3 +78,8 @@ Record only decisions the user approved (or an auto-run committed). Never change
 - voice.wav 664.8 s (11.1 min), 1,568 words, 142 wpm, 280 sentences → timings.json, captions.srt.
 - Listening copy voice_preview_-15LUFS (two-pass linear loudnorm; came out at −16.0 LUFS, peak −1.5, held by true peak). Raw file untouched.
 - Waiting on the owner: listen to the tagged lines (1, 52, 118, 170, 209, 241, 250, 279), the names and the dialect lines.
+
+## 2026-12-20 — Story 003 voice fixes (owner feedback round 1)
+- Owner: at 0:20 the word should be «চেঁচালো»; the narration lacks pauses.
+- `pronunciation.json`: «চেঁচাল» → «চেঁচালো» (voice only; captions keep the script spelling). The line occurs at sentences 6 and 237, so 2 parts need regenerating. Dry run: upper estimate 3,301 credits. **Not run; waiting for a yes.**
+- Pauses: new free tool `studio/tools/pace_voice.py` inserts silence at the quietest point between sentences (+0.30 s; +0.75 s at paragraph ends; +0.12 s inside one quote). Result: 664.8 s → 786.5 s (13.1 min, 120 wpm). It writes voice_paced.wav / timings_paced.json / captions_paced.srt and leaves the raw voice untouched. A 2½-minute test was sent to the owner. It must be re-run after any regeneration.
