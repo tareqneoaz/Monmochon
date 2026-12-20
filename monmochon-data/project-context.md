@@ -20,7 +20,7 @@ Skill: Monmochon Story Intelligence (package v2.1.3; SKILL.md metadata says 2.1.
 - Earlier research today: research/source-log-2026-12-18.md (web + vidIQ YouTube search + rising keywords).
 
 ## Current stage
-- Stage: Story 003 — narration approved (13:10 paced master); sound plan dry run 5,518 credits, awaiting approval
+- Stage: Story 003 — sounds generated (3,874 credits), mixed to −15 LUFS; reveal test with owner
 - Research: research/discover-2026-12-18.md; topics: topics/g1-topic-2026-12-18.md
 
 ## Open conflicts to resolve
