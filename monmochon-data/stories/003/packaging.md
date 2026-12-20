@@ -58,3 +58,6 @@ Tags (relevant only, not vidIQ-checked): বাংলা গল্প, জীব
 - Altered/synthetic disclosure: No (stylised animation and stock TTS), same reasoning as 002; re-check against the questions Studio asks at upload.
 - «গল্প» badge on both thumbnails; optional « | বাংলা গল্প» title suffix.
 - The title names a theft, which the story shows; nothing promised that isn't delivered.
+
+## Packaging lock — APPROVED 2026-12-20
+Title A (revised, front-loaded) + thumbnail T1. Test variants: title B, thumbnail T2.
