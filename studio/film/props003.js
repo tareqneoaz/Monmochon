@@ -100,10 +100,63 @@ const INSERTS = {
     base += `<g filter="url(#ol)"><path d="M160,260 L1760,260 L1600,1080 L320,1080 Z" fill="#9c7a4a"/><ellipse cx="960" cy="260" rx="800" ry="90" fill="#7d5f36"/></g>`;
     const k = ss(0.3, 1.8, t);
     base += `<g filter="url(#ol)">${pouch(960, lerp(380, 640, k), 0.7, 12, {})}</g>`;
+    const done = t > 50;
     const R = rng(4); let tw = ''; for (let i = 0; i < 14; i++) { const cx = 300 + R() * 1320, cy = 360 + R() * 200 + (i % 3) * 30; tw += `<ellipse cx="${f(cx)}" cy="${f(cy + (Math.abs(cx - 960) < 300 ? k * 40 : 0))}" rx="${f(120 + R() * 60)}" ry="${f(40 + R() * 16)}" fill="${i % 2 ? '#c2a878' : '#b89c6a'}"/>`; }
     base += `<g filter="url(#ol)">${tw}</g>`;
-    base += `<g filter="url(#ol)">${bigHand(lerp(1100, 1040, k), lerp(320, 560, k), 170, 1.5, SKIN, 'flat', SLEEVE)}</g>`;
+    if (!done) base += `<g filter="url(#ol)">${bigHand(lerp(1100, 1040, k), lerp(320, 560, k), 170, 1.5, SKIN, 'flat', SLEEVE)}</g>`;
+    else base += `<g filter="url(#ol)"><path d="M880,470 Q960,440 1040,470 L1030,520 Q960,500 890,520 Z" fill="#8e2f2b"/></g>`;
     return { base, lit: lampGlow(1600, 100, 1200, 0.5) };
+  },
+  // s10: clothes go into the suitcase
+  pack(t, o) {
+    let base = `<rect width="1920" height="1080" fill="#5a4434"/>`;
+    base += `<g filter="url(#ol)"><path d="M200,300 L1720,300 L1680,1080 L240,1080 Z" fill="#2e3a48"/><path d="M260,360 L1660,360 L1630,1080 L290,1080 Z" fill="#1d252e"/></g>`;
+    base += `<g filter="url(#ol)"><path d="M320,460 L900,470 L890,700 L330,690 Z" fill="url(#checkBlue)"/><path d="M340,720 L900,730 L890,960 L350,950 Z" fill="#6a7480"/><path d="M960,470 L1580,480 L1570,940 L970,930 Z" fill="#3a4250"/><path d="M1180,470 L1260,620 L1340,470" stroke="#2a313c" stroke-width="8" fill="none"/></g>`;
+    const k = ss(0.4, 1.8, t);
+    base += `<g filter="url(#ol)"><path d="M${f(lerp(1000, 980, k))},${f(lerp(120, 400, k))} l560,10 l-10,180 l-560,-10 Z" fill="#7a7468"/></g>`;
+    base += `<g filter="url(#ol)">${bigHand(lerp(1240, 1220, k), lerp(140, 420, k), 170, 1.4, SKIN, 'flat', SLEEVE)}</g>`;
+    return { base, lit: lampGlow(1500, 80, 1200, 0.5) };
+  },
+  // s20–21 memory: the torn band, then her needle pulling black stitches across it
+  mend(t, o) {
+    let base = `<rect width="1920" height="1080" fill="#6a5240"/>`;
+    base += `<g filter="url(#ol)">${pouch(1000, 860, 3.0, 0, { knot: !o.torn && t > 2.2 })}</g>`;
+    if (o.torn) base += `<path d="M830,440 l40,30 l-30,30 l40,30" stroke="#3a1210" stroke-width="10" fill="none"/>`;
+    else {
+      const k = (t * 0.6) % 1; const nx = lerp(720, 900, k), ny = lerp(380, 520, k);
+      base += `<g filter="url(#ol)"><path d="M${f(nx)},${f(ny)} L${f(nx + 140)},${f(ny - 120)}" stroke="#c9ccd0" stroke-width="9" stroke-linecap="round"/></g><path d="M${f(nx + 140)},${f(ny - 120)} Q${f(nx + 400)},${f(ny - 300)} 1600,120" stroke="#141018" stroke-width="5" fill="none"/>`;
+      base += `<g filter="url(#ol)">${bigHand(nx + 220, ny - 170, -130, 1.3, SKIN, 'pinch', SLEEVE)}</g>`;
+    }
+    return { base, lit: '' };
+  },
+  // s46: she unties the knot in her anchal: the folded notes
+  anchal(t, o) {
+    let base = `<rect width="1920" height="1080" fill="#5a4434"/>`;
+    base += `<g filter="url(#ol)"><path d="M200,0 L1500,0 Q1600,600 1460,1080 L380,1080 Q260,600 200,0 Z" fill="${SLEEVE}"/><path d="M380,1080 Q260,600 200,0" stroke="#8a6a4a" stroke-width="12" fill="none"/></g>`;
+    const k = ss(0.3, 1.6, t);
+    base += `<g filter="url(#ol)"><ellipse cx="760" cy="620" rx="${f(lerp(70, 170, k))}" ry="${f(lerp(60, 110, k))}" fill="#66717a"/></g>`;
+    if (k > 0.5) base += `<g filter="url(#ol)">${notes(780, 600, 3, 0.75 * k, -8)}</g>`;
+    base += `<g filter="url(#ol)">${bigHand(lerp(1000, 1060, k), 560, -60, 1.3, SKIN, 'pinch', SLEEVE)}${bigHand(560, 760, 50, 1.3, SKIN, 'grip', SLEEVE)}</g>`;
+    return { base, lit: lampGlow(1500, 100, 1200, 0.5) };
+  },
+  // s90: in the basket, under the twine, the red pouch (settled)
+  basket(t, o) { return INSERTS.hide(99, o); },
+  // s172: fingers grip the basket rim
+  rim(t, o) {
+    let base = `<rect width="1920" height="1080" fill="#2c2a2e"/>`;
+    base += `<g filter="url(#ol)"><path d="M0,560 Q960,470 1920,560 L1920,1080 L0,1080 Z" fill="#9c7a4a"/><path d="M0,560 Q960,470 1920,560" stroke="#7d5f36" stroke-width="40" fill="none"/>${[0, 1, 2, 3].map((i) => `<path d="M0,${640 + i * 100} Q960,${560 + i * 100} 1920,${640 + i * 100}" stroke="#7d5f36" stroke-width="5" fill="none"/>`).join('')}</g>`;
+    const k = ss(0.2, 0.7, t);
+    base += `<g filter="url(#ol)">${bigHand(940, lerp(470, 520, k), 175, 1.6, SKIN, k > 0.5 ? 'grip' : 'flat', SLEEVE)}</g>`;
+    return { base, lit: lampGlow(1200, 1000, 900, 0.7) };
+  },
+  // s267: mortgage + samiti papers on the chouki, by day
+  papers(t, o) {
+    let base = `<rect width="1920" height="1080" fill="#6a5240"/>`;
+    for (let i = 0; i < 5; i++) base += `<rect x="0" y="${i * 230}" width="1920" height="210" fill="${i % 2 ? '#6a5240' : '#634b3a'}"/>`;
+    base += `<g filter="url(#ol)"><rect x="500" y="240" width="700" height="560" fill="#e8e2d2" transform="rotate(-6,850,520)"/><rect x="760" y="300" width="700" height="560" fill="#ddd6c4" transform="rotate(5,1110,580)"/></g>`;
+    for (let i = 0; i < 9; i++) base += `<path d="M${820},${380 + i * 50} l560,${44}" stroke="#9aa6b0" stroke-width="4" transform="rotate(5,1110,580)"/>`;
+    base += `<circle cx="1300" cy="780" r="46" fill="none" stroke="#5a6a8a" stroke-width="5" opacity=".6"/>`;
+    return { base, lit: '' };
   },
   // signature: a sack needle through jute (s21 memory of the mend; s274 the two women sewing)
   jute(t, o) {

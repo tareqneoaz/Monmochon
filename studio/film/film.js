@@ -110,6 +110,9 @@ function worldProp(p, cam, t) {
     case 'suitcase': g = `<rect x="-120" y="-150" width="240" height="160" rx="12" fill="#2e3a48" ${O}/><rect x="-120" y="-150" width="240" height="20" rx="8" fill="#3a4858"/><path d="M-40,-150 L-40,-176 L40,-176 L40,-150" stroke="#1d252e" stroke-width="10" fill="none"/>`; break;
     case 'basket': g = require('./sets003.js').basketSVG(0, 0, 1).replace('<g filter="url(#ol)">', '<g>'); break;
     case 'papers': g = `<rect x="-60" y="-8" width="120" height="16" fill="#e8e2d2" ${O}/><rect x="-40" y="-14" width="110" height="14" fill="#ddd6c4" ${O} transform="rotate(-6)"/>`; break;
+    case 'cycle': g = `<circle cx="-90" cy="-40" r="44" fill="none" stroke="#3a3d40" stroke-width="8"/><circle cx="90" cy="-30" r="44" fill="none" stroke="#3a3d40" stroke-width="8" transform="rotate(20,90,-30)"/><path d="M-90,-40 L-20,-90 L60,-80 L90,-30 M-20,-90 L0,-40 L-90,-40 M60,-80 L50,-110" stroke="#4a6a8a" stroke-width="9" fill="none"/><path d="M30,-118 L70,-104" stroke="#1d1f20" stroke-width="10"/>`; break;
+    case 'sackFull': g = `<path d="M-60,-100 Q0,-120 60,-100 L70,40 Q0,56 -70,40 Z" fill="#b09668" ${O}/><path d="M-50,-60 L50,-60 M-56,-10 L56,-10" stroke="#8a7048" stroke-width="4"/>`; break;
+    case 'tiffin': g = `<rect x="-20" y="-50" width="40" height="50" rx="6" fill="#a9b0b4" ${O}/>`; break;
     case 'kupi': g = `<path d="M-16,0 L16,0 L10,-26 L-10,-26 Z" fill="#6a6a6a" ${O}/><path d="M0,-60 q10,14 0,26 q-10,-12 0,-26 Z" fill="#ffd27a"/>`; break;
     case 'sackOpen': g = `<path d="M-160,-30 Q0,-44 160,-30 L150,30 Q0,44 -150,30 Z" fill="#a88d62" ${O}/><path d="M-150,-4 L150,-4" stroke="#8a7048" stroke-width="6"/>`; break;
     default: g = '';
