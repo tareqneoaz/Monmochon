@@ -72,3 +72,9 @@ Record only decisions the user approved (or an auto-run committed). Never change
 - 2026-12-20: **Packaging lock approved (Story 003):** title A «ছেলের তোশকের নিচে চুরির টাকা পেলেন মা, বিদেশ যাওয়ার আগের রাতে» (optional « | বাংলা গল্প» suffix) + thumbnail T1 (red pouch ~40% of frame in grey fog, «কাকে বাঁচাবেন?», «গল্প» badge). Test plan: titles A vs B on T1 first, then T1 vs T2.
 - 2026-12-20: Production lock proposed for Story 003 (same as 002): ElevenLabs eleven_v4, narrator Sabbir, hand-drawn SVG film kit, mix −15 LUFS. Voice prepared in studio/videos/003-shesh-dak: 280 sentences, 8 tags (1 quietly, 52 quietly, 118 sad, 170 quietly, 209 firmly, 241 gently, 250 sad, 279 gently). Dry run: 6 parts, upper estimate 9,436 ElevenLabs credits (56,546 left this period; cap 30,000). Nothing generated.
 - 2026-12-20: **Production lock approved (Story 003)**, same as 002: ElevenLabs eleven_v4, Sabbir, hand-drawn SVG film kit, −15 LUFS. Owner approved voice generation (upper estimate 9,436 credits); started with --yes.
+
+## 2026-12-20 — Story 003 voice generated
+- `voice.py --yes` finished: 6 parts, **4,151 ElevenLabs credits** used (estimate was 9,436). About 52,395 left this period.
+- voice.wav 664.8 s (11.1 min), 1,568 words, 142 wpm, 280 sentences → timings.json, captions.srt.
+- Listening copy voice_preview_-15LUFS (two-pass linear loudnorm; came out at −16.0 LUFS, peak −1.5, held by true peak). Raw file untouched.
+- Waiting on the owner: listen to the tagged lines (1, 52, 118, 170, 209, 241, 250, 279), the names and the dialect lines.
