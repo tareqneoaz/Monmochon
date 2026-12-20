@@ -3,8 +3,8 @@ const fs = require('fs');
 const core = require('./core.js');
 const { f, ss, lerp, cl, look, camAt, captionSVG, bubbleSVG, cardSVG, blinkAt, OUT } = core;
 const { figure, ARMS, CAST, holdProp } = require('./rig.js');
-const SETS = require('./sets.js');
-const { INSERTS } = require('./props.js');
+const SETS = { ...require('./sets.js'), ...require('./sets003.js') };
+const INSERTS = { ...require('./props.js').INSERTS, ...require('./props003.js').INSERTS };
 const GATE = require('./gate.js');
 
 // silent hold after the last line before the final fade (the mux pads the audio to match)
@@ -105,6 +105,13 @@ function worldProp(p, cam, t) {
     case 'lamp': g = `<ellipse cx="0" cy="-10" rx="16" ry="10" fill="#e8b45a" ${O}/><rect x="-6" y="-10" width="12" height="20" fill="#6a5a3a" ${O}/>`; break;
     case 'cloth': g = `<path d="M-700,40 Q-300,-30 0,-10 Q300,-40 700,30 L700,200 L-700,200 Z" fill="#ece9e1" ${O}/>`; break;
     case 'blouses': g = `<path d="M-80,-30 L80,-30 L86,0 L-86,0 Z" fill="#7a6a52" ${O}/>`; break;
+    // ---- story 003 ----
+    case 'pouch': g = require('./props003.js').pouch(0, 0, 0.16, p.rot || 0, { knot: true, bulge: true }); break;
+    case 'suitcase': g = `<rect x="-120" y="-150" width="240" height="160" rx="12" fill="#2e3a48" ${O}/><rect x="-120" y="-150" width="240" height="20" rx="8" fill="#3a4858"/><path d="M-40,-150 L-40,-176 L40,-176 L40,-150" stroke="#1d252e" stroke-width="10" fill="none"/>`; break;
+    case 'basket': g = require('./sets003.js').basketSVG(0, 0, 1).replace('<g filter="url(#ol)">', '<g>'); break;
+    case 'papers': g = `<rect x="-60" y="-8" width="120" height="16" fill="#e8e2d2" ${O}/><rect x="-40" y="-14" width="110" height="14" fill="#ddd6c4" ${O} transform="rotate(-6)"/>`; break;
+    case 'kupi': g = `<path d="M-16,0 L16,0 L10,-26 L-10,-26 Z" fill="#6a6a6a" ${O}/><path d="M0,-60 q10,14 0,26 q-10,-12 0,-26 Z" fill="#ffd27a"/>`; break;
+    case 'sackOpen': g = `<path d="M-160,-30 Q0,-44 160,-30 L150,30 Q0,44 -150,30 Z" fill="#a88d62" ${O}/><path d="M-150,-4 L150,-4" stroke="#8a7048" stroke-width="6"/>`; break;
     default: g = '';
   }
   const flt = p.noOl ? '' : ' filter="url(#ol)"';

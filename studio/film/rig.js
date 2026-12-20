@@ -51,6 +51,16 @@ function holdProp(kind, H, side, u, C) {
       return `<rect x="${f(H[0] - 30)}" y="${f(H[1] - 20)}" width="60" height="40" rx="3" fill="#4c6a80" stroke="${OUT}" stroke-width="${f(lw)}"/>`;
     case 'bag':
       return `<path d="M${f(H[0] - 40)},${f(H[1])} L${f(H[0] + 40)},${f(H[1])} L${f(H[0] + 34)},${f(H[1] + 60)} L${f(H[0] - 34)},${f(H[1] + 60)} Z" fill="#7a6a52" stroke="${OUT}" stroke-width="${f(lw)}"/>`;
+    case 'pouch': // story 003 Hero Prop: red cloth pay pouch, black thick stitches on the strap
+      return `<g transform="translate(${f(H[0])},${f(H[1])})"><path d="M-17,-14 L17,-14 L20,20 Q0,27 -20,20 Z" fill="#8e2f2b" stroke="${OUT}" stroke-width="${f(lw)}"/><path d="M-12,-14 Q0,-30 12,-14" stroke="${OUT}" stroke-width="${f(lw + 1.5)}" fill="none"/><path d="M-12,-14 Q0,-30 12,-14" stroke="#6d2522" stroke-width="2.4" fill="none"/><path d="M-5,-25 l3,4 M1,-26 l3,4" stroke="#141018" stroke-width="1.6"/></g>`;
+    case 'towel':
+      return `<path d="M${f(H[0] - 26)},${f(H[1] - 10)} L${f(H[0] + 26)},${f(H[1] - 10)} L${f(H[0] + 22)},${f(H[1] + 30)} L${f(H[0] - 22)},${f(H[1] + 30)} Z" fill="#efebe2" stroke="${OUT}" stroke-width="${f(lw)}"/><path d="M${f(H[0] - 14)},${f(H[1] + 20)} l14,0" stroke="#3d5a80" stroke-width="2.4"/>`;
+    case 'tiffin':
+      return `<rect x="${f(H[0] - 16)}" y="${f(H[1] - 6)}" width="32" height="40" rx="5" fill="#a9b0b4" stroke="${OUT}" stroke-width="${f(lw)}"/><path d="M${f(H[0] - 16)},${f(H[1] + 8)} L${f(H[0] + 16)},${f(H[1] + 8)} M${f(H[0] - 16)},${f(H[1] + 22)} L${f(H[0] + 16)},${f(H[1] + 22)}" stroke="#7d868b" stroke-width="2"/><path d="M${f(H[0] - 8)},${f(H[1] - 6)} Q${f(H[0])},${f(H[1] - 22)} ${f(H[0] + 8)},${f(H[1] - 6)}" stroke="#7d868b" stroke-width="3" fill="none"/>`;
+    case 'papers':
+      return `<rect x="${f(H[0] - 22)}" y="${f(H[1] - 30)}" width="44" height="56" fill="#e8e2d2" stroke="${OUT}" stroke-width="${f(lw)}" transform="rotate(-8,${f(H[0])},${f(H[1])})"/><path d="M${f(H[0] - 14)},${f(H[1] - 16)} l26,-4 M${f(H[0] - 13)},${f(H[1] - 6)} l26,-4 M${f(H[0] - 12)},${f(H[1] + 4)} l20,-3" stroke="#9aa6b0" stroke-width="2"/>`;
+    case 'needle':
+      return `<path d="M${f(H[0] - 4)},${f(H[1] - 30)} L${f(H[0] + 2)},${f(H[1] + 6)}" stroke="#c9ccd0" stroke-width="2.6"/><path d="M${f(H[0] - 4)},${f(H[1] - 30)} Q${f(H[0] - 40)},${f(H[1] - 10)} ${f(H[0] - 30)},${f(H[1] + 30)}" stroke="#c2a878" stroke-width="2" fill="none"/>`;
     case 'cup':
       return `<path d="M${f(H[0] - 10)},${f(H[1] - 14)} L${f(H[0] + 10)},${f(H[1] - 14)} L${f(H[0] + 8)},${f(H[1] + 6)} L${f(H[0] - 8)},${f(H[1] + 6)} Z" fill="#e8e2d6" stroke="${OUT}" stroke-width="${f(lw)}"/>`;
     default: return '';
@@ -346,6 +356,15 @@ const CAST = {
   cousin2: { male: true, skin: '#8d6b54', hair: 'short', hairColor: '#151515', stubble: true, top: { type: 'shirt', color: '#6a5545', fill: 'url(#checkBrown)' }, bottom: { type: 'lungi', color: '#3c4a58', fill: 'url(#checkLungi)' }, sleeve: 'full' },
   woman1: { skin: '#a07a5c', hair: 'bun', hairColor: '#1a1512', top: { type: 'sari', color: '#c9c3b6', border: '#8a8a7a' }, bottom: { type: 'sari', color: '#c2bcaf', border: '#8a8a7a' }, cover: { type: 'ghomta', color: '#c9c3b6', border: '#8a8a7a' }, sleeve: 'full', age: 0.5 },
   woman2: { skin: '#9a765c', hair: 'bun', hairColor: '#1a1512', top: { type: 'sari', color: '#5d6873', border: '#a89a7a' }, bottom: { type: 'sari', color: '#56616b', border: '#a89a7a' }, cover: { type: 'ghomta', color: '#5d6873', border: '#a89a7a' }, sleeve: 'full', age: 0.3 },
+  // ---- story 003 «শেষ ডাক» ----
+  anowara: { name: 'আনোয়ারা', skin: '#a07a5c', hair: 'bun', hairColor: '#1a1512', top: { type: 'sari', color: '#6f7a80', border: '#8a6a4a' }, bottom: { type: 'sari', color: '#66717a', border: '#8a6a4a' }, cover: { type: 'ghomta', color: '#6f7a80', border: '#8a6a4a' }, sleeve: 'full', age: 0.45 },
+  rasel: { name: 'রাসেল', male: true, skin: '#9a7559', hair: 'short', hairColor: '#141414', top: { type: 'shirt', color: '#5a6470' }, bottom: { type: 'pants', color: '#2c3038' }, sleeve: 'full', build: 0.9, shoe: '#3a2c24' },
+  raselJacket: { name: 'রাসেল', male: true, skin: '#9a7559', hair: 'short', hairColor: '#141414', top: { type: 'shirt', color: '#2f3a46' }, bottom: { type: 'pants', color: '#2c3038' }, sleeve: 'full', build: 0.94, shoe: '#3a2c24' },
+  harun: { name: 'হারুন', male: true, skin: '#8f6d55', hair: 'grey', hairColor: '#9a958c', stubble: true, top: { type: 'shirt', color: '#8a8274' }, bottom: { type: 'lungi', color: '#3c4a58', fill: 'url(#checkLungi)' }, sleeve: 'full', age: 0.8, build: 0.92, browColor: '#8a857c' },
+  kulsum: { name: 'কুলসুম', skin: '#9c785e', hair: 'bun', hairColor: '#2a2522', top: { type: 'sari', color: '#5e6a5c', border: '#a08a5a' }, bottom: { type: 'sari', color: '#56614f', border: '#a08a5a' }, cover: { type: 'ghomta', color: '#5e6a5c', border: '#a08a5a' }, sleeve: 'full', age: 0.55 },
+  bappi: { name: 'বাপ্পী', male: true, skin: '#8e6a52', hair: 'messy', hairColor: '#151515', top: { type: 'shirt', color: '#6a7466' }, bottom: { type: 'pants', color: '#3a3e44' }, sleeve: 'full', build: 0.9 },
+  hok: { name: 'হক সাহেব', male: true, skin: '#9a765c', hair: 'grey', hairColor: '#cfcac0', beard: 'white', top: { type: 'panjabi', color: '#d9d2c0' }, bottom: { type: 'pajama', color: '#cfc8b6' }, cover: { type: 'tupi', color: '#efebe2' }, sleeve: 'full', age: 0.9, build: 1.08, browColor: '#d8d3c8' },
+  conductor: { male: true, skin: '#8e6a52', hair: 'short', hairColor: '#151515', top: { type: 'shirt', color: '#7a6a55' }, bottom: { type: 'pants', color: '#3a3e44' }, sleeve: 'short', build: 0.88 },
   rehanaMother: { skin: '#9e7a5f', hair: 'grey', hairColor: '#2a2522', top: { type: 'sari', color: '#7a5f4a', border: '#c9b48a' }, bottom: { type: 'sari', color: '#70573f', border: '#c9b48a' }, cover: { type: 'ghomta', color: '#7a5f4a', border: '#c9b48a' }, sleeve: 'full', age: 0.8 },
   man1: { male: true, skin: '#8d6b54', hair: 'short', hairColor: '#151515', top: { type: 'panjabi', color: '#cfc9bb' }, bottom: { type: 'pajama', color: '#cfc9bb' }, cover: { type: 'tupi', color: '#efebe2' }, sleeve: 'full' },
 };

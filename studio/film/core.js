@@ -55,6 +55,9 @@ const LOOKS = {
   nightInsert: [{ c: '#4a5878', o: 0.62, b: 'multiply' }],
   warm: [{ c: '#c99a62', o: 0.45, b: 'multiply' }, { c: '#ffe0b0', o: 0.15, b: 'soft-light' }],
   cold: [{ c: '#3d5a8a', o: 0.78, b: 'multiply' }, { c: '#9fb8e0', o: 0.10, b: 'screen' }],
+  lampNight: [{ c: '#33324a', o: 0.62, b: 'multiply' }],
+  lampInsert: [{ c: '#6a5446', o: 0.42, b: 'multiply' }],
+  kupiNight: [{ c: '#272c44', o: 0.66, b: 'multiply' }],
   desat: [{ c: '#8a8a8a', o: 1, b: 'saturation' }, { c: '#7d8796', o: 0.35, b: 'multiply' }],
 };
 function look(name) {
