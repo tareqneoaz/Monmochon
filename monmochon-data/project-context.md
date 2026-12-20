@@ -20,7 +20,7 @@ Skill: Monmochon Story Intelligence (package v2.1.3; SKILL.md metadata says 2.1.
 - Earlier research today: research/source-log-2026-12-18.md (web + vidIQ YouTube search + rising keywords).
 
 ## Current stage
-- Stage: Story 003 — new bansuri+tanpura score (2,718 credits), remixed −15 LUFS; reveal test with owner
+- Stage: Story 003 — mix approved (−15 LUFS, 13:10); next: visual prototype + shot list
 - Research: research/discover-2026-12-18.md; topics: topics/g1-topic-2026-12-18.md
 
 ## Open conflicts to resolve
