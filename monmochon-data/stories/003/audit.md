@@ -54,3 +54,26 @@ Please have someone read these dialect forms aloud: হইবো, পাইব�
 ## 8. Production notes carried forward
 - Red is reserved for the Hero Prop: the mill's cash pouch. The towel's embroidery is blue for that reason.
 - Planned silences for the edit: after "দুই লাখ চল্লিশ হাজার" (scene 2), after "অনেকক্ষণ কেউ কিছু বলল না" (5), after "কিছু জানি না" (7), before "রাসেল এক পা পিছিয়ে এল" (9), and before the last line (11).
+
+# Revision round 2 — owner's audit notes (2026-12-20)
+The owner supplied an external audit (VPI 73, Quality 79, "publish after targeted fixes"). Every point was checked against the script; all five continuity slips were real.
+
+## Changes made
+| Scene | Change | Reason |
+|---|---|---|
+| 0 | «ভোর ছয়টা»; last line now «অথচ আগের রাত নয়টাতেও থলিটা যে তাঁর নিজের ঘরে আছে, মহিলা জানতেন না।» | one bus time; the old line clashed with her having mended the pouch |
+| 1 | «ভোর ছয়টার বাস»; added «ওই মিলের অফিসেই রাসেল খাতা লেখে।» | bus time; plants Rasel's job before the key and the dismissal |
+| 4 | «ভোর হইলেই থানায় নিয়া যামু», «ফজরের পর আমার সাথে…» | removes «কাল» meaning both yesterday and tomorrow |
+| 6 | added «হক সাহেবের শর্তটা মনে পড়ল, নামসহ ফেরত। তিনি কথাটা সরিয়ে রাখলেন।»; cut «বারো বছর আগেও তিনি এই রাস্তাতেই হেঁটেছিলেন।» | the nameless plan becomes her self-deception, not a plot hole; the motif was over-stated |
+| 7 | «রাসেল বিদেশ যাইবো» | «কাল» removed |
+| 8 | «ফজরের একটু আগে হারুন ওজু করে ঘরে ফিরলেন।» | Fajr in late December is about 5:15, not 4:00 |
+| 9 | «ছয়টার একটু আগে…»; choice line now «কোনদিকে যাবি, সেইটা তুই ঠিক করবি… দিয়া আসতে চাইলে, আমি তোর সাথে যামু।» | matches scene 8 and keeps the step back his own. I kept the approved promise «আমি তোর সাথে যামু» inside the new line, and used সেইটা (her dialect) instead of সেটা. |
+| master | scene times now computed from word counts at 125 wpm (they had been copied from the plan, which made the script read as ~14 min) | accuracy |
+
+## Mechanical check (round 2)
+1,570 words ≈ 12.6 min at 125 wpm; about 11 min at Sabbir's measured 143 wpm, plus edit silences.
+
+## Carried to later stages (not script)
+- **Packaging (not locked):** the audit's directions are saved in packaging-notes.md for the packaging stage.
+- **Production:** cap the scene 5 silences at about 2–3 s each in the edit.
+- **Shorts:** candidate cuts at scenes 2, 4 and 8.

@@ -1,12 +1,12 @@
 # গল্প ০০৩ — মাস্টার স্ক্রিপ্ট (Stage 6)
 
-Date: 2026-12-20 · Based on: stories/003/architecture.md (G2 approved 2026-12-20) · Status: draft for G3
+Date: 2026-12-20 · Based on: stories/003/architecture.md (G2 approved 2026-12-20) · Status: revision round 2 (owner's audit notes applied), for G3
 
 Working title only (packaging is not locked): **শেষ ডাক**. This is fiction; it must never be packaged as a true event.
 
 Format: one block per scene: story function · visual/action · SFX/music · speakers · narration. The clean voice copy is `script.txt`, built from these narration blocks. Times are estimates at 125 wpm.
 
-## দৃশ্য 0: শেষ ডাক  (~0:00, 66 words)
+## দৃশ্য 0: শেষ ডাক  (~0:00, 69 words)
 
 | | |
 |---|---|
@@ -17,13 +17,13 @@ Format: one block per scene: story function · visual/action · SFX/music · spe
 
 **Narration and dialogue**
 
-ভোর পাঁচটা। কুয়াশার ভেতর দিয়ে মোড়ের দিকে একটা বাসের হেডলাইট এগিয়ে আসছে। রাস্তার ধারে একজন মহিলা দাঁড়িয়ে আছেন, দুই হাতে বুকের কাছে চেপে ধরা একটা লাল কাপড়ের থলি। তাঁর সামনে একটা ছেলে, পায়ের কাছে নতুন সুটকেস। ছেলেটা থলিটার দিকে এমনভাবে তাকিয়ে আছে, যেন ওটা ছুঁলেই হাত পুড়ে যাবে।
+ভোর ছয়টা। কুয়াশার ভেতর দিয়ে মোড়ের দিকে একটা বাসের হেডলাইট এগিয়ে আসছে। রাস্তার ধারে একজন মহিলা দাঁড়িয়ে আছেন, দুই হাতে বুকের কাছে চেপে ধরা একটা লাল কাপড়ের থলি। তাঁর সামনে একটা ছেলে, পায়ের কাছে নতুন সুটকেস। ছেলেটা থলিটার দিকে এমনভাবে তাকিয়ে আছে, যেন ওটা ছুঁলেই হাত পুড়ে যাবে।
 
 কন্ডাক্টর দরজায় ঝুলে চেঁচাল, "ঢাকা এয়ারপোর্ট! শেষ ডাক!"
 
-অথচ আগের রাত নয়টাতেও এই থলির কথা মহিলা জানতেন না।
+অথচ আগের রাত নয়টাতেও থলিটা যে তাঁর নিজের ঘরে আছে, মহিলা জানতেন না।
 
-## দৃশ্য 1: সুটকেস  (~0:35, 236 words)
+## দৃশ্য 1: সুটকেস  (~0:33, 242 words)
 
 | | |
 |---|---|
@@ -38,9 +38,9 @@ Format: one block per scene: story function · visual/action · SFX/music · spe
 
 রাসেল জ্যাকেটটা গায়ে দিয়ে আয়নার সামনে দাঁড়াল। "রোমানিয়ার শীত আমারে চিনবো না, আম্মা।" আনোয়ারা উঠে কলারটা ঠিক করে দিলেন। বাইশ বছরের ছেলে, তবু কলার ঠিক করে দেওয়ার কাজটা এখনও তাঁর।
 
-দরজার পাশে পাটের বস্তার স্তূপ। হক রাইস মিলের বস্তা সেলাই করেই এই সংসারে বাড়তি দুই পয়সা আসে। গত মাসে মিলের ম্যানেজার একটা লাল কাপড়ের থলিও দিয়ে গিয়েছিলেন, বেতনের টাকা রাখার থলি, ফিতাটা ছিঁড়ে গিয়েছিল। আনোয়ারা কালো সুতায় ঘন ফোঁড় দিয়ে সেটা জুড়ে দিয়েছিলেন। শেষে উল্টো দিকে একটা গিঁট, তাঁর নিজের অভ্যাস।
+দরজার পাশে পাটের বস্তার স্তূপ। হক রাইস মিলের বস্তা সেলাই করেই এই সংসারে বাড়তি দুই পয়সা আসে। ওই মিলের অফিসেই রাসেল খাতা লেখে। গত মাসে মিলের ম্যানেজার একটা লাল কাপড়ের থলিও দিয়ে গিয়েছিলেন, বেতনের টাকা রাখার থলি, ফিতাটা ছিঁড়ে গিয়েছিল। আনোয়ারা কালো সুতায় ঘন ফোঁড় দিয়ে সেটা জুড়ে দিয়েছিলেন। শেষে উল্টো দিকে একটা গিঁট, তাঁর নিজের অভ্যাস।
 
-চৌকির ওপর বসে হারুন কাগজ গুনছিলেন। জমি বন্ধকের কাগজ, সমিতির ঋণের কাগজ। ছয় লাখ টাকা গেছে দালালের হাতে। "সকাল ছয়টার বাস," তিনি তৃতীয়বার বললেন। "পাঁচটায় উঠতে হইবো।"
+চৌকির ওপর বসে হারুন কাগজ গুনছিলেন। জমি বন্ধকের কাগজ, সমিতির ঋণের কাগজ। ছয় লাখ টাকা গেছে দালালের হাতে। "ভোর ছয়টার বাস," তিনি তৃতীয়বার বললেন। "পাঁচটায় উঠতে হইবো।"
 
 রাসেলের ফোন বাজল। স্ক্রিনে নাম, "জসিম ভাই"। রাসেল ফোনটা নিয়ে উঠানে চলে গেল। সন্ধ্যা থেকে এই নিয়ে চারবার।
 
@@ -50,7 +50,7 @@ Format: one block per scene: story function · visual/action · SFX/music · spe
 
 বাপ্পী। নামটা শুনে আনোয়ারার হাতের চামচ থেমে গেল। বারো বছর আগে হক সাহেবের ছেলের নতুন সাইকেলটা ভেঙেছিল রাসেল। মার খেয়েছিল বাপ্পী, চুপচাপ। আনোয়ারা দূর থেকে দেখেছিলেন। কিছু বলেননি।
 
-## দৃশ্য 2: নিজের সেলাই  (~2:10, 92 words)
+## দৃশ্য 2: নিজের সেলাই  (~2:29, 92 words)
 
 | | |
 |---|---|
@@ -71,7 +71,7 @@ Format: one block per scene: story function · visual/action · SFX/music · spe
 
 বাইরে কোথাও কুকুর ডাকল। আনোয়ারা তোশকটা নামিয়ে দিলেন। তারপর আবার তুললেন, যেন দ্বিতীয়বার দেখলে থলিটা না-ও থাকতে পারে।
 
-## দৃশ্য 3: ঝুড়ির তলায়  (~3:10, 84 words)
+## দৃশ্য 3: ঝুড়ির তলায়  (~3:13, 84 words)
 
 | | |
 |---|---|
@@ -92,7 +92,7 @@ Format: one block per scene: story function · visual/action · SFX/music · spe
 
 আনোয়ারা ঝুড়িটা পায়ের কাছে টেনে নিয়ে আবার সুটকেসের পাশে বসলেন। তোয়ালেটা ভাঁজ খুলে আবার ভাঁজ করলেন। নীল সুতার লেখাটা আঙুলে ঠেকছিল।
 
-## দৃশ্য 4: দরজায় কুলসুম  (~4:15, 116 words)
+## দৃশ্য 4: দরজায় কুলসুম  (~3:53, 115 words)
 
 | | |
 |---|---|
@@ -105,7 +105,7 @@ Format: one block per scene: story function · visual/action · SFX/music · spe
 
 সাড়ে দশটায় দরজায় টোকা। কুলসুম।
 
-চোখ লাল, হাতে একটা টিফিন বাটি। "কাল সকালে থানায় নিয়া যামু। পোলাটা কাল থেকে কিছু খায় নাই, বুবু।"
+চোখ লাল, হাতে একটা টিফিন বাটি। "ভোর হইলেই থানায় নিয়া যামু। পোলাটা কাল থেকে কিছু খায় নাই, বুবু।"
 
 আনোয়ারা তাঁকে চৌকিতে বসালেন। ঝুড়িটা রইল দুজনের পায়ের মাঝখানে।
 
@@ -115,7 +115,7 @@ Format: one block per scene: story function · visual/action · SFX/music · spe
 
 "পুলিশ ওরে খালি কয়, ক টাকা কই রাখছস। আমার পোলা কী কইবো, বুবু?"
 
-কুলসুমের হাত এসে পড়ল তাঁর হাতের ওপর। "কাল ফজরের পর আমার সাথে একটু হক সাহেবের কাছে যাইবা? তোমার কথা উনি শোনেন।"
+কুলসুমের হাত এসে পড়ল তাঁর হাতের ওপর। "ফজরের পর আমার সাথে একটু হক সাহেবের কাছে যাইবা? তোমার কথা উনি শোনেন।"
 
 ঝুড়ির ভেতর, সুতলির নিচে, লাল থলিটা।
 
@@ -123,7 +123,7 @@ Format: one block per scene: story function · visual/action · SFX/music · spe
 
 যাওয়ার সময় কুলসুম দরজায় দাঁড়িয়ে একবার পেছনে তাকালেন। "রাসেলরে আমার দোয়া দিও। বিদেশে ভালো থাকুক।"
 
-## দৃশ্য 5: তোশকের ওপর  (~5:40, 140 words)
+## দৃশ্য 5: তোশকের ওপর  (~4:48, 140 words)
 
 | | |
 |---|---|
@@ -158,12 +158,12 @@ Format: one block per scene: story function · visual/action · SFX/music · spe
 
 আনোয়ারা থলিটা হাতে নিলেন। নিজের সেলাইয়ের ওপর বুড়ো আঙুল বোলালেন। ছেলের এই কথাগুলো তিনি আগেও শুনেছেন। বারো বছর আগে, নিজের মনের ভেতর।
 
-## দৃশ্য 6: জসিমের ফোন  (~7:00, 179 words)
+## দৃশ্য 6: জসিমের ফোন  (~5:56, 183 words)
 
 | | |
 |---|---|
 | Story function | Midpoint, Reveal 2: the agent's extra 2 lakh and the held passport; the money is unspent. Her plan: return it secretly tonight. She chooses Bappi's release over the flight, but by hiding Rasel's name: the old habit. |
-| Visual / action | Phone buzzing on the mattress: জসিম ভাই. Third time she picks it up. Agent's voice only. Rasel staring at the floor. The pouch in her lap. She stands, puts the pouch in the basket, takes the basket. 2:30 a.m., she steps out into the dark lane. |
+| Visual / action | Phone buzzing on the mattress: জসিম ভাই. Third time she picks it up. Agent's voice only. Rasel staring at the floor. The pouch in her lap. She stands, puts the pouch in the basket, takes the basket. Half past two at night, she steps out into the dark lane. |
 | SFX / music | SFX: ringtone, agent's voice with traffic behind, call cut, door latch, night insects. Music: a tense low drone from 'তার মানে' to the door. |
 | Speakers | Agent (জসিম, phone), Rasel |
 
@@ -181,15 +181,17 @@ Format: one block per scene: story function · visual/action · SFX/music · spe
 
 তার মানে, টাকাটা আজ রাতেই ফেরত যেতে পারে।
 
+হক সাহেবের শর্তটা মনে পড়ল, নামসহ ফেরত। তিনি কথাটা সরিয়ে রাখলেন।
+
 "টাকা আজ রাতেই মিলে যাইবো," তিনি বললেন। "কেউ জানবো না কে নিছিল।"
 
 রাসেল মুখ তুলল। "তাইলে আমি যামু ক্যামনে, আম্মা?"
 
-আনোয়ারা উত্তর দিলেন না। এটাই তাঁর চেনা রাস্তা। চুপচাপ ঠিক করে দেওয়া, যেন কেউ কিছু না জানে। বারো বছর আগেও তিনি এই রাস্তাতেই হেঁটেছিলেন।
+আনোয়ারা উত্তর দিলেন না। এটাই তাঁর চেনা রাস্তা। চুপচাপ ঠিক করে দেওয়া, যেন কেউ কিছু না জানে।
 
 রাত আড়াইটায় ঝুড়িটা হাতে নিয়ে তিনি বেরিয়ে পড়লেন। মিলের গেটে যাওয়ার পথ কুলসুমের বাড়ির পাশ দিয়েই। তিনি ঠিক করলেন, মাথা নিচু করে পার হয়ে যাবেন।
 
-## দৃশ্য 7: থানার জানালা  (~8:05, 183 words)
+## দৃশ্য 7: থানার জানালা  (~7:24, 182 words)
 
 | | |
 |---|---|
@@ -212,7 +214,7 @@ Format: one block per scene: story function · visual/action · SFX/music · spe
 
 আনোয়ারার আঙুল ঝুড়ির কিনারা চেপে ধরল।
 
-"আমি কইলাম, তাইলে পুলিশরে ক। ও কইলো, না মা। রাসেল কাল বিদেশ যাইবো। ওর কপাল আমি খারাপ করমু না।"
+"আমি কইলাম, তাইলে পুলিশরে ক। ও কইলো, না মা। রাসেল বিদেশ যাইবো। ওর কপাল আমি খারাপ করমু না।"
 
 কুলসুম একটু থামলেন। "ছোটবেলার মতনই। সাইকেলের বেলাতেও চুপ আছিল।"
 
@@ -226,18 +228,18 @@ Format: one block per scene: story function · visual/action · SFX/music · spe
 
 কথাটা মুখ থেকে বেরোনোর পর তিনি শুনতে পেলেন, কেমন শোনায়। ঝুড়িটা নিয়ে তিনি বাড়ি ফিরে গেলেন।
 
-## দৃশ্য 8: ফজরের আগে  (~9:50, 145 words)
+## দৃশ্য 8: ফজরের আগে  (~8:51, 147 words)
 
 | | |
 |---|---|
 | Story function | She tells Harun everything; he voices the easy way. She sees her old silence in his face and answers with one line. Her decision is made. |
-| Visual / action | 4 a.m. Harun returning from wudu, water on his face; Anowara in the dark with the pouch in her lap. He lifts the pouch, weighs it, puts it down. He turns to the window. Azan begins. |
+| Visual / action | Just before Fajr, Harun returning from wudu, water on his face; Anowara in the dark with the pouch in her lap. He lifts the pouch, weighs it, puts it down. He turns to the window. Azan begins. |
 | SFX / music | SFX: water drops, azan in the distance. Music: none. |
 | Speakers | Harun |
 
 **Narration and dialogue**
 
-চারটায় হারুন ওজু করে ঘরে ফিরলেন। দেখলেন, আনোয়ারা অন্ধকারে বসে আছেন, কোলে লাল থলি।
+ফজরের একটু আগে হারুন ওজু করে ঘরে ফিরলেন। দেখলেন, আনোয়ারা অন্ধকারে বসে আছেন, কোলে লাল থলি।
 
 আনোয়ারা সব বললেন। ছোট ছোট কথায়। হারুন একবারও থামালেন না।
 
@@ -259,7 +261,7 @@ Format: one block per scene: story function · visual/action · SFX/music · spe
 
 রাসেল কিছু বলল না। কিন্তু মাথাটা তুলল।
 
-## দৃশ্য 9: মোড়ে  (~11:10, 128 words)
+## দৃশ্য 9: মোড়ে  (~10:01, 135 words)
 
 | | |
 |---|---|
@@ -270,7 +272,7 @@ Format: one block per scene: story function · visual/action · SFX/music · spe
 
 **Narration and dialogue**
 
-পাঁচটায় তিনজন মোড়ে গিয়ে দাঁড়াল। রাসেলের হাতে সুটকেস, হারুনের কাঁধে ব্যাগ। কুয়াশায় কিছুই দেখা যায় না, শুধু দূরে একটা হেডলাইট বড় হচ্ছে।
+ছয়টার একটু আগে তিনজন মোড়ে গিয়ে দাঁড়াল। রাসেলের হাতে সুটকেস, হারুনের কাঁধে ব্যাগ। কুয়াশায় কিছুই দেখা যায় না, শুধু দূরে একটা হেডলাইট বড় হচ্ছে।
 
 আনোয়ারা আঁচলের নিচ থেকে লাল থলিটা বের করে ছেলের দুই হাতে তুলে দিলেন।
 
@@ -284,7 +286,7 @@ Format: one block per scene: story function · visual/action · SFX/music · spe
 
 হারুন সুটকেসটা তুলে দিতে এগোলেন। "রাসেল, ওঠ।"
 
-"তুই নিজে দিয়া আসবি," আনোয়ারা আস্তে বললেন। "আমি তোর সাথে যামু।"
+"কোনদিকে যাবি, সেইটা তুই ঠিক করবি," আনোয়ারা আস্তে বললেন। "দিয়া আসতে চাইলে, আমি তোর সাথে যামু।"
 
 রাসেল থলিটা বুকের কাছে চেপে ধরল। বাসের দরজা খোলা। কন্ডাক্টর আবার ডাকল।
 
@@ -292,7 +294,7 @@ Format: one block per scene: story function · visual/action · SFX/music · spe
 
 বাসটা কুয়াশার ভেতর চলে গেল, একটা খালি সিট নিয়ে।
 
-## দৃশ্য 10: হক সাহেবের বারান্দা  (~12:40, 102 words)
+## দৃশ্য 10: হক সাহেবের বারান্দা  (~11:06, 102 words)
 
 | | |
 |---|---|
@@ -315,7 +317,7 @@ Format: one block per scene: story function · visual/action · SFX/music · spe
 
 সেদিন জসিমের নম্বর থেকে আরও এগারোবার ফোন এসেছিল। কেউ ধরেনি। ছয় লাখ টাকা আর ফেরত আসেনি।
 
-## দৃশ্য 11: সুঁই  (~13:30, 77 words)
+## দৃশ্য 11: সুঁই  (~11:55, 77 words)
 
 | | |
 |---|---|
