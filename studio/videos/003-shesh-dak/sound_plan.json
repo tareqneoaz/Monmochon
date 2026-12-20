@@ -1,0 +1,248 @@
+{
+ "identity": {
+  "idea": "a thick needle pulled through jute, her stitch: the sound of how she mends things; a village house on a December night, a fogged dawn crossroads; a lone dotara over a low bowed cello",
+  "palette": [
+   "solo dotara, sparse plucked notes",
+   "low bowed cello drone"
+  ],
+  "tempo": "very slow, 58 BPM",
+  "key": "A minor"
+ },
+ "motif": "jute_stitch",
+ "reveal": 171,
+ "ambience": [
+  {
+   "name": "fog_dawn_road",
+   "prompt": "village roadside crossroads in thick winter fog just before sunrise, still cold air, dew dripping from leaves, a few distant early birds, no traffic, steady bed with no sudden events",
+   "from": 1,
+   "to": 8,
+   "seconds": 30,
+   "why": "the cold open at the bus stop"
+  },
+  {
+   "name": "house_winter_night",
+   "prompt": "inside a small tin-roofed village house on a cold December night, faint crickets outside, a kerosene lamp's soft hiss, very still, steady bed with no sudden events",
+   "from": 9,
+   "to": 97,
+   "seconds": 30,
+   "why": "the house where she packs, finds the pouch and hides it"
+  },
+  {
+   "name": "house_winter_night",
+   "from": 99,
+   "to": 156,
+   "why": "the room after the silence; the confrontation and the call"
+  },
+  {
+   "name": "house_winter_night",
+   "from": 157,
+   "to": 194,
+   "treatment": "distant",
+   "why": "out on the path and on Kulsum's veranda at 2:30 a.m.: the same night, thinner"
+  },
+  {
+   "name": "fog_dawn_road",
+   "from": 223,
+   "to": 257,
+   "why": "back at the crossroads, then the mill veranda in the morning"
+  },
+  {
+   "name": "house_winter_night",
+   "from": 195,
+   "to": 222,
+   "why": "home before Fajr, Harun, then Rasel's room"
+  },
+  {
+   "name": "day_yard",
+   "prompt": "a village courtyard on a quiet winter afternoon, a few sparrows, a distant hand-pump, far voices of children, soft breeze, steady bed with no sudden events",
+   "from": 258,
+   "to": 280,
+   "seconds": 30,
+   "why": "after: Bappi released, the two women sewing"
+  }
+ ],
+ "effects": [
+  {
+   "name": "jute_stitch",
+   "prompt": "a thick sack needle pushed through coarse jute cloth and the thread pulled tight, two slow stitches, very close, dry, quiet room",
+   "at": 1,
+   "where": "end",
+   "seconds": 3,
+   "why": "signature sound, unexplained in the hook"
+  },
+  {
+   "name": "bus_far",
+   "prompt": "an old diesel bus approaching slowly through fog from far away, low engine rumble growing a little, open country, no horn",
+   "at": 3,
+   "where": "start",
+   "seconds": 6,
+   "why": "the headlight coming through the fog"
+  },
+  {
+   "name": "jute_stitch",
+   "at": 21,
+   "where": "end",
+   "why": "she mended the pouch's strap with black thread"
+  },
+  {
+   "name": "phone_ring",
+   "prompt": "a cheap basic mobile phone ringing with a plain generic electronic ring, in a small tin-roofed room, slightly tinny, two rings",
+   "at": 28,
+   "where": "start",
+   "seconds": 4,
+   "why": "Jasim calls, fourth time this evening"
+  },
+  {
+   "name": "mattress_lift",
+   "prompt": "a thin cotton mattress lifted from a wooden cot, soft fabric rustle and a wood creak, close, quiet room",
+   "at": 49,
+   "where": "start",
+   "seconds": 2,
+   "why": "lifting the mattress"
+  },
+  {
+   "name": "notes_count",
+   "prompt": "a thick bundle of banknotes counted slowly by hand, paper flicking, close, quiet room",
+   "at": 53,
+   "where": "end",
+   "seconds": 4,
+   "why": "she counts it, once, again"
+  },
+  {
+   "name": "dog_far",
+   "prompt": "a single village dog barking twice far away in a cold night, open air, distant",
+   "at": 57,
+   "where": "start",
+   "seconds": 2.5,
+   "reuse": true,
+   "why": "written in the script"
+  },
+  {
+   "name": "basket_twine",
+   "prompt": "a cloth pouch pushed deep into a cane basket full of jute twine bundles, rough rustling, close",
+   "at": 61,
+   "where": "end",
+   "seconds": 2.5,
+   "why": "she hides it under the twine"
+  },
+  {
+   "name": "door_knock",
+   "prompt": "two soft hesitant knocks on a thin wooden door at night, close",
+   "at": 74,
+   "where": "start",
+   "seconds": 1.5,
+   "reuse": true,
+   "why": "Kulsum at the door"
+  },
+  {
+   "name": "door_close",
+   "prompt": "a thin wooden door eased shut slowly, soft creak and a quiet latch, close, quiet room",
+   "at": 102,
+   "where": "start",
+   "seconds": 2,
+   "reuse": true,
+   "why": "he closes the door so Abba won't hear"
+  },
+  {
+   "name": "jute_stitch",
+   "at": 123,
+   "where": "end",
+   "treatment": "memory",
+   "why": "her thumb on her own stitches"
+  },
+  {
+   "name": "phone_ring",
+   "at": 126,
+   "where": "end",
+   "why": "1 a.m., Jasim again"
+  },
+  {
+   "name": "steps_earth",
+   "prompt": "slow footsteps on a packed earth village path at night, bare feet in sandals, close, quiet",
+   "at": 157,
+   "where": "end",
+   "seconds": 4,
+   "reuse": true,
+   "why": "she goes out with the basket"
+  },
+  {
+   "name": "bus_far",
+   "at": 225,
+   "where": "end",
+   "why": "the headlight growing in the fog"
+  },
+  {
+   "name": "bus_stop",
+   "prompt": "an old diesel bus pulling up and stopping on a village road, brakes hissing, engine idling, door rattling open",
+   "at": 236,
+   "where": "start",
+   "seconds": 4,
+   "why": "the bus stops"
+  },
+  {
+   "name": "bus_far",
+   "at": 247,
+   "where": "start",
+   "treatment": "distant",
+   "why": "the bus leaves with an empty seat"
+  },
+  {
+   "name": "notes_count",
+   "at": 248,
+   "where": "end",
+   "treatment": "distant",
+   "why": "Hok Saheb counts it twice"
+  },
+  {
+   "name": "jute_stitch",
+   "at": 274,
+   "where": "end",
+   "why": "the two women sewing together: the stitch, finally shared"
+  }
+ ],
+ "music": [
+  {
+   "name": "first_doubt",
+   "from": 39,
+   "to": 44,
+   "style": "the theme's first questioning phrase on dotara, three or four notes with long gaps, cello barely there",
+   "why": "Bappi's name, the bicycle twelve years ago"
+  },
+  {
+   "name": "the_plan",
+   "from": 141,
+   "to": 156,
+   "style": "the theme returns low and steady, cello drone under it, a little closer together, stays unresolved",
+   "why": "Jasim's demand; she chooses her old quiet way"
+  },
+  {
+   "name": "closing_in",
+   "from": 157,
+   "to": 169,
+   "style": "thins to the cello drone alone with a few dotara notes, slowly tightening, then stops dead",
+   "fade_out": 0.05,
+   "why": "the walk past Kulsum's house; she cannot pass by"
+  },
+  {
+   "name": "crossroads",
+   "from": 217,
+   "to": 235,
+   "style": "starts as the low cello drone alone under her words, then the theme in full for the first time at the crossroads, still slow and spare, warmer, ends before the bus arrives",
+   "why": "she hands him the pouch and tells him Bappi's words"
+  },
+  {
+   "name": "turned_away",
+   "from": 259,
+   "to": 264,
+   "style": "one short falling phrase on dotara alone, unresolved",
+   "why": "Kulsum looks, says nothing, walks the other way"
+  },
+  {
+   "name": "after",
+   "from": 275,
+   "to": 280,
+   "style": "the first notes of the theme again, slower, the last note left hanging, then silence",
+   "why": "what stays: the packed suitcase, the towel"
+  }
+ ]
+}
