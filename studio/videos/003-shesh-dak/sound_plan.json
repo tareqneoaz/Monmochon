@@ -1,9 +1,9 @@
 {
  "identity": {
-  "idea": "a thick needle pulled through jute, her stitch: the sound of how she mends things; a village house on a December night, a fogged dawn crossroads; a lone dotara over a low bowed cello",
+  "idea": "a thick needle pulled through jute, her stitch: the sound of how she mends things; a village house on a December night, a fogged dawn crossroads; a lone bansuri over a soft tanpura drone",
   "palette": [
-   "solo dotara, sparse plucked notes",
-   "low bowed cello drone"
+   "solo bansuri, breathy and sparse",
+   "soft low tanpura drone"
   ],
   "tempo": "very slow, 58 BPM",
   "key": "A minor"
@@ -205,21 +205,21 @@
    "name": "first_doubt",
    "from": 39,
    "to": 44,
-   "style": "the theme's first questioning phrase on dotara, three or four notes with long gaps, cello barely there",
+   "style": "the theme's first questioning phrase on bansuri, three or four breathy notes with long gaps, tanpura barely there",
    "why": "Bappi's name, the bicycle twelve years ago"
   },
   {
    "name": "the_plan",
    "from": 141,
    "to": 156,
-   "style": "the theme returns low and steady, cello drone under it, a little closer together, stays unresolved",
+   "style": "the theme returns low and steady on bansuri, tanpura drone under it, phrases a little closer together, stays unresolved",
    "why": "Jasim's demand; she chooses her old quiet way"
   },
   {
    "name": "closing_in",
    "from": 157,
    "to": 169,
-   "style": "thins to the cello drone alone with a few dotara notes, slowly tightening, then stops dead",
+   "style": "thins to the tanpura drone alone with a few low bansuri notes, slowly tightening, then stops dead",
    "fade_out": 0.05,
    "why": "the walk past Kulsum's house; she cannot pass by"
   },
@@ -227,21 +227,21 @@
    "name": "crossroads",
    "from": 217,
    "to": 235,
-   "style": "starts as the low cello drone alone under her words, then the theme in full for the first time at the crossroads, still slow and spare, warmer, ends before the bus arrives",
+   "style": "starts as the tanpura drone alone under her words, then the bansuri theme in full for the first time at the crossroads, still slow and spare, warmer, ends before the bus arrives",
    "why": "she hands him the pouch and tells him Bappi's words"
   },
   {
    "name": "turned_away",
    "from": 259,
    "to": 264,
-   "style": "one short falling phrase on dotara alone, unresolved",
+   "style": "one short falling bansuri phrase over a fading drone, unresolved",
    "why": "Kulsum looks, says nothing, walks the other way"
   },
   {
    "name": "after",
    "from": 275,
    "to": 280,
-   "style": "the first notes of the theme again, slower, the last note left hanging, then silence",
+   "style": "the first notes of the bansuri theme again, slower, the last note left hanging, then silence",
    "why": "what stays: the packed suitcase, the towel"
   }
  ]

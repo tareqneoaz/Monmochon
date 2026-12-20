@@ -1,6 +1,6 @@
 # Story 003 «শেষ ডাক» — sound plan
 
-Identity: a thick needle pulled through jute, her stitch: the sound of how she mends things; a village house on a December night, a fogged dawn crossroads; a lone dotara over a low bowed cello. Score: solo dotara, sparse plucked notes, low bowed cello drone; very slow, 58 BPM; A minor.
+Identity: a thick needle pulled through jute, her stitch: the sound of how she mends things; a village house on a December night, a fogged dawn crossroads; a lone bansuri over a soft tanpura drone. Score: solo bansuri, breathy and sparse, soft low tanpura drone; very slow, 58 BPM; A minor.
 
 Signature sound: `jute_stitch` (4×: hook, the pouch's mended strap, her thumb on the stitches as a memory, the two women sewing at the end).
 
