@@ -9,7 +9,7 @@ The order is S1, S3, S2: the visit comes before the confrontation, so the reveal
 ---
 
 ## S1: upload day
-File: `short_S1.mp4` ({DUR_S1} s)
+File: `short_S1.mp4` (49.7 s)
 
 Title:
 ```
@@ -24,7 +24,7 @@ Description:
 ---
 
 ## S3: two days later
-File: `short_S3.mp4` ({DUR_S3} s)
+File: `short_S3.mp4` (58.5 s)
 
 Title:
 ```
@@ -39,7 +39,7 @@ Description:
 ---
 
 ## S2: four days later
-File: `short_S2.mp4` ({DUR_S2} s)
+File: `short_S2.mp4` (53.5 s)
 
 Title:
 ```
