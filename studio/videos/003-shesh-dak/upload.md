@@ -134,7 +134,7 @@ At upload, read the question in Studio's "Altered content" section once. If it a
 3. If A wins, check retention between 0:30 and 2:30. A tells the viewer up front that the son has the stolen money, so scene 1 becomes a wait for a known event. If retention dips there, trim scene 1 in a re-edit.
 
 ## Upload checklist
-1. Upload `video.mp4`, or `video_review.mp4` if the master is gone.
+1. Upload `video_master_upload.mp4` (the full-quality copy sent to the owner), or `video_review.mp4` if that is missing.
 2. Set the language to Bengali, then upload `captions.srt` as Bengali subtitles.
 3. Paste title A, the description and the tags. Set the thumbnail to `thumbnail_T1.jpg`.
 4. Audience: not made for kids. Altered content: No (see above). Category: Film & Animation, or Entertainment.
