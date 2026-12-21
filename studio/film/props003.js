@@ -175,4 +175,4 @@ const INSERTS = {
   },
 };
 
-module.exports = { INSERTS, pouch, notes };
+module.exports = { INSERTS, pouch, notes, bigHand };
