@@ -238,4 +238,4 @@ function vframe(tau, F, Sh) {
   return s + '</svg>';
 }
 
-module.exports = { load, frame, shotSVG, vframe, actorState, drawActor };
+module.exports = { load, frame, shotSVG, vframe, actorState, drawActor, SETS };
