@@ -33,6 +33,7 @@ Bangla psychological story channel. These rules come from the owner's feedback o
   - send the audio to the owner **loudness-normalised to about −15 LUFS** (two-pass ffmpeg loudnorm, true peak −1.5), because raw ElevenLabs output is around −27 LUFS and sounds too quiet; keep the raw file untouched;
   - ask them to listen to the tagged lines and names;
   - fix words with `pronunciation.json`, glitches with `--retake N`.
+- **Sound effects never play under spoken words** (owner's feedback on story 003). The paced narration leaves only 0.3–0.8 s between sentences, so give each effect its own pause: add a 1–2 s hold in `pace.json` at the effect's moment and place the effect inside it (`where`/`offset`/`seconds` in `sound_plan.json`). Where the sound comes before its line, start the matching shot early with `lead` in `shots.js`. Only a deliberate distant bed may sit under the voice, at least 18 dB down. After the mix, check that no effect overlaps a sentence (compare `mix_report.json` with `timings.json`) before sending the test.
 - Mix target: −15 LUFS integrated, true peak ≤ −1 dBTP. The engine's `mix.py` aims at −14 but stops early when voice peaks limit it (story 002 came out at −21 LUFS). Keep its `final_audio.wav`, then make `final_audio_-15LUFS.wav` with a gentle compressor (about 2.5:1, threshold −26 dB, attack 15 ms, release 120 ms) and a two-pass linear loudnorm (I −15, TP −1.5). Measure it and send the test section from that file.
 
 ## Money and keys
