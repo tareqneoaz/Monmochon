@@ -11,3 +11,4 @@ These apply in every chat, to every episode.
 - This GitHub repository is public: tell the owner before unpublished material goes into it.
 
 Tools: `tools/align.py` (times an uploaded voice against the script, free), `tools/soundstage.py` (mix), `tools/render_ep.py` (engine renderer plus extra drawings).
+- **Check every generated score before mixing it**: `note_starts` and `on_phone` in `tools/soundstage.py`. The first score of episode 001 (December 2026) was 90% bass below 150 Hz with no real notes, so the owner heard no music. In prompts ask for middle-register melody instruments and "no bass, no drone"; never use a low drone as the main layer.

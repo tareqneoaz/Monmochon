@@ -2,11 +2,20 @@
  "identity": {
   "idea": "gifts nobody opened: stiff boxes on a wooden shelf, a ticking fan, one ribbon that is finally pulled",
   "palette": [
-   "solo nylon-string guitar",
-   "low harmonium drone"
+   "solo nylon-string guitar, bright clear plucked melody in the middle register",
+   "soft felt piano in the middle and upper register",
+   "light warm bowed strings, no bass"
   ],
-  "tempo": "very slow, 58 BPM",
-  "key": "A minor"
+  "tempo": "slow, 66 BPM",
+  "key": "A minor",
+  "avoid": [
+   "sub bass",
+   "low drone",
+   "bass rumble",
+   "muddy low end",
+   "synth pad",
+   "silence"
+  ]
  },
  "motif": "box_on_shelf",
  "reveal": 78,
@@ -189,54 +198,61 @@
  ],
  "music": [
   {
-   "name": "blue_cotton",
-   "from": 13,
-   "to": 15,
-   "style": "a few single guitar notes of the theme, long gaps, an unanswered question",
-   "why": "one worn saree is wrapped with care among the untouched ones",
-   "under_voice_db": 24
+   "name": "untouched",
+   "from": 2,
+   "to": 8,
+   "style": "clear plucked melody notes heard from the first second, gentle guitar theme of six notes, curious and slightly uneasy, piano answers softly",
+   "why": "the unopened boxes; he comes home late"
   },
   {
-   "name": "the_vow",
-   "from": 20,
+   "name": "mother",
+   "from": 16,
    "to": 24,
-   "style": "the theme played plainly and warmly, slowly growing heavier, ends unresolved",
-   "why": "a boy's promise turns into fourteen-hour days",
-   "fade_out": 0.8,
-   "under_voice_db": 24
+   "style": "clear plucked melody notes heard from the first second, the same theme on warm piano, nostalgic, strings enter and slowly grow heavier",
+   "why": "his mother, the vow, the fourteen-hour days"
+  },
+  {
+   "name": "counting",
+   "from": 26,
+   "to": 33,
+   "style": "tense repeated guitar arpeggio in the middle register, piano single notes, slowly tightening",
+   "why": "he counts what the gifts really were"
+  },
+  {
+   "name": "rain_evening",
+   "from": 34,
+   "to": 38,
+   "style": "clear plucked melody notes heard from the first second, the theme at its happiest, light and playful guitar with piano",
+   "why": "the evening in the rain"
   },
   {
    "name": "eleven_dates",
    "from": 44,
-   "to": 58,
-   "style": "the theme at its most tender, simple broken chords, very quiet drone, thins out to single notes",
-   "why": "eleven days she kept",
-   "under_voice_db": 24
+   "to": 60,
+   "style": "clear plucked melody notes heard from the first second, the theme at its most tender, guitar arpeggio with piano melody, strings warm underneath, thinning to single notes",
+   "why": "eleven days she kept"
   },
   {
-   "name": "too_late_to_hide",
-   "from": 74,
+   "name": "she_speaks",
+   "from": 70,
    "to": 77,
-   "style": "low harmonium drone alone with one repeated guitar note, stops without resolving",
-   "why": "she is about to say what she never said",
-   "fade_out": 0.05,
-   "under_voice_db": 24
+   "style": "sparse piano notes in the middle register with one held string note, rising, stops without resolving",
+   "why": "before she says it",
+   "fade_out": 0.05
   },
   {
-   "name": "the_blue_evening",
+   "name": "blue_evening",
    "from": 82,
-   "to": 84,
-   "style": "first phrase of the theme again, bare guitar, one last note left hanging",
-   "why": "he looked at her, not at the phone",
-   "under_voice_db": 24
+   "to": 88,
+   "style": "clear plucked melody notes heard from the first second, the theme alone on guitar, very close and simple, then piano joins",
+   "why": "he looked at her"
   },
   {
-   "name": "no_tiredness",
-   "from": 99,
-   "to": 100,
-   "style": "first notes of the theme in a lighter register, unfinished, then stops",
-   "why": "her smile, before the ribbon is heard alone",
-   "under_voice_db": 24
+   "name": "ribbon",
+   "from": 93,
+   "to": 101,
+   "style": "clear plucked melody notes heard from the first second, the full theme at last, hopeful, guitar piano and strings together, ends on a warm resolved chord",
+   "why": "Fridays; the first ribbon opens"
   }
  ]
 }

@@ -59,12 +59,28 @@ st.fx("phone face down", E["phone_face_down"], Z(92) + .30, -3, .40, "dining", .
 st.fx("box (on her table)", box, Z(98) + .35, -1, -.10, "dining", .4, WOOD, .15)
 st.fx("ribbon", E["ribbon_pulled"], Z(101) + .35, -4, .08, "wood", .2, [(150, -12), (500, 0), (3000, 3), (12000, 2)], .4)
 
-# --- music: one theme that grows, disappears, and is not finished until the ribbon opens
-st.music(M("blue_cotton", 3), A(13) + 1.5, Z(15) + .5, -13, (.8, 2.0))
-st.music(M("the_vow"), Z(19) + .2, Z(24) + .5, -13, (1.2, 2.5), swell=3)
-st.music(M("eleven_dates"), Z(43) + .3, Z(58) + .6, -12, (1.0, 3.5))
-st.music(M("too_late_to_hide"), A(74), A(78) - .18, -14, (2.0, .05), swell=6)
-st.music(M("the_blue_evening"), A(82) - .2, Z(84) + 1.4, -12, (.8, 2.0))
-st.music(M("no_tiredness"), A(99) + .3, Z(100) + 1.0, -13, (.6, 1.5))
-st.music(M("eleven_dates", 13), Z(101) + 3.7, T[101]["end"] + 10.2, -8, (.15, 3.0), wet=.3)              # the last picture
+# --- music: one theme that is almost always near, and is taken away only where the story needs silence
+drone = loop(M("too_late_to_hide"), 60 * SR, 3)                                    # the low harmonium, as a floor for tense scenes
+LOW = [(60, -6), (110, 2), (700, 0), (2500, -8), (8000, -20)]
+L = -8                                                                             # music level against speech, in the pauses
+st.music(M("blue_cotton", 3), Z(1) + 1.5, Z(4) + .5, L, (.4, 2.0))                 # the theme enters with the untouched boxes
+st.music(eq(drone, LOW), A(5) - .3, Z(12) + .4, L - 3, (2.0, 2.5), swell=4)        # coming home late
+st.music(M("the_blue_evening"), A(13), Z(14) + .2, L, (1.0, .6))                   # the blue saree
+st.music(M("eleven_dates", 26), A(16) - .4, Z(19) + .6, L - 1, (1.5, 2.0), "memory", .3)  # his mother
+st.music(M("the_vow"), A(20) - .3, Z(24) + .3, L, (1.0, 2.0), swell=3)             # the promise
+st.music(eq(drone, LOW), A(26) + 1.0, Z(31) + .3, L - 2, (2.5, .6), swell=5)       # counting the boxes
+st.music(M("blue_cotton", 3), A(32), Z(33) + .1, L, (1.0, 1.0))                    # the old saree in his hands
+st.music(M("the_vow", 14), A(34), Z(35) + .4, L - 1, (1.5, 1.5))
+st.music(M("eleven_dates"), A(36), Z(38) + 1.4, L, (1.0, 2.5))                     # the evening in the rain
+st.music(eq(drone, LOW), A(39) + .3, Z(41) + .2, L - 2, (2.0, .1), swell=5)        # what has she written? it stops: no complaint
+st.music(M("eleven_dates"), Z(43) + .3, Z(56) + .6, L, (.8, 3.0))                  # the eleven days
+st.music(M("the_blue_evening"), A(57), Z(58) + .4, L, (1.0, 1.0))
+st.music(M("the_vow", 8), A(59), Z(60) + .4, L, (1.0, 2.0), swell=3)               # his eyes blur
+st.music(eq(drone, LOW), A(62), Z(71) + .3, L - 4, (3.0, 2.0))                     # she is awake
+st.music(M("too_late_to_hide"), A(74) - .3, A(78) - .18, L - 2, (1.5, .05), swell=6)     # and then nothing: the reveal is bare
+st.music(M("the_blue_evening"), A(82) - .2, Z(84) + 1.0, L, (.6, 2.0))             # he looked at her
+st.music(M("the_vow", 20), A(86) - .2, Z(88) + 1.0, L - 1, (1.2, 2.5))             # no unreal promises
+st.music(M("eleven_dates", 20), A(93), Z(98) + .3, L - 1, (2.0, 1.5))              # Fridays are ours
+st.music(M("no_tiredness"), A(99), Z(100) + .8, L, (.6, 1.5))
+st.music(M("eleven_dates", 13), Z(101) + 3.7, T[101]["end"] + 10.2, -6, (.15, 3.0), wet=.3)              # the last picture
 st.finish(here)

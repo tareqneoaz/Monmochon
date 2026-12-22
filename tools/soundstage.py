@@ -46,6 +46,20 @@ def eq(x, points):
     return np.fft.irfft(np.fft.rfft(x, size) * amp(g).astype(np.float32), size)[..., :n].astype(np.float32)
 
 
+def on_phone(x):
+    """What a phone speaker can play. Music is levelled and judged by this, not by its bass."""
+    return eq(x, [(150, -60), (260, 0), (5000, 0), (9000, -20)])
+
+
+def note_starts(x):
+    """Clear note attacks per 10 s. Near zero means a hum or drone, not a melody."""
+    h = on_phone(x).mean(0)
+    fr = np.array([rms_db(h[i:i + 2400]) for i in range(0, len(h) - 2400, 1200)])
+    rise = fr[3:] - fr[:-3]
+    top = (rise > 5) & (fr[3:] > np.percentile(fr, 40))
+    return np.sum(top[1:] & ~top[:-1]) / (len(h) / SR) * 10
+
+
 def speech_split(x):
     """(outside, inside) the band where words are understood."""
     inside = eq(x, [(180, -60), (420, 0), (3800, 0), (6500, -60)])
@@ -166,7 +180,7 @@ class Stage:
         self.v, self.T, self.n = voice, sentences, len(voice)
         self.ref = float(np.median([rms_db(voice[int(s["start"] * SR):int(s["end"] * SR)]) for s in sentences.values()]))
         self.bus = {k: np.zeros((2, self.n), np.float32) for k in ("bed", "music", "fx")}
-        self.log = []
+        self.log, self.hit = [], np.zeros(self.n // 480 + 2, np.float32)       # hit: where an effect needs space
         hop = SR // 100
         e = np.sqrt(np.mean(voice[:self.n // hop * hop].reshape(-1, hop) ** 2, 1))
         on = (20 * np.log10(e + 1e-9) > self.ref - 22).astype(float)
@@ -192,6 +206,7 @@ class Stage:
         x = place(x, pan, width) * amp(self.ref + level - loud_part(x))
         self.add("fx", reverb(x, space, wet), at)
         self.log.append((name, at, x.shape[1] / SR))
+        self.hit[max(0, int((at - .1) * 100)):int((at + min(1.0, x.shape[1] / SR)) * 100)] = 1
 
     def bed(self, x, a, b, level, fade=(2, 2), tone=None, width=1.2):
         n = int((b - a) * SR)
@@ -202,16 +217,26 @@ class Stage:
     def music(self, x, a, b, level, fade=(1.5, 2.5), space="hall", wet=.16, swell=0.0):
         n = min(int((b - a) * SR), x.shape[1])
         y = x[:, :n].copy()
-        y = y * amp(self.ref + level - rms_db(y)) * amp(np.linspace(-swell / 2, swell / 2, n))
+        whole = rms_db(y); y = eq(y, [(50, -30), (110, -8), (200, 0), (16000, 0)])
+        phone = rms_db(on_phone(y))
+        if phone < whole - 6 or note_starts(y) < 1.5:
+            print(f"WARNING music at {a:.0f}s: {phone - whole:.0f} dB on a phone speaker, {note_starts(y):.1f} note starts per 10 s. Bass hum, not a melody: make it again.")
+        y = y * amp(self.ref + level - phone) * amp(np.linspace(-swell / 2, swell / 2, n))
         y = fades(place(y, 0, 1.6), *fade)
         self.add("music", reverb(y, space, wet) if fade[1] > .2 else y, a)
 
-    def background(self, under=dict(bed=(-5, -10), music=(-3, -11), fx=(-1, -7))):
+    def background(self, under=dict(bed=(-5, -10), music=(-3, -7), fx=(-1, -7))):
         """(outside, inside the speech band) gain while someone speaks. In the pauses everything opens up."""
         total = np.zeros((2, self.n), np.float32)
         with ThreadPoolExecutor(3) as pool:
             parts = dict(zip(self.bus, pool.map(speech_split, self.bus.values())))
+        smooth = np.hanning(41); smooth /= smooth.sum()
+        space = np.interp(np.arange(self.n), np.arange(len(self.hit)) * 480, np.convolve(self.hit, smooth, "same")).astype(np.float32)
+        self.music_heard = None
         for k, (out, mid) in parts.items():
+            if k == "music":
+                out, mid = out * amp(-7 * space), mid * amp(-7 * space)
+                self.music_heard = out * amp(under[k][0] * self.talk) + mid * amp(under[k][1] * self.talk)
             total += out * amp(under[k][0] * self.talk) + mid * amp(under[k][1] * self.talk)
         return total
 
@@ -251,10 +276,21 @@ class Stage:
         L = list(self.T.values())
         gaps = [rms_db(bg[:, int((a["end"] + .05) * SR):int((c["start"] - .05) * SR)]) - self.ref for a, c in zip(L, L[1:]) if c["start"] - a["end"] > .4]
         print("PRESENCE background in the pauses: median %.0f dB, loudest %.0f dB relative to speech" % (np.median(gaps), max(gaps)))
+        m = on_phone(self.music_heard)
+        lv = np.array([rms_db(m[:, i:i + SR]) for i in range(0, self.n - SR, SR)]) - self.ref
+        tk = np.array([self.talk[i:i + SR].mean() for i in range(0, self.n - SR, SR)])
+        heard, holes, start = lv > -26, [], None
+        for i, h in enumerate([*heard, True]):
+            if not h and start is None: start = i
+            if h and start is not None:
+                if i - start > 12: holes.append(f"{start//60}:{start%60:02}-{i//60}:{i%60:02}")
+                start = None
+        print("MUSIC on a phone speaker: audible in %.0f%% of the episode; %.0f dB below speech while speaking, %.0f dB in the pauses; stretches over 12 s without music: %s"
+              % (100 * heard.mean(), -np.median(lv[heard & (tk > .8)]), -np.median(lv[heard & (tk < .5)]) if (heard & (tk < .5)).any() else 0, ", ".join(holes) or "none"))
         fx = self.bus["fx"]
         for name, at, sec in self.log:
             i = int(at * SR); x = fx[:, i:i + int(min(sec, 1.5) * SR)]
-            rest = (self.bus["bed"] + self.bus["music"])[:, i:i + x.shape[1]]
+            rest = self.bus["bed"][:, i:i + x.shape[1]] + m[:, i:i + x.shape[1]]
             j = int(np.argmax(np.convolve(np.mean(x ** 2, 0), np.ones(3840), "same"))); talk = self.talk[min(i + j, self.n - 1)]
             print(f"  {int(at//60)}:{at%60:04.1f} {name:18} {loud_part(x) - self.ref:+4.0f} dB vs speech, {loud_part(x) - loud_part(rest + 1e-9):+4.0f} dB over bed+music"
                   + ("   <- lands on speech" if talk > .75 else ""))
