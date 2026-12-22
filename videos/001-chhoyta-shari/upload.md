@@ -3,12 +3,12 @@
 ## Titles
 
 ```
-Title A: ছয়টা দামি শাড়ি, একটার রিবনও খোলেনি নাবিলা
-Title B: বিবাহবার্ষিকীর রাতে আলমারি খুলে থমকে গেল রফিক
-Title C: দামি শাড়িগুলো একদিনও পরোনি কেন? | সাত নম্বর বাক্স
+Title A: স্বামীর দেওয়া ছয়টা দামি শাড়ি, একটার রিবনও খোলেনি স্ত্রী
+Title B: ৬৫০ টাকার শাড়িটা যত্নে রাখা, দামি ছয়টা বাক্সবন্দি
+Title C: পুরো এক বছরে মাত্র এগারোটা তারিখ লিখে রেখেছিল স্ত্রী
 ```
 
-Pairs: Title A + `thumbnail_A.png`, B + `thumbnail_B.png`, C + `thumbnail_C.png`.
+Publish with Title A and `thumbnail_A.png`. Titles B and C are spare, for a later title change; each fits the thumbnail with the same letter.
 
 ## Video description
 
@@ -51,14 +51,14 @@ bangla golpo, bangla psychological story, monmochon, মনমোচন, বা�
 ## Archive line (add to archive.txt after publishing)
 
 ```
-001 | ছয়টা দামি শাড়ি, একটার রিবনও খোলেনি নাবিলা | বিবাহবার্ষিকীর রাতে রফিক দেখে স্ত্রী তার দেওয়া ছয়টা দামি শাড়ির একটাও পরেনি, আর পুরোনো শাড়ির ভাঁজে পাওয়া ডায়েরি থেকে বোঝে নাবিলা উপহার নয়, তার সময়টুকু জমিয়ে রেখেছিল। | Human Relationships
+001 | স্বামীর দেওয়া ছয়টা দামি শাড়ি, একটার রিবনও খোলেনি স্ত্রী | বিবাহবার্ষিকীর রাতে রফিক দেখে স্ত্রী তার দেওয়া ছয়টা দামি শাড়ির একটাও পরেনি, আর পুরোনো শাড়ির ভাঁজে পাওয়া ডায়েরি থেকে বোঝে নাবিলা উপহার নয়, তার সময়টুকু জমিয়ে রেখেছিল। | Human Relationships
 ```
 
 ## Upload checklist
 
 1. Upload `video.mp4`, then `captions.srt` as Bengali subtitles.
 2. Paste the description and tags. Add the playlist.
-3. In YouTube Studio on a computer, run A/B Testing with pairs A, B and C.
+3. In YouTube Studio on a computer, test the three thumbnails under Title A only (check that testing is available on your channel). Change titles later, one thing at a time.
 4. Put the end screen (subscribe + next video) at 7:57 to 8:06. The narration ends at 7:56.
 5. Post and pin the comment right after publishing.
 6. Check YouTube's current altered-content rule before publishing. A clearly animated story normally needs no label.
