@@ -5,7 +5,7 @@ in the middle of a sentence ("begin": seconds)."""
 import glob, json, math, os, sys
 from pathlib import Path
 ENGINE = os.environ.get("MONMOCHON_ENGINE") or (glob.glob(
-    "/root/.claude/plugins/synced/*/monmochon-engine/skills/monmochon-engine/scripts") or [""])[0]
+    "/root/.claude/plugins/synced/*/monmochon-engine*/skills/monmochon-engine/scripts") or [""])[0]
 sys.path.insert(0, ENGINE)
 import skia
 import kit, render
