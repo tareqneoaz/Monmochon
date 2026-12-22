@@ -63,3 +63,19 @@ bangla golpo, bangla psychological story, monmochon, মনমোচন, বা�
 5. Post and pin the comment right after publishing.
 6. Check YouTube's current altered-content rule before publishing. A clearly animated story normally needs no label.
 7. Reply to the first comments in the first hours, then add the archive line to `archive.txt`.
+
+## Shorts
+
+Post number 1 on upload day and the others over the next days. For each one, choose the full video as "Related video" in YouTube Studio.
+
+| File | Length | Title |
+|---|---|---|
+| `short_1_boxes.mp4` | 54 s | ছয়টা দামি উপহার, একটাও খোলেনি কেন? #shorts |
+| `short_2_mother.mp4` | 58 s | দুইশো টাকার জন্য মা শাড়িটা ফিরিয়ে দিলেন #shorts |
+| `short_3_diary.mp4` | 50 s | পুরোনো শাড়ির ভাঁজে একটা ডায়েরি #shorts |
+
+Description for all three:
+
+```
+পুরো গল্পটা মনমোচন চ্যানেলে। #বাংলাগল্প #Monmochon #BanglaGolpo
+```
