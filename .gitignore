@@ -12,3 +12,5 @@ videos/*/full_mix.mp3
 *.previous.*
 videos/*/short_*.mp4
 videos/*/raw_*.mp4
+videos/*/video_captions.mp4
+videos/*/caption_test_*.png

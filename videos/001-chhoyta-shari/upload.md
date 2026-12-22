@@ -56,7 +56,7 @@ bangla golpo, bangla psychological story, monmochon, মনমোচন, বা�
 
 ## Upload checklist
 
-1. Upload `video.mp4`, then `captions.srt` as Bengali subtitles.
+1. Upload `video_captions.mp4` (Bangla captions are in the picture). `captions.srt` is optional: viewers who turn on CC would then see the words twice.
 2. Paste the description and tags. Add the playlist.
 3. In YouTube Studio on a computer, test the three thumbnails under Title A only (check that testing is available on your channel). Change titles later, one thing at a time.
 4. Put the end screen (subscribe + next video) at 7:54 to 8:03. The narration ends at 7:53.
