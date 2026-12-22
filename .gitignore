@@ -1,0 +1,4 @@
+.env
+*.wav
+render_cache/
+__pycache__/
