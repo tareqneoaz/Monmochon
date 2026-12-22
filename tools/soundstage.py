@@ -163,8 +163,8 @@ def heartbeat():
     return np.tile(thump(0, 1) + thump(.27, .7), (2, 1))
 
 
-def repace(folder, extra, tail):
-    """Insert silence between sentences (never inside one). Writes voice.wav, timings.json, captions.srt."""
+def repace(folder, extra, tail, drop=()):
+    """Insert silence between sentences (never inside one). drop: sentences to leave out; the others keep their numbers. Writes voice.wav, timings.json, captions.srt."""
     tm = json.loads((folder / "timings.json").read_text(encoding="utf-8"))
     dry, dry_t = folder / "voice_dry.wav", folder / "timings_dry.json"
     if not tm.get("repaced"):                 # a fresh voice: keep it as the untouched source
@@ -173,6 +173,17 @@ def repace(folder, extra, tail):
     tm = json.loads(dry_t.read_text(encoding="utf-8"))
     tm["repaced"] = True
     S, v = tm["sentences"], load(dry, 1)
+    for n in sorted(drop, reverse=True):      # cut from the quietest point before it to the quietest point after it
+        k = next(k for k, s in enumerate(S) if s["i"] == n)
+        def quiet_point(a, b):
+            i, j = int(a * SR), int(b * SR)
+            return i + 2400 + int(np.argmin(np.convolve(np.abs(v[i:j]), np.ones(4800) / 4800, "valid")))      # "valid": never at the edge of a word
+        p, q = quiet_point(S[k - 1]["end"], S[k]["start"]), quiet_point(S[k]["end"], S[k + 1]["start"])
+        f = np.linspace(0, 1, 480)
+        v = np.concatenate([v[:p - 480], v[p - 480:p] * f[::-1] + v[q - 480:q] * f, v[q:]])
+        for s in S[k + 1:]:
+            s["start"], s["end"] = s["start"] - (q - p) / SR, s["end"] - (q - p) / SR
+        del S[k]
     shift, pieces, last = 0.0, [], 0
     for a, b in zip(S, S[1:]):
         if a["i"] in extra:
@@ -190,7 +201,7 @@ def repace(folder, extra, tail):
     save(folder / "voice.wav", out)
     (folder / "timings.json").write_text(json.dumps(tm, ensure_ascii=False, indent=1), encoding="utf-8")
     c = lambda x: f"{int(x//3600):02}:{int(x//60%60):02}:{int(x%60):02},{int(round(x%1*1000))%1000:03}"
-    (folder / "captions.srt").write_text("".join(f"{s['i']}\n{c(s['start'])} --> {c(s['end'])}\n{s['text']}\n\n" for s in S), encoding="utf-8")
+    (folder / "captions.srt").write_text("".join(f"{n}\n{c(s['start'])} --> {c(s['end'])}\n{s['text']}\n\n" for n, s in enumerate(S, 1)), encoding="utf-8")
     return out, {s["i"]: s for s in S}
 
 

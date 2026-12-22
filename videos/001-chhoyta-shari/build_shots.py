@@ -92,7 +92,6 @@ part(27, .66, set="dining", frame="wide", cam="still", actors=[A(N, .45, "sad", 
 S(28, frame="insert", prop="gift_gold")
 part(28, .32, set="office", light="day", frame="medium", actors=[A(R, .5, "worried", pose="sit", arms="phone")])
 part(28, .62, set="street", light="dawn", frame="wide", cam="pan_right", actors=[A("nabila_day", .40, "sad")], props=[P("car", .62, .80, 3.0)])
-S(29, set="bedroom_out", frame="medium", actors=[A(F, .49, "worried", pose="sit", tilt=4, arms="hold")], props=FLOOR)
 S(30, frame="insert", prop="tag", light="bulb")
 part(30, .48, set="bedroom_out", frame="close", cam="still", actors=[A(F, .49, "worried", {"at": 1.0, "face": "sad"}, pose="sit", tilt=5)])
 S(31, set="bedroom_out_sleep", frame="wide", cam="pull_out", actors=[A(F, .49, "sad", pose="sit", tilt=6)], props=FLOOR)

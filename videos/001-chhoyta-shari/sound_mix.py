@@ -7,9 +7,9 @@ from soundstage import *
 import json
 
 # seconds of air added after these sentences, so a sound or a feeling has room
-AIR = {1: 1.0, 4: .5, 9: 1.1, 13: .5, 14: .9, 15: .5, 24: .7, 26: 1.1, 31: .8, 33: 1.2, 36: .3, 38: 1.0, 40: .7, 43: .4, 49: .9, 53: .9,
+AIR = {1: 1.0, 4: .5, 9: 1.1, 13: .5, 14: .9, 15: .5, 24: .7, 26: 1.1, 28: .3, 31: .8, 33: 1.2, 36: .3, 38: 1.0, 40: .7, 43: .4, 49: .9, 53: .9,
        56: .5, 60: .6, 61: 1.3, 71: .4, 79: 1.6, 81: .4, 85: 1.2, 88: 1.6, 90: 1.0, 92: 1.0, 98: .8, 100: .5}
-voice, T = repace(here, AIR, tail=5.0)
+voice, T = repace(here, AIR, tail=5.0, drop=[29])          # 29 ("বাকি চারটা বাক্সের তো...") contradicted the opening
 st = Stage(voice, T)
 A = lambda n: T[n]["start"]
 Z = lambda n: T[n]["end"]
@@ -67,7 +67,7 @@ st.music(M("mother"), A(16) - .3, Z(24) + .2, L, (.6, 1.5))                     
 st.music(M("counting"), A(27) - .15, Z(33) + .1, L - 1, (.8, .5))              # what the gifts really were
 st.music(M("rain_evening"), A(34) - .2, Z(38) + 1.3, L, (.4, 2.0))                 # one umbrella, two cups of tea
 st.music(M("eleven_dates"), Z(43) + .3, Z(60) + .6, L, (.4, 3.0))                  # the days she kept
-st.music(M("she_speaks"), A(70) - .3, A(78) - .18, L - 2, (.8, .05), swell=2)      # and then nothing: the reveal is bare
+st.music(M("she_speaks"), A(70) - .3, A(78) - .18, L - 3.5, (.8, .05), swell=2)      # and then nothing: the reveal is bare
 st.music(M("blue_evening"), A(82) - .2, Z(88) + 1.2, L, (.3, 2.5))                 # he looked at her, not at the phone
 st.music(M("ribbon"), A(93) - .2, Z(100) + .9, L, (.8, 1.2))                       # Fridays are ours
 st.music(M("ribbon", 27.5), Z(101) + 3.2, T[101]["end"] + 10.2, -5, (.3, 3.0), wet=.25)  # after the ribbon, the theme comes home

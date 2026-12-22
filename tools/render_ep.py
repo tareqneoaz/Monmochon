@@ -320,7 +320,12 @@ _check, _timeline = render.check, render.timeline
 
 
 def check(data, timings):
-    errors, warnings = _check({**data, "shots": [s for s in data["shots"] if "begin" not in s]}, timings)
+    shots = [s for s in data["shots"] if "begin" not in s]
+    if timings:                               # sentences cut from the narration keep their number, so fill the gap for the engine's check
+        kept = {s["i"] for s in timings["sentences"]}
+        shots += [{"from": i, "to": i, "frame": "insert", "prop": "tag"} for i in range(1, max(kept)) if i not in kept]
+        shots.sort(key=lambda s: s["from"])
+    errors, warnings = _check({**data, "shots": shots}, timings)
     for n, sh in enumerate(data["shots"], 1):
         render.check_shot(sh, f"shot {n}", data["cast"], errors)
     return list(dict.fromkeys(errors)), warnings

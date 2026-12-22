@@ -26,10 +26,10 @@ Publish with Title A and `thumbnail_A.png`. Titles B and C are spare, for a late
 00:00 ছয়টা দামি শাড়ি
 01:08 মায়ের ফিরিয়ে দেওয়া শাড়ি
 02:04 মেঝেতে ছড়ানো বাক্স
-03:00 সাড়ে ছয়শো টাকার শাড়ি
-03:46 ডায়েরির পাতা
-04:58 নাবিলা জেগে উঠল
-06:55 পরদিন সকাল
+02:57 সাড়ে ছয়শো টাকার শাড়ি
+03:43 ডায়েরির পাতা
+04:55 নাবিলা জেগে উঠল
+06:52 পরদিন সকাল
 
 A Bangla psychological story about a husband, a wife and six gifts that were never opened. Monmochon e protiti Bangla golpo manusher moner kotha bole: shongshar, shomporko ar na bola koshto.
 
@@ -59,7 +59,7 @@ bangla golpo, bangla psychological story, monmochon, মনমোচন, বা�
 1. Upload `video.mp4`, then `captions.srt` as Bengali subtitles.
 2. Paste the description and tags. Add the playlist.
 3. In YouTube Studio on a computer, test the three thumbnails under Title A only (check that testing is available on your channel). Change titles later, one thing at a time.
-4. Put the end screen (subscribe + next video) at 7:57 to 8:06. The narration ends at 7:56.
+4. Put the end screen (subscribe + next video) at 7:54 to 8:03. The narration ends at 7:53.
 5. Post and pin the comment right after publishing.
 6. Check YouTube's current altered-content rule before publishing. A clearly animated story normally needs no label.
 7. Reply to the first comments in the first hours, then add the archive line to `archive.txt`.
