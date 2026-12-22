@@ -67,8 +67,9 @@
    "prompt": "a thick sack needle pushed through coarse jute cloth and the thread pulled tight, two slow stitches, very close, dry, quiet room",
    "at": 1,
    "where": "end",
-   "seconds": 3,
-   "why": "signature sound, unexplained in the hook"
+   "seconds": 2.0,
+   "why": "signature sound, unexplained in the hook",
+   "offset": 0.1
   },
   {
    "name": "bus_far",
@@ -76,28 +77,32 @@
    "at": 3,
    "where": "start",
    "seconds": 6,
-   "why": "the headlight coming through the fog"
+   "why": "the headlight coming through the fog",
+   "under_voice_db": 18
   },
   {
    "name": "jute_stitch",
    "at": 21,
    "where": "end",
-   "why": "she mended the pouch's strap with black thread"
+   "why": "she mended the pouch's strap with black thread",
+   "offset": 0.1,
+   "seconds": 2.0
   },
   {
    "name": "phone_ring",
    "prompt": "a cheap basic mobile phone ringing with a plain generic electronic ring, in a small tin-roofed room, slightly tinny, two rings",
    "at": 28,
-   "where": "start",
-   "seconds": 4,
-   "why": "Jasim calls, fourth time this evening"
+   "where": "before",
+   "seconds": 2.2,
+   "why": "Jasim calls, fourth time this evening",
+   "fade_out": 0.3
   },
   {
    "name": "mattress_lift",
    "prompt": "a thin cotton mattress lifted from a wooden cot, soft fabric rustle and a wood creak, close, quiet room",
    "at": 49,
-   "where": "start",
-   "seconds": 2,
+   "where": "before",
+   "seconds": 1.5,
    "why": "lifting the mattress"
   },
   {
@@ -105,15 +110,16 @@
    "prompt": "a thick bundle of banknotes counted slowly by hand, paper flicking, close, quiet room",
    "at": 53,
    "where": "end",
-   "seconds": 4,
-   "why": "she counts it, once, again"
+   "seconds": 2.2,
+   "why": "she counts it, once, again",
+   "offset": 0.15
   },
   {
    "name": "dog_far",
    "prompt": "a single village dog barking twice far away in a cold night, open air, distant",
    "at": 57,
-   "where": "start",
-   "seconds": 2.5,
+   "where": "before",
+   "seconds": 2.0,
    "reuse": true,
    "why": "written in the script"
   },
@@ -122,14 +128,15 @@
    "prompt": "a cloth pouch pushed deep into a cane basket full of jute twine bundles, rough rustling, close",
    "at": 61,
    "where": "end",
-   "seconds": 2.5,
-   "why": "she hides it under the twine"
+   "seconds": 1.8,
+   "why": "she hides it under the twine",
+   "offset": 0.1
   },
   {
    "name": "door_knock",
    "prompt": "two soft hesitant knocks on a thin wooden door at night, close",
    "at": 74,
-   "where": "start",
+   "where": "before",
    "seconds": 1.5,
    "reuse": true,
    "why": "Kulsum at the door"
@@ -138,66 +145,80 @@
    "name": "door_close",
    "prompt": "a thin wooden door eased shut slowly, soft creak and a quiet latch, close, quiet room",
    "at": 102,
-   "where": "start",
-   "seconds": 2,
+   "where": "end",
+   "seconds": 1.6,
    "reuse": true,
-   "why": "he closes the door so Abba won't hear"
+   "why": "he closes the door so Abba won't hear",
+   "offset": 0.1
   },
   {
    "name": "jute_stitch",
    "at": 123,
    "where": "end",
    "treatment": "memory",
-   "why": "her thumb on her own stitches"
+   "why": "her thumb on her own stitches",
+   "offset": 0.1,
+   "seconds": 2.0
   },
   {
    "name": "phone_ring",
    "at": 126,
    "where": "end",
-   "why": "1 a.m., Jasim again"
+   "why": "1 a.m., Jasim again",
+   "offset": 0.1,
+   "seconds": 2.2,
+   "fade_out": 0.3
   },
   {
    "name": "steps_earth",
    "prompt": "slow footsteps on a packed earth village path at night, bare feet in sandals, close, quiet",
    "at": 157,
    "where": "end",
-   "seconds": 4,
+   "seconds": 1.8,
    "reuse": true,
-   "why": "she goes out with the basket"
+   "why": "she goes out with the basket",
+   "offset": 0.1
   },
   {
    "name": "bus_far",
    "at": 225,
    "where": "end",
-   "why": "the headlight growing in the fog"
+   "why": "the headlight growing in the fog",
+   "offset": 0.1,
+   "seconds": 2.2
   },
   {
    "name": "bus_stop",
    "prompt": "an old diesel bus pulling up and stopping on a village road, brakes hissing, engine idling, door rattling open",
    "at": 236,
-   "where": "start",
-   "seconds": 4,
+   "where": "before",
+   "seconds": 2.2,
    "why": "the bus stops"
   },
   {
    "name": "bus_far",
    "at": 247,
-   "where": "start",
+   "where": "before",
    "treatment": "distant",
-   "why": "the bus leaves with an empty seat"
+   "why": "the bus leaves with an empty seat",
+   "seconds": 2.4
   },
   {
    "name": "notes_count",
    "at": 248,
    "where": "end",
    "treatment": "distant",
-   "why": "Hok Saheb counts it twice"
+   "why": "Hok Saheb counts it twice",
+   "offset": 0.1,
+   "seconds": 1.8
   },
   {
    "name": "jute_stitch",
    "at": 274,
    "where": "end",
-   "why": "the two women sewing together: the stitch, finally shared"
+   "why": "the two women sewing together: the stitch, finally shared",
+   "offset": 0.1,
+   "seconds": 2.0
   }
  ],
  "music": [

@@ -1,224 +1,224 @@
 {
- "duration": 790.33,
- "voice_duration": 790.33,
- "lufs": -21.4,
+ "duration": 814.93,
+ "voice_duration": 814.93,
+ "lufs": -21.5,
  "true_peak_db": -1.5,
  "cues": [
   {
    "kind": "ambience",
    "name": "fog_dawn_road",
    "start": 0.0,
-   "end": 30.82,
+   "end": 32.62,
    "under_voice_db": 24
   },
   {
    "kind": "ambience",
    "name": "house_winter_night",
-   "start": 31.65,
-   "end": 302.09,
+   "start": 33.45,
+   "end": 312.69,
    "under_voice_db": 24
   },
   {
    "kind": "ambience",
    "name": "house_winter_night",
-   "start": 307.37,
-   "end": 446.83,
+   "start": 317.97,
+   "end": 462.73,
    "under_voice_db": 24
   },
   {
    "kind": "ambience",
    "name": "house_winter_night",
-   "start": 447.62,
-   "end": 551.52,
+   "start": 463.52,
+   "end": 568.92,
    "under_voice_db": 24
   },
   {
    "kind": "ambience",
    "name": "fog_dawn_road",
-   "start": 625.22,
-   "end": 721.83,
+   "start": 642.62,
+   "end": 745.23,
    "under_voice_db": 24
   },
   {
    "kind": "ambience",
    "name": "house_winter_night",
-   "start": 552.35,
-   "end": 624.39,
+   "start": 569.75,
+   "end": 641.79,
    "under_voice_db": 24
   },
   {
    "kind": "ambience",
    "name": "day_yard",
-   "start": 722.77,
-   "end": 789.61,
+   "start": 746.17,
+   "end": 814.21,
    "under_voice_db": 24
   },
   {
    "kind": "effects",
    "name": "jute_stitch",
-   "start": 1.52,
-   "end": 4.52,
+   "start": 1.62,
+   "end": 3.62,
    "under_voice_db": 10
   },
   {
    "kind": "effects",
    "name": "bus_far",
-   "start": 6.0,
-   "end": 12.0,
-   "under_voice_db": 10
+   "start": 7.8,
+   "end": 13.8,
+   "under_voice_db": 18
   },
   {
    "kind": "effects",
    "name": "jute_stitch",
-   "start": 80.87,
-   "end": 83.87,
+   "start": 82.77,
+   "end": 84.77,
    "under_voice_db": 10
   },
   {
    "kind": "effects",
    "name": "phone_ring",
-   "start": 99.31,
-   "end": 103.31,
+   "start": 102.21,
+   "end": 104.41,
    "under_voice_db": 10
   },
   {
    "kind": "effects",
    "name": "mattress_lift",
-   "start": 164.85,
-   "end": 166.85,
+   "start": 169.45,
+   "end": 170.95,
    "under_voice_db": 10
   },
   {
    "kind": "effects",
    "name": "notes_count",
-   "start": 179.07,
-   "end": 183.07,
+   "start": 185.32,
+   "end": 187.52,
    "under_voice_db": 10
   },
   {
    "kind": "effects",
    "name": "dog_far",
-   "start": 186.42,
-   "end": 188.92,
+   "start": 192.52,
+   "end": 194.52,
    "under_voice_db": 10
   },
   {
    "kind": "effects",
    "name": "basket_twine",
-   "start": 205.07,
-   "end": 207.57,
+   "start": 213.27,
+   "end": 215.07,
    "under_voice_db": 10
   },
   {
    "kind": "effects",
    "name": "door_knock",
-   "start": 237.2,
-   "end": 238.7,
+   "start": 246.3,
+   "end": 247.8,
    "under_voice_db": 10
   },
   {
    "kind": "effects",
    "name": "door_close",
-   "start": 314.08,
-   "end": 316.08,
+   "start": 328.06,
+   "end": 329.66,
    "under_voice_db": 10
   },
   {
    "kind": "effects",
    "name": "jute_stitch",
-   "start": 363.42,
-   "end": 366.42,
+   "start": 375.62,
+   "end": 377.62,
    "under_voice_db": 10
   },
   {
    "kind": "effects",
    "name": "phone_ring",
-   "start": 372.61,
-   "end": 375.61,
+   "start": 386.61,
+   "end": 388.81,
    "under_voice_db": 10
   },
   {
    "kind": "effects",
    "name": "steps_earth",
-   "start": 450.7,
-   "end": 454.7,
+   "start": 466.7,
+   "end": 468.5,
    "under_voice_db": 10
   },
   {
    "kind": "effects",
    "name": "bus_far",
-   "start": 635.5,
-   "end": 638.5,
+   "start": 653.0,
+   "end": 655.2,
    "under_voice_db": 10
   },
   {
    "kind": "effects",
    "name": "bus_stop",
-   "start": 661.29,
-   "end": 665.29,
+   "start": 679.49,
+   "end": 681.69,
    "under_voice_db": 10
   },
   {
    "kind": "effects",
    "name": "bus_far",
-   "start": 691.81,
-   "end": 694.81,
+   "start": 711.31,
+   "end": 713.71,
    "under_voice_db": 10
   },
   {
    "kind": "effects",
    "name": "notes_count",
-   "start": 699.36,
-   "end": 702.36,
+   "start": 721.36,
+   "end": 723.16,
    "under_voice_db": 10
   },
   {
    "kind": "effects",
    "name": "jute_stitch",
-   "start": 766.3,
-   "end": 769.3,
+   "start": 789.8,
+   "end": 791.8,
    "under_voice_db": 10
   },
   {
    "kind": "music",
    "name": "first_doubt",
-   "start": 130.11,
-   "end": 146.01,
+   "start": 135.21,
+   "end": 151.11,
    "under_voice_db": 18
   },
   {
    "kind": "music",
    "name": "the_plan",
-   "start": 405.03,
-   "end": 446.83,
+   "start": 420.93,
+   "end": 462.73,
    "under_voice_db": 18
   },
   {
    "kind": "music",
    "name": "closing_in",
-   "start": 447.62,
-   "end": 477.5,
+   "start": 463.52,
+   "end": 494.9,
    "under_voice_db": 18
   },
   {
    "kind": "music",
    "name": "crossroads",
-   "start": 611.12,
-   "end": 660.46,
+   "start": 628.52,
+   "end": 679.36,
    "under_voice_db": 18
   },
   {
    "kind": "music",
    "name": "turned_away",
-   "start": 725.59,
-   "end": 738.38,
+   "start": 748.99,
+   "end": 761.78,
    "under_voice_db": 18
   },
   {
    "kind": "music",
    "name": "after",
-   "start": 767.13,
-   "end": 789.61,
+   "start": 791.73,
+   "end": 814.21,
    "under_voice_db": 18
   }
  ],
