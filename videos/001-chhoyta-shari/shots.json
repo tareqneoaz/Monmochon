@@ -3356,5 +3356,78 @@
     }
    ]
   }
+ ],
+ "thumbnails": [
+  {
+   "set": "bedroom_open",
+   "light": "warm",
+   "frame": "close",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.33,
+     "face": "shocked",
+     "turn": -0.15,
+     "look": -0.3,
+     "holds": "gift_jamdani",
+     "arms": "show"
+    }
+   ],
+   "text": {
+    "headline": "কেন পরেনি?",
+    "side": "right"
+   }
+  },
+  {
+   "set": "bedroom_out",
+   "light": "blue",
+   "frame": "two",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.63,
+     "face": "shocked",
+     "pose": "sit",
+     "turn": -0.4,
+     "look": -0.9
+    },
+    {
+     "id": "rafiq_floor",
+     "x": 0.49,
+     "face": "worried",
+     "pose": "sit",
+     "look": -0.4,
+     "holds": "diary",
+     "arms": "show"
+    }
+   ],
+   "text": {
+    "headline": "ডায়েরিতে কী?",
+    "side": "left"
+   }
+  },
+  {
+   "set": "bedroom_out",
+   "light": "warm",
+   "frame": "close",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.49,
+     "face": "crying",
+     "pose": "sit",
+     "tilt": 4,
+     "holds": "saree_blue",
+     "arms": "show"
+    }
+   ],
+   "text": {
+    "headline": "৬৫০ টাকার শাড়ি",
+    "lines": [
+     "এত যত্নে লুকানো কেন?"
+    ],
+    "side": "left"
+   }
+  }
  ]
 }

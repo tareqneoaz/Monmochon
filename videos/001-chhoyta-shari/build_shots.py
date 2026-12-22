@@ -182,5 +182,13 @@ S(97, 98, set="morning", light="day", frame="close", cam="still", actors=[A(D, .
 S(99, set="morning", light="day", frame="medium", cam="still", actors=[A(ND, .65, "neutral", {"at": .5, "tilt": 5, "look": .8, "turn": .3}, {"at": 3.4, "turn": -.5, "look": -.8, "tilt": 0}, pose="sit")], props=[P("gift_jamdani", .53, .70, 1.2), P("cup", .60, .715, .9), P("phone_down", .73, .735, .9)])
 S(100, set="morning", light="day", frame="close", actors=[A(ND, .65, "neutral", {"at": .8, "face": "smile"}, pose="sit", turn=-.4, look=-.7)])
 S(101, set="table_top", light="day", frame="wide", cam="still", props=[P("cup", .17, .58, 2.4), P("gift_last", .52, .58, 5.0)])
-(here / "shots.json").write_text(json.dumps({"cast": cast, "hero_prop": "gift_jamdani", "shots": shots}, ensure_ascii=False, indent=1), encoding="utf-8")
+thumbs = [
+ {"set": "bedroom_open", "light": "warm", "frame": "close", "actors": [A(R, .33, "shocked", turn=-.15, look=-.3, holds="gift_jamdani", arms="show")],
+  "text": {"headline": "কেন পরেনি?", "side": "right"}},
+ {"set": "bedroom_out", "light": "blue", "frame": "two", "actors": [A(N, .63, "shocked", pose="sit", turn=-.4, look=-.9), A(F, .49, "worried", pose="sit", look=-.4, holds="diary", arms="show")],
+  "text": {"headline": "ডায়েরিতে কী?", "side": "left"}},
+ {"set": "bedroom_out", "light": "warm", "frame": "close", "actors": [A(F, .49, "crying", pose="sit", tilt=4, holds="saree_blue", arms="show")],
+  "text": {"headline": "৬৫০ টাকার শাড়ি", "lines": ["এত যত্নে লুকানো কেন?"], "side": "left"}},
+]
+(here / "shots.json").write_text(json.dumps({"cast": cast, "hero_prop": "gift_jamdani", "shots": shots, "thumbnails": thumbs}, ensure_ascii=False, indent=1), encoding="utf-8")
 print(len(shots), "shots")
