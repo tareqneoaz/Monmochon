@@ -15,8 +15,9 @@ function load(storyDir) {
   const { SHOTS } = require(storyDir + '/shots.js');
   const shots = SHOTS.map((sh, i) => ({ ...sh, i }));
   shots.forEach((sh, i) => {
-    sh.start = i === 0 ? 0 : S[sh.s - 1].start;
-    sh.end = i + 1 < shots.length ? S[shots[i + 1].s - 1].start : tim.duration + TAIL;
+    // lead: the shot starts this many seconds before its sentence (a sound heard before the line)
+    sh.start = i === 0 ? 0 : S[sh.s - 1].start - (sh.lead || 0);
+    sh.end = i + 1 < shots.length ? S[shots[i + 1].s - 1].start - (shots[i + 1].lead || 0) : tim.duration + TAIL;
     sh.dur = sh.end - sh.start;
   });
   const caps = parseSRT(fs.readFileSync(storyDir + '/captions.srt', 'utf8'));

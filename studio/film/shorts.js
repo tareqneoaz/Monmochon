@@ -10,8 +10,10 @@ const { SHORTS } = require(dir + '/shorts.js');
 const out = path.join(dir, 'shorts'); fs.mkdirSync(out, { recursive: true });
 const PRE = 0.2, POST = 0.4, HOLD = 1.0, FPS = 24;
 function spec(x) {
-  const a = F.S[x.from - 1].start - PRE, b = F.S[x.to - 1].end + POST;
-  const t0 = F.S[x.from - 1].start, t1 = Math.min(b, F.S[x.to] ? F.S[x.to].start : b) - 0.02;
+  const first = F.shots.find((sh) => sh.s === x.from);           // a shot with a lead starts before its sentence
+  const s0 = first ? Math.min(first.start, F.S[x.from - 1].start) : F.S[x.from - 1].start;
+  const a = s0 - PRE, b = F.S[x.to - 1].end + POST;
+  const t0 = s0, t1 = Math.min(b, F.S[x.to] ? F.S[x.to].start : b) - 0.02;
   return { ...x, a, b, t0, t1, dur: b - a + HOLD };
 }
 (async () => {

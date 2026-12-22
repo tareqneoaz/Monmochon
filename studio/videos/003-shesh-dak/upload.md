@@ -2,7 +2,7 @@
 
 Stage 11, prepared 2026-12-21. Nothing has been uploaded or scheduled. The owner uploads.
 
-- **Video:** `video.mp4`, 13:13, 1920×1080, 24 fps, −15.0 LUFS, peak −1.3 dBFS (447 MB).
+- **Video:** `video.mp4`, 13:38, 1920×1080, 24 fps, −15.0 LUFS, peak −1.3 dBFS (447 MB).
   - The full-quality master is only in the session container.
   - The owner has `video_review.mp4` (same picture size and audio, compressed to 161 MB).
 - **Subtitles:** `captions.srt`, Bengali, 280 cues, timed to the paced narration.
@@ -76,18 +76,18 @@ As with story 002, chapters can encourage skipping in a 13-minute story. Add the
 
 ```
 0:00 কুয়াশার মোড়
-0:31 আগের রাত
-1:48 বাপ্পীর খবর
-2:26 তোশকের নিচে
-3:57 কুলসুম আসে
-4:55 সাড়ে এগারোটা
-6:10 রাত একটা
-7:27 কুলসুমের বারান্দা
-9:12 ফজরের আগে
-10:00 ছেলের কাছে
-10:25 ভোর ছয়টার বাস
-11:36 সকাল
-12:28 এক সপ্তাহ পরে
+0:33 আগের রাত
+1:53 বাপ্পীর খবর
+2:31 তোশকের নিচে
+4:06 কুলসুম আসে
+5:05 সাড়ে এগারোটা
+6:23 রাত একটা
+7:43 কুলসুমের বারান্দা
+9:29 ফজরের আগে
+10:17 ছেলের কাছে
+10:42 ভোর ছয়টার বাস
+11:58 সকাল
+12:51 এক সপ্তাহ পরে
 ```
 
 ## Pinned comment
