@@ -1,0 +1,3360 @@
+{
+ "cast": {
+  "rafiq": {
+   "type": "man",
+   "hair": "side",
+   "beard": "stubble",
+   "outfit": "shirt",
+   "color": "#7d8ca3",
+   "color2": "#aab6c6"
+  },
+  "rafiq_floor": {
+   "type": "man",
+   "hair": "side",
+   "beard": "stubble",
+   "outfit": "shirt",
+   "color": "#7d8ca3",
+   "color2": "#aab6c6",
+   "drop": 85
+  },
+  "rafiq_day": {
+   "type": "man",
+   "hair": "side",
+   "beard": "stubble",
+   "outfit": "panjabi",
+   "color": "#d8d2c0",
+   "color2": "#b7a988"
+  },
+  "rafiq_young": {
+   "type": "man",
+   "hair": "side",
+   "outfit": "shirt",
+   "color": "#8a9a78",
+   "color2": "#c3cdb2"
+  },
+  "rafiq_boy": {
+   "type": "boy",
+   "hair": "short",
+   "outfit": "tshirt",
+   "color": "#a8894f"
+  },
+  "nabila": {
+   "type": "woman",
+   "age": "young",
+   "hair": "bun",
+   "outfit": "kameez",
+   "color": "#6b8a80",
+   "skin": "#d29c76"
+  },
+  "nabila_day": {
+   "type": "woman",
+   "age": "young",
+   "hair": "bun",
+   "outfit": "kameez",
+   "color": "#b98f5c",
+   "color2": "#ecdcb8",
+   "skin": "#d29c76"
+  },
+  "nabila_blue": {
+   "type": "woman",
+   "age": "young",
+   "hair": "bun",
+   "outfit": "saree",
+   "color": "#86bcd6",
+   "color2": "#c4dfeb",
+   "skin": "#d29c76"
+  },
+  "nabila_rich": {
+   "type": "woman",
+   "age": "young",
+   "hair": "bun",
+   "outfit": "saree",
+   "color": "#6d4560",
+   "color2": "#c39a4a",
+   "skin": "#d29c76"
+  },
+  "ma": {
+   "type": "woman",
+   "hair": "ghomta",
+   "outfit": "saree",
+   "color": "#8d9a86",
+   "color2": "#c9cfb8",
+   "cover": "#a3ae99"
+  },
+  "seller": {
+   "type": "man",
+   "age": "elder",
+   "hair": "bald",
+   "beard": "mustache",
+   "outfit": "fotua",
+   "color": "#9c8a78"
+  }
+ },
+ "hero_prop": "gift_jamdani",
+ "shots": [
+  {
+   "from": 1,
+   "to": 1,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "shelf"
+  },
+  {
+   "from": 2,
+   "to": 2,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "pan_right",
+   "set": "shelf"
+  },
+  {
+   "from": 3,
+   "to": 3,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "gift_gold",
+   "hands": false
+  },
+  {
+   "from": 3,
+   "to": 3,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "tag",
+   "hands": false,
+   "begin": 7.74
+  },
+  {
+   "from": 4,
+   "to": 4,
+   "frame": "medium",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_open",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.33,
+     "face": "neutral",
+     "turn": -0.4,
+     "holds": "gift_jamdani",
+     "changes": [
+      {
+       "at": 0.7,
+       "face": "shocked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "to": 5,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "pan_right",
+   "set": "street"
+  },
+  {
+   "from": 6,
+   "to": 6,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "still",
+   "set": "room",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.83,
+     "face": "tired",
+     "hidden": true,
+     "holds": "gift_jamdani",
+     "changes": [
+      {
+       "at": 1.0,
+       "show": true
+      },
+      {
+       "at": 1.4,
+       "walk_to": 0.55
+      }
+     ]
+    }
+   ],
+   "door": "closed",
+   "changes": [
+    {
+     "at": 0.2,
+     "door": "open"
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "to": 7,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "dining",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.82,
+     "face": "tired",
+     "turn": -0.6,
+     "look": -0.8,
+     "holds": "gift_jamdani",
+     "changes": [
+      {
+       "at": 1.6,
+       "face": "sad"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "covered_food",
+     "x": 0.46,
+     "y": 0.725,
+     "size": 1.1
+    },
+    {
+     "type": "covered_food",
+     "x": 0.55,
+     "y": 0.73,
+     "size": 0.9
+    },
+    {
+     "type": "food_plate",
+     "x": 0.64,
+     "y": 0.735,
+     "size": 0.9
+    }
+   ]
+  },
+  {
+   "from": 8,
+   "to": 8,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "bedroom_sleep",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.4,
+     "face": "neutral",
+     "turn": 0.6,
+     "look": 0.8,
+     "holds": "gift_jamdani",
+     "changes": [
+      {
+       "at": 1.2,
+       "face": "smile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 9,
+   "to": 9,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_sleep",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.42,
+     "face": "neutral",
+     "holds": "gift_jamdani",
+     "changes": [
+      {
+       "at": 0.4,
+       "walk_to": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 9,
+   "to": 9,
+   "frame": "medium",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_open_sleep",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.33,
+     "face": "neutral",
+     "turn": -0.6,
+     "look": -0.8,
+     "holds": "gift_jamdani"
+    }
+   ],
+   "begin": 35.11
+  },
+  {
+   "from": 10,
+   "to": 10,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_open_sleep",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.33,
+     "face": "neutral",
+     "turn": -0.4,
+     "look": -0.8,
+     "changes": [
+      {
+       "at": 0.7,
+       "face": "shocked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "to": 11,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "shelf"
+  },
+  {
+   "from": 12,
+   "to": 12,
+   "frame": "medium",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "bedroom_open",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.33,
+     "face": "worried",
+     "turn": -0.5,
+     "look": -0.8,
+     "holds": "gift_jamdani"
+    }
+   ]
+  },
+  {
+   "from": 12,
+   "to": 12,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "gift_teal",
+   "hands": false,
+   "begin": 46.49
+  },
+  {
+   "from": 13,
+   "to": 13,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "pan_right",
+   "set": "shelf"
+  },
+  {
+   "from": 13,
+   "to": 13,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "saree_white",
+   "hands": false,
+   "begin": 52.69
+  },
+  {
+   "from": 14,
+   "to": 14,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_open",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.33,
+     "face": "shocked",
+     "turn": -0.3,
+     "look": -0.6,
+     "changes": [
+      {
+       "at": 1.3,
+       "face": "worried"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 15,
+   "to": 15,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "pull_out",
+   "set": "bedroom_open_sleep",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.33,
+     "face": "worried",
+     "turn": -0.5,
+     "look": -0.7
+    }
+   ]
+  },
+  {
+   "from": 16,
+   "to": 16,
+   "frame": "wide",
+   "light": "warm",
+   "camera": "push_in",
+   "set": "shop",
+   "actors": [
+    {
+     "id": "ma",
+     "x": 0.36,
+     "face": "neutral"
+    },
+    {
+     "id": "rafiq_boy",
+     "x": 0.27,
+     "face": "smile"
+    },
+    {
+     "id": "seller",
+     "x": 0.66,
+     "face": "neutral"
+    }
+   ],
+   "transition": "dissolve",
+   "props": [
+    {
+     "type": "saree_tant",
+     "x": 0.55,
+     "y": 0.715,
+     "size": 1.2
+    }
+   ]
+  },
+  {
+   "from": 17,
+   "to": 17,
+   "frame": "two",
+   "light": "warm",
+   "camera": "push_in",
+   "set": "shop",
+   "actors": [
+    {
+     "id": "rafiq_boy",
+     "x": 0.27,
+     "face": "smile",
+     "look": 0.8,
+     "turn": 0.4
+    },
+    {
+     "id": "ma",
+     "x": 0.36,
+     "face": "smile",
+     "turn": 0.3
+    }
+   ]
+  },
+  {
+   "from": 18,
+   "to": 18,
+   "frame": "insert",
+   "light": "warm",
+   "camera": "push_in",
+   "prop": "saree_tant",
+   "skin": "#c98a63"
+  },
+  {
+   "from": 18,
+   "to": 18,
+   "frame": "medium",
+   "light": "warm",
+   "camera": "still",
+   "set": "shop",
+   "actors": [
+    {
+     "id": "ma",
+     "x": 0.36,
+     "face": "neutral",
+     "holds": "saree_tant",
+     "changes": [
+      {
+       "at": 1.4,
+       "face": "sad"
+      }
+     ]
+    },
+    {
+     "id": "rafiq_boy",
+     "x": 0.27,
+     "face": "worried",
+     "look": 0.8,
+     "turn": 0.5
+    }
+   ],
+   "begin": 73.72
+  },
+  {
+   "from": 18,
+   "to": 18,
+   "frame": "medium",
+   "light": "warm",
+   "camera": "still",
+   "set": "shop",
+   "actors": [
+    {
+     "id": "seller",
+     "x": 0.62,
+     "face": "neutral",
+     "look": -0.8,
+     "turn": -0.4
+    },
+    {
+     "id": "ma",
+     "x": 0.4,
+     "face": "sad",
+     "turn": 0.5,
+     "changes": [
+      {
+       "at": 0.3,
+       "arms": "reach"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "saree_tant",
+     "x": 0.535,
+     "y": 0.715,
+     "size": 1.2
+    }
+   ],
+   "begin": 75.99
+  },
+  {
+   "from": 19,
+   "to": 19,
+   "frame": "close",
+   "light": "warm",
+   "camera": "still",
+   "set": "shop",
+   "actors": [
+    {
+     "id": "ma",
+     "x": 0.36,
+     "face": "sad",
+     "turn": 0.3,
+     "changes": [
+      {
+       "at": 1.3,
+       "face": "smile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 20,
+   "to": 20,
+   "frame": "close",
+   "light": "warm",
+   "camera": "push_in",
+   "set": "shop",
+   "actors": [
+    {
+     "id": "rafiq_boy",
+     "x": 0.27,
+     "face": "sad",
+     "look": 0.7,
+     "turn": 0.4,
+     "changes": [
+      {
+       "at": 2.2,
+       "face": "angry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 20,
+   "to": 20,
+   "frame": "wide",
+   "light": "warm",
+   "camera": "pull_out",
+   "set": "street",
+   "actors": [
+    {
+     "id": "ma",
+     "x": 0.44,
+     "face": "tired",
+     "turn": 0.4
+    },
+    {
+     "id": "rafiq_boy",
+     "x": 0.36,
+     "face": "sad",
+     "look": 0.9,
+     "turn": 0.6
+    }
+   ],
+   "begin": 86.68
+  },
+  {
+   "from": 21,
+   "to": 21,
+   "frame": "medium",
+   "light": "day",
+   "camera": "push_in",
+   "set": "office",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.5,
+     "face": "smile",
+     "pose": "sit"
+    }
+   ],
+   "transition": "dissolve"
+  },
+  {
+   "from": 22,
+   "to": 22,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "office",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.5,
+     "face": "tired",
+     "pose": "sit",
+     "changes": [
+      {
+       "at": 1.2,
+       "arms": "phone"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 22,
+   "to": 22,
+   "frame": "wide",
+   "light": "dawn",
+   "camera": "still",
+   "set": "dining",
+   "actors": [
+    {
+     "id": "nabila_day",
+     "x": 0.45,
+     "face": "sad",
+     "pose": "sit",
+     "look": 0.6
+    }
+   ],
+   "props": [
+    {
+     "type": "bowl",
+     "x": 0.56,
+     "y": 0.73,
+     "size": 1.0
+    },
+    {
+     "type": "food_plate",
+     "x": 0.64,
+     "y": 0.735,
+     "size": 0.9
+    }
+   ],
+   "begin": 98.04
+  },
+  {
+   "from": 22,
+   "to": 22,
+   "frame": "close",
+   "light": "blue",
+   "camera": "push_in",
+   "set": "office",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.5,
+     "face": "tired",
+     "pose": "sit"
+    }
+   ],
+   "begin": 101.43
+  },
+  {
+   "from": 22,
+   "to": 22,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "gift_plum",
+   "begin": 104.34
+  },
+  {
+   "from": 23,
+   "to": 23,
+   "frame": "medium",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "room",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.42,
+     "face": "neutral",
+     "turn": 0.3,
+     "changes": [
+      {
+       "at": 1.4,
+       "face": "smile"
+      }
+     ]
+    },
+    {
+     "id": "rafiq",
+     "x": 0.62,
+     "face": "tired",
+     "turn": -0.4
+    }
+   ]
+  },
+  {
+   "from": 24,
+   "to": 24,
+   "frame": "medium",
+   "light": "lamp",
+   "camera": "still",
+   "set": "room",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.42,
+     "face": "smile",
+     "holds": "gift_green",
+     "changes": [
+      {
+       "at": 2.5,
+       "face": "sad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 24,
+   "to": 24,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "kitchen",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.62,
+     "face": "sad",
+     "turn": 0.6,
+     "look": 0.8,
+     "arms": "reach"
+    }
+   ],
+   "begin": 114.21
+  },
+  {
+   "from": 25,
+   "to": 25,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "shelf"
+  },
+  {
+   "from": 26,
+   "to": 26,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out_sleep",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.44,
+     "face": "worried",
+     "pose": "sit",
+     "facing": -1,
+     "changes": [
+      {
+       "at": 0.8,
+       "arms": "reach"
+      }
+     ]
+    }
+   ],
+   "transition": "dissolve",
+   "props": [
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "from": 27,
+   "to": 27,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "gift_plum"
+  },
+  {
+   "from": 27,
+   "to": 27,
+   "frame": "medium",
+   "light": "blue",
+   "camera": "push_in",
+   "set": "balcony",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.5,
+     "face": "tired",
+     "pose": "stand",
+     "arms": "phone"
+    }
+   ],
+   "begin": 126.48
+  },
+  {
+   "from": 27,
+   "to": 27,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "still",
+   "set": "dining",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.45,
+     "face": "sad",
+     "pose": "sit"
+    },
+    {
+     "id": "rafiq",
+     "x": 0.82,
+     "face": "worried",
+     "turn": -0.6,
+     "look": -0.8
+    }
+   ],
+   "props": [
+    {
+     "type": "bowl",
+     "x": 0.56,
+     "y": 0.73,
+     "size": 1.2
+    }
+   ],
+   "begin": 130.19
+  },
+  {
+   "from": 28,
+   "to": 28,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "gift_gold"
+  },
+  {
+   "from": 28,
+   "to": 28,
+   "frame": "medium",
+   "light": "day",
+   "camera": "push_in",
+   "set": "office",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.5,
+     "face": "worried",
+     "pose": "sit",
+     "arms": "phone"
+    }
+   ],
+   "begin": 136.87
+  },
+  {
+   "from": 28,
+   "to": 28,
+   "frame": "wide",
+   "light": "dawn",
+   "camera": "pan_right",
+   "set": "street",
+   "actors": [
+    {
+     "id": "nabila_day",
+     "x": 0.4,
+     "face": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "x": 0.62,
+     "y": 0.8,
+     "size": 3.0
+    }
+   ],
+   "begin": 139.21
+  },
+  {
+   "from": 29,
+   "to": 29,
+   "frame": "medium",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.49,
+     "face": "worried",
+     "pose": "sit",
+     "tilt": 4,
+     "arms": "hold"
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_cream",
+     "x": 0.235,
+     "y": 0.945,
+     "size": 1.5
+    },
+    {
+     "type": "gift_grey",
+     "x": 0.755,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    },
+    {
+     "type": "gift_green",
+     "x": 0.6,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_teal",
+     "x": 0.685,
+     "y": 0.94,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "from": 30,
+   "to": 30,
+   "frame": "insert",
+   "light": "bulb",
+   "camera": "push_in",
+   "prop": "tag"
+  },
+  {
+   "from": 30,
+   "to": 30,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.49,
+     "face": "worried",
+     "pose": "sit",
+     "tilt": 5,
+     "changes": [
+      {
+       "at": 1.0,
+       "face": "sad"
+      }
+     ]
+    }
+   ],
+   "begin": 148.83
+  },
+  {
+   "from": 31,
+   "to": 31,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "pull_out",
+   "set": "bedroom_out_sleep",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.49,
+     "face": "sad",
+     "pose": "sit",
+     "tilt": 6
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_cream",
+     "x": 0.235,
+     "y": 0.945,
+     "size": 1.5
+    },
+    {
+     "type": "gift_grey",
+     "x": 0.755,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    },
+    {
+     "type": "gift_green",
+     "x": 0.6,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_teal",
+     "x": 0.685,
+     "y": 0.94,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "from": 32,
+   "to": 32,
+   "frame": "medium",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.49,
+     "face": "worried",
+     "pose": "sit",
+     "changes": [
+      {
+       "at": 2.2,
+       "holds": "saree_blue",
+       "arms": "hold"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_cream",
+     "x": 0.235,
+     "y": 0.945,
+     "size": 1.5
+    },
+    {
+     "type": "gift_grey",
+     "x": 0.755,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    },
+    {
+     "type": "gift_green",
+     "x": 0.6,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_teal",
+     "x": 0.685,
+     "y": 0.94,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "from": 33,
+   "to": 33,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "saree_blue"
+  },
+  {
+   "from": 33,
+   "to": 33,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "diary",
+   "hands": false,
+   "changes": [
+    {
+     "at": 0.1,
+     "lift": true,
+     "over": 0.6
+    }
+   ],
+   "begin": 168.55
+  },
+  {
+   "from": 34,
+   "to": 34,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "saree_blue"
+  },
+  {
+   "from": 35,
+   "to": 35,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.49,
+     "face": "sad",
+     "pose": "sit",
+     "tilt": 4,
+     "changes": [
+      {
+       "at": 1.8,
+       "face": "smile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 36,
+   "to": 36,
+   "frame": "medium",
+   "light": "warm",
+   "camera": "push_in",
+   "set": "shop",
+   "actors": [
+    {
+     "id": "rafiq_young",
+     "x": 0.36,
+     "face": "worried",
+     "holds": "saree_blue",
+     "changes": [
+      {
+       "at": 3.5,
+       "face": "smile"
+      }
+     ]
+    }
+   ],
+   "transition": "dissolve"
+  },
+  {
+   "from": 36,
+   "to": 36,
+   "frame": "two",
+   "light": "warm",
+   "camera": "still",
+   "set": "room",
+   "actors": [
+    {
+     "id": "rafiq_young",
+     "x": 0.4,
+     "face": "smile",
+     "turn": 0.4,
+     "holds": "saree_blue"
+    },
+    {
+     "id": "nabila",
+     "x": 0.58,
+     "face": "neutral",
+     "turn": -0.4,
+     "changes": [
+      {
+       "at": 0.8,
+       "face": "smile"
+      }
+     ]
+    }
+   ],
+   "begin": 186.86
+  },
+  {
+   "from": 37,
+   "to": 37,
+   "frame": "wide",
+   "light": "storm",
+   "camera": "still",
+   "set": "street",
+   "actors": [
+    {
+     "id": "rafiq_young",
+     "x": 0.47,
+     "face": "shocked",
+     "changes": [
+      {
+       "at": 1.0,
+       "face": "smile"
+      }
+     ]
+    },
+    {
+     "id": "nabila_blue",
+     "x": 0.57,
+     "face": "smile"
+    }
+   ],
+   "fx": [
+    "rain"
+   ],
+   "props": [
+    {
+     "type": "umbrella",
+     "x": 0.52,
+     "y": 0.315,
+     "size": 3.2
+    }
+   ]
+  },
+  {
+   "from": 38,
+   "to": 38,
+   "frame": "two",
+   "light": "storm",
+   "camera": "push_in",
+   "set": "street",
+   "actors": [
+    {
+     "id": "rafiq_young",
+     "x": 0.47,
+     "face": "smile",
+     "turn": 0.4
+    },
+    {
+     "id": "nabila_blue",
+     "x": 0.57,
+     "face": "smile",
+     "turn": -0.4
+    }
+   ],
+   "fx": [
+    "rain"
+   ],
+   "props": [
+    {
+     "type": "umbrella",
+     "x": 0.52,
+     "y": 0.315,
+     "size": 3.2
+    }
+   ]
+  },
+  {
+   "from": 38,
+   "to": 38,
+   "frame": "wide",
+   "light": "warm",
+   "camera": "push_in",
+   "set": "tea_stall",
+   "actors": [
+    {
+     "id": "rafiq_young",
+     "x": 0.43,
+     "face": "smile",
+     "turn": 0.4,
+     "front": true,
+     "holds": "cup"
+    },
+    {
+     "id": "nabila_blue",
+     "x": 0.57,
+     "face": "smile",
+     "turn": -0.4,
+     "front": true,
+     "holds": "cup"
+    }
+   ],
+   "fx": [
+    "rain"
+   ],
+   "begin": 196.93
+  },
+  {
+   "from": 38,
+   "to": 38,
+   "frame": "close",
+   "light": "warm",
+   "camera": "still",
+   "set": "tea_stall",
+   "actors": [
+    {
+     "id": "nabila_blue",
+     "x": 0.57,
+     "face": "smile",
+     "turn": -0.3,
+     "look": -0.6
+    }
+   ],
+   "fx": [
+    "rain"
+   ],
+   "begin": 199.79
+  },
+  {
+   "from": 39,
+   "to": 39,
+   "frame": "medium",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.49,
+     "face": "sad",
+     "pose": "sit",
+     "changes": [
+      {
+       "at": 1.6,
+       "holds": "diary",
+       "arms": "hold"
+      }
+     ]
+    }
+   ],
+   "transition": "dissolve",
+   "props": [
+    {
+     "type": "gift_cream",
+     "x": 0.235,
+     "y": 0.945,
+     "size": 1.5
+    },
+    {
+     "type": "gift_grey",
+     "x": 0.755,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    },
+    {
+     "type": "gift_green",
+     "x": 0.6,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_teal",
+     "x": 0.685,
+     "y": 0.94,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "from": 40,
+   "to": 40,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.49,
+     "face": "worried",
+     "pose": "sit",
+     "tilt": 4
+    }
+   ]
+  },
+  {
+   "from": 40,
+   "to": 40,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "diary",
+   "begin": 211.36
+  },
+  {
+   "from": 41,
+   "to": 41,
+   "frame": "medium",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.49,
+     "face": "worried",
+     "pose": "sit",
+     "holds": "diary",
+     "changes": [
+      {
+       "at": 0.8,
+       "face": "shocked"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_cream",
+     "x": 0.235,
+     "y": 0.945,
+     "size": 1.5
+    },
+    {
+     "type": "gift_grey",
+     "x": 0.755,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    },
+    {
+     "type": "gift_green",
+     "x": 0.6,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_teal",
+     "x": 0.685,
+     "y": 0.94,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "from": 42,
+   "to": 43,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.49,
+     "face": "worried",
+     "pose": "sit",
+     "tilt": 4
+    }
+   ]
+  },
+  {
+   "from": 44,
+   "to": 44,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "page_title"
+  },
+  {
+   "from": 45,
+   "to": 45,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "bedroom_out_sleep",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.49,
+     "face": "worried",
+     "pose": "sit",
+     "tilt": 5,
+     "holds": "diary"
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_cream",
+     "x": 0.235,
+     "y": 0.945,
+     "size": 1.5
+    },
+    {
+     "type": "gift_grey",
+     "x": 0.755,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    },
+    {
+     "type": "gift_green",
+     "x": 0.6,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_teal",
+     "x": 0.685,
+     "y": 0.94,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "from": 46,
+   "to": 46,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "page_feb"
+  },
+  {
+   "from": 47,
+   "to": 48,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "balcony",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.46,
+     "face": "neutral",
+     "turn": 0.4,
+     "changes": [
+      {
+       "on": 48,
+       "face": "smile"
+      }
+     ]
+    },
+    {
+     "id": "nabila",
+     "x": 0.58,
+     "face": "smile",
+     "turn": -0.4
+    }
+   ],
+   "transition": "dissolve"
+  },
+  {
+   "from": 49,
+   "to": 49,
+   "frame": "two",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "balcony",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.46,
+     "face": "smile",
+     "turn": 0.4
+    },
+    {
+     "id": "nabila",
+     "x": 0.56,
+     "face": "smile",
+     "turn": -0.4
+    }
+   ]
+  },
+  {
+   "from": 50,
+   "to": 50,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "page_jul"
+  },
+  {
+   "from": 51,
+   "to": 51,
+   "frame": "wide",
+   "light": "storm",
+   "camera": "still",
+   "set": "street",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.3,
+     "face": "neutral",
+     "changes": [
+      {
+       "at": 0.2,
+       "walk_to": 0.55
+      }
+     ]
+    }
+   ],
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "from": 52,
+   "to": 52,
+   "frame": "wide",
+   "light": "storm",
+   "camera": "still",
+   "set": "room",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.8,
+     "face": "smile",
+     "changes": [
+      {
+       "at": 0.3,
+       "walk_to": 0.62
+      }
+     ]
+    },
+    {
+     "id": "nabila",
+     "x": 0.36,
+     "face": "neutral",
+     "turn": 0.6,
+     "look": 0.8,
+     "changes": [
+      {
+       "at": 0.8,
+       "face": "smile"
+      }
+     ]
+    }
+   ],
+   "fx": [],
+   "door": "open"
+  },
+  {
+   "from": 53,
+   "to": 53,
+   "frame": "insert",
+   "light": "warm",
+   "camera": "push_in",
+   "prop": "khichuri",
+   "hands": false
+  },
+  {
+   "from": 54,
+   "to": 54,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "page_oct"
+  },
+  {
+   "from": 55,
+   "to": 55,
+   "frame": "medium",
+   "light": "day",
+   "camera": "still",
+   "set": "office",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.5,
+     "face": "tired",
+     "pose": "sit",
+     "holds": "phone",
+     "changes": [
+      {
+       "at": 0.9,
+       "face": "smile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 56,
+   "to": 56,
+   "frame": "insert",
+   "light": "warm",
+   "camera": "push_in",
+   "prop": "fuchka",
+   "hands": false
+  },
+  {
+   "from": 56,
+   "to": 56,
+   "frame": "wide",
+   "light": "warm",
+   "camera": "still",
+   "set": "street",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.28,
+     "face": "smile",
+     "changes": [
+      {
+       "at": 0,
+       "walk_to": 0.5
+      }
+     ]
+    },
+    {
+     "id": "nabila",
+     "x": 0.38,
+     "face": "smile",
+     "changes": [
+      {
+       "at": 0,
+       "walk_to": 0.6
+      }
+     ]
+    }
+   ],
+   "begin": 262.44
+  },
+  {
+   "from": 57,
+   "to": 57,
+   "frame": "medium",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.49,
+     "face": "sad",
+     "pose": "sit",
+     "holds": "diary"
+    }
+   ],
+   "transition": "dissolve",
+   "props": [
+    {
+     "type": "gift_cream",
+     "x": 0.235,
+     "y": 0.945,
+     "size": 1.5
+    },
+    {
+     "type": "gift_grey",
+     "x": 0.755,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    },
+    {
+     "type": "gift_green",
+     "x": 0.6,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_teal",
+     "x": 0.685,
+     "y": 0.94,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "from": 58,
+   "to": 58,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.49,
+     "face": "sad",
+     "pose": "sit",
+     "tilt": 4
+    }
+   ]
+  },
+  {
+   "from": 59,
+   "to": 59,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "page_title"
+  },
+  {
+   "from": 59,
+   "to": 59,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "pull_out",
+   "set": "bedroom_out_sleep",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.49,
+     "face": "sad",
+     "pose": "sit",
+     "tilt": 6,
+     "holds": "diary"
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_cream",
+     "x": 0.235,
+     "y": 0.945,
+     "size": 1.5
+    },
+    {
+     "type": "gift_grey",
+     "x": 0.755,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    },
+    {
+     "type": "gift_green",
+     "x": 0.6,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_teal",
+     "x": 0.685,
+     "y": 0.94,
+     "size": 1.5
+    }
+   ],
+   "begin": 274.14
+  },
+  {
+   "from": 59,
+   "to": 59,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "diary",
+   "begin": 277.74
+  },
+  {
+   "from": 60,
+   "to": 60,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.49,
+     "face": "sad",
+     "pose": "sit",
+     "tilt": 5,
+     "changes": [
+      {
+       "at": 0.5,
+       "face": "crying"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 61,
+   "to": 61,
+   "frame": "medium",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.49,
+     "face": "crying",
+     "pose": "sit",
+     "holds": "diary",
+     "changes": [
+      {
+       "at": 1.6,
+       "turn": 0.7,
+       "look": 0.9
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_cream",
+     "x": 0.235,
+     "y": 0.945,
+     "size": 1.5
+    },
+    {
+     "type": "gift_grey",
+     "x": 0.755,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    },
+    {
+     "type": "gift_green",
+     "x": 0.6,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_teal",
+     "x": 0.685,
+     "y": 0.94,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "from": 62,
+   "to": 62,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.7,
+     "face": "tired",
+     "turn": -0.5,
+     "look": -0.7
+    },
+    {
+     "id": "rafiq_floor",
+     "x": 0.44,
+     "face": "sad",
+     "pose": "sit",
+     "holds": "diary"
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_cream",
+     "x": 0.235,
+     "y": 0.945,
+     "size": 1.5
+    },
+    {
+     "type": "gift_grey",
+     "x": 0.755,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    },
+    {
+     "type": "gift_green",
+     "x": 0.6,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_teal",
+     "x": 0.685,
+     "y": 0.94,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "from": 63,
+   "to": 63,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.7,
+     "face": "tired",
+     "changes": [
+      {
+       "at": 0.6,
+       "turn": -0.8,
+       "look": -1
+      },
+      {
+       "at": 2.0,
+       "face": "worried"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 63,
+   "to": 63,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "pan_left",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.7,
+     "face": "worried",
+     "turn": -0.6,
+     "look": -0.8
+    },
+    {
+     "id": "rafiq_floor",
+     "x": 0.44,
+     "face": "sad",
+     "pose": "sit",
+     "holds": "diary"
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_cream",
+     "x": 0.235,
+     "y": 0.945,
+     "size": 1.5
+    },
+    {
+     "type": "gift_grey",
+     "x": 0.755,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    },
+    {
+     "type": "gift_green",
+     "x": 0.6,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_teal",
+     "x": 0.685,
+     "y": 0.94,
+     "size": 1.5
+    }
+   ],
+   "begin": 294.51
+  },
+  {
+   "from": 63,
+   "to": 63,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "diary",
+   "fx": [
+    "shake"
+   ],
+   "begin": 297.87
+  },
+  {
+   "from": 64,
+   "to": 64,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.7,
+     "face": "neutral",
+     "turn": -0.4,
+     "look": -0.7
+    }
+   ]
+  },
+  {
+   "from": 65,
+   "to": 65,
+   "frame": "medium",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.7,
+     "face": "worried",
+     "turn": -0.4,
+     "look": -0.6,
+     "changes": [
+      {
+       "at": 0.8,
+       "arms": "chest"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 66,
+   "to": 66,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.7,
+     "face": "worried",
+     "turn": -0.5,
+     "look": -0.7
+    },
+    {
+     "id": "rafiq_floor",
+     "x": 0.44,
+     "face": "sad",
+     "pose": "sit",
+     "holds": "diary",
+     "changes": [
+      {
+       "at": 0.8,
+       "turn": 0.7,
+       "look": 0.9
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_cream",
+     "x": 0.235,
+     "y": 0.945,
+     "size": 1.5
+    },
+    {
+     "type": "gift_grey",
+     "x": 0.755,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    },
+    {
+     "type": "gift_green",
+     "x": 0.6,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_teal",
+     "x": 0.685,
+     "y": 0.94,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "from": 67,
+   "to": 67,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.7,
+     "face": "sad",
+     "turn": -0.4,
+     "look": -0.6
+    }
+   ]
+  },
+  {
+   "from": 68,
+   "to": 69,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.44,
+     "face": "sad",
+     "pose": "sit",
+     "tilt": 8,
+     "changes": [
+      {
+       "at": 0.3,
+       "tilt": 0,
+       "turn": 0.5,
+       "look": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 70,
+   "to": 70,
+   "frame": "medium",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.44,
+     "face": "sad",
+     "pose": "sit",
+     "turn": 0.5,
+     "look": 0.8,
+     "holds": "diary"
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_cream",
+     "x": 0.235,
+     "y": 0.945,
+     "size": 1.5
+    },
+    {
+     "type": "gift_grey",
+     "x": 0.755,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    },
+    {
+     "type": "gift_green",
+     "x": 0.6,
+     "y": 0.915,
+     "size": 1.5
+    },
+    {
+     "type": "gift_teal",
+     "x": 0.685,
+     "y": 0.94,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "from": 71,
+   "to": 71,
+   "frame": "two",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.48,
+     "face": "sad",
+     "pose": "sit",
+     "turn": 0.5,
+     "look": 0.8
+    },
+    {
+     "id": "nabila",
+     "x": 0.7,
+     "face": "sad",
+     "turn": -0.4,
+     "look": -0.6
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_cream",
+     "x": 0.235,
+     "y": 0.945,
+     "size": 1.5
+    },
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "from": 72,
+   "to": 72,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.72,
+     "face": "sad",
+     "pose": "sit"
+    },
+    {
+     "id": "rafiq_floor",
+     "x": 0.44,
+     "face": "sad",
+     "pose": "sit",
+     "turn": 0.5,
+     "look": 0.8
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_cream",
+     "x": 0.235,
+     "y": 0.945,
+     "size": 1.5
+    },
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "from": 73,
+   "to": 73,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.72,
+     "face": "tired",
+     "pose": "sit",
+     "tilt": 3
+    }
+   ]
+  },
+  {
+   "from": 74,
+   "to": 74,
+   "frame": "medium",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.72,
+     "face": "tired",
+     "pose": "sit",
+     "turn": -0.3,
+     "look": -0.7,
+     "arms": "hold"
+    }
+   ]
+  },
+  {
+   "from": 75,
+   "to": 75,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.44,
+     "face": "sad",
+     "pose": "sit",
+     "turn": 0.3,
+     "changes": [
+      {
+       "at": 0.5,
+       "tilt": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 76,
+   "to": 76,
+   "frame": "medium",
+   "light": "warm",
+   "camera": "still",
+   "set": "bedroom",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.32,
+     "face": "smile",
+     "turn": -0.4,
+     "holds": "gift_cream",
+     "changes": [
+      {
+       "at": 2.6,
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "transition": "dissolve"
+  },
+  {
+   "from": 77,
+   "to": 77,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "pan_right",
+   "set": "shelf"
+  },
+  {
+   "from": 77,
+   "to": 77,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.72,
+     "face": "neutral",
+     "pose": "sit",
+     "turn": -0.2,
+     "changes": [
+      {
+       "at": 0.8,
+       "face": "smile"
+      }
+     ]
+    }
+   ],
+   "begin": 352.3
+  },
+  {
+   "from": 78,
+   "to": 78,
+   "frame": "wide",
+   "light": "blue",
+   "camera": "push_in",
+   "set": "room",
+   "actors": [
+    {
+     "id": "nabila_rich",
+     "x": 0.6,
+     "face": "sad"
+    }
+   ],
+   "transition": "dissolve"
+  },
+  {
+   "from": 79,
+   "to": 79,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.72,
+     "face": "crying",
+     "pose": "sit",
+     "turn": -0.2,
+     "look": -0.6
+    }
+   ]
+  },
+  {
+   "from": 80,
+   "to": 80,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.44,
+     "face": "crying",
+     "pose": "sit",
+     "tilt": 5
+    }
+   ]
+  },
+  {
+   "from": 81,
+   "to": 81,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.72,
+     "face": "sad",
+     "pose": "sit",
+     "turn": -0.4
+    },
+    {
+     "id": "rafiq_floor",
+     "x": 0.5,
+     "face": "sad",
+     "pose": "sit",
+     "holds": "saree_blue"
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "from": 81,
+   "to": 81,
+   "frame": "insert",
+   "light": "lamp",
+   "camera": "push_in",
+   "prop": "saree_blue",
+   "skin": "#d29c76",
+   "begin": 365.52
+  },
+  {
+   "from": 82,
+   "to": 82,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.72,
+     "face": "sad",
+     "pose": "sit",
+     "turn": -0.3,
+     "changes": [
+      {
+       "at": 0.9,
+       "face": "smile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 83,
+   "to": 83,
+   "frame": "wide",
+   "light": "warm",
+   "camera": "push_in",
+   "set": "tea_stall",
+   "actors": [
+    {
+     "id": "rafiq_young",
+     "x": 0.43,
+     "face": "smile",
+     "turn": 0.6,
+     "look": 1,
+     "front": true
+    },
+    {
+     "id": "nabila_blue",
+     "x": 0.57,
+     "face": "smile",
+     "turn": -0.2,
+     "front": true,
+     "holds": "cup"
+    }
+   ],
+   "transition": "dissolve",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "from": 83,
+   "to": 83,
+   "frame": "close",
+   "light": "warm",
+   "camera": "still",
+   "set": "tea_stall",
+   "actors": [
+    {
+     "id": "rafiq_young",
+     "x": 0.43,
+     "face": "smile",
+     "turn": 0.6,
+     "look": 1
+    }
+   ],
+   "fx": [
+    "rain"
+   ],
+   "begin": 374.26
+  },
+  {
+   "from": 84,
+   "to": 84,
+   "frame": "medium",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.72,
+     "face": "smile",
+     "pose": "sit",
+     "turn": -0.4,
+     "look": -0.6,
+     "changes": [
+      {
+       "at": 2.2,
+       "face": "sad"
+      }
+     ]
+    }
+   ],
+   "transition": "dissolve"
+  },
+  {
+   "from": 85,
+   "to": 85,
+   "frame": "wide",
+   "light": "lamp",
+   "camera": "pull_out",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "nabila",
+     "x": 0.72,
+     "face": "sad",
+     "pose": "sit",
+     "turn": -0.3
+    },
+    {
+     "id": "rafiq_floor",
+     "x": 0.5,
+     "face": "sad",
+     "pose": "sit",
+     "tilt": 5,
+     "holds": "saree_blue"
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_plum",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 1.5
+    },
+    {
+     "type": "gift_gold",
+     "x": 0.385,
+     "y": 0.935,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "from": 86,
+   "to": 86,
+   "frame": "close",
+   "light": "lamp",
+   "camera": "push_in",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.5,
+     "face": "sad",
+     "pose": "sit",
+     "turn": 0.3
+    }
+   ]
+  },
+  {
+   "from": 87,
+   "to": 87,
+   "frame": "wide",
+   "light": "blue",
+   "camera": "push_in",
+   "set": "office",
+   "actors": [
+    {
+     "id": "rafiq",
+     "x": 0.5,
+     "face": "tired",
+     "pose": "sit"
+    }
+   ]
+  },
+  {
+   "from": 88,
+   "to": 88,
+   "frame": "two",
+   "light": "dawn",
+   "camera": "still",
+   "set": "bedroom_out",
+   "actors": [
+    {
+     "id": "rafiq_floor",
+     "x": 0.56,
+     "face": "tired",
+     "pose": "sit",
+     "turn": 0.3
+    },
+    {
+     "id": "nabila",
+     "x": 0.72,
+     "face": "neutral",
+     "pose": "sit",
+     "turn": -0.3
+    }
+   ],
+   "transition": "dissolve"
+  },
+  {
+   "from": 89,
+   "to": 89,
+   "frame": "wide",
+   "light": "day",
+   "camera": "push_in",
+   "set": "morning",
+   "actors": [
+    {
+     "id": "rafiq_day",
+     "x": 0.37,
+     "face": "neutral",
+     "pose": "sit"
+    },
+    {
+     "id": "nabila_day",
+     "x": 0.65,
+     "face": "neutral",
+     "pose": "sit"
+    }
+   ],
+   "transition": "fade",
+   "props": [
+    {
+     "type": "cup",
+     "x": 0.43,
+     "y": 0.715,
+     "size": 0.9
+    },
+    {
+     "type": "cup",
+     "x": 0.59,
+     "y": 0.715,
+     "size": 0.9
+    },
+    {
+     "type": "food_plate",
+     "x": 0.51,
+     "y": 0.74,
+     "size": 0.9
+    }
+   ]
+  },
+  {
+   "from": 90,
+   "to": 90,
+   "frame": "wide",
+   "light": "day",
+   "camera": "push_in",
+   "set": "table_top",
+   "props": [
+    {
+     "type": "cup",
+     "x": 0.28,
+     "y": 0.6,
+     "size": 2.6
+    },
+    {
+     "type": "phone_ring",
+     "x": 0.56,
+     "y": 0.66,
+     "size": 3.4
+    },
+    {
+     "type": "food_plate",
+     "x": 0.8,
+     "y": 0.72,
+     "size": 2.4
+    }
+   ]
+  },
+  {
+   "from": 91,
+   "to": 91,
+   "frame": "medium",
+   "light": "day",
+   "camera": "push_in",
+   "set": "morning",
+   "actors": [
+    {
+     "id": "rafiq_day",
+     "x": 0.37,
+     "face": "worried",
+     "pose": "sit",
+     "changes": [
+      {
+       "at": 0.8,
+       "look": 0.9,
+       "tilt": 4
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "cup",
+     "x": 0.43,
+     "y": 0.715,
+     "size": 0.9
+    },
+    {
+     "type": "cup",
+     "x": 0.59,
+     "y": 0.715,
+     "size": 0.9
+    },
+    {
+     "type": "food_plate",
+     "x": 0.51,
+     "y": 0.74,
+     "size": 0.9
+    }
+   ]
+  },
+  {
+   "from": 92,
+   "to": 92,
+   "frame": "close",
+   "light": "day",
+   "camera": "still",
+   "set": "morning",
+   "actors": [
+    {
+     "id": "rafiq_day",
+     "x": 0.37,
+     "face": "tired",
+     "pose": "sit",
+     "tilt": 5,
+     "look": 0.7,
+     "changes": [
+      {
+       "at": 1.4,
+       "face": "neutral"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 92,
+   "to": 92,
+   "frame": "wide",
+   "light": "day",
+   "camera": "pan_right",
+   "set": "table_top",
+   "props": [
+    {
+     "type": "cup",
+     "x": 0.28,
+     "y": 0.6,
+     "size": 2.6
+    },
+    {
+     "type": "phone_down",
+     "x": 0.78,
+     "y": 0.56,
+     "size": 3.0
+    }
+   ],
+   "begin": 412.5
+  },
+  {
+   "from": 93,
+   "to": 93,
+   "frame": "medium",
+   "light": "day",
+   "camera": "still",
+   "set": "morning",
+   "actors": [
+    {
+     "id": "rafiq_day",
+     "x": 0.4,
+     "face": "neutral",
+     "pose": "sit",
+     "turn": 0.5,
+     "look": 0.8,
+     "front": false,
+     "changes": [
+      {
+       "at": 0.8,
+       "face": "smile"
+      }
+     ]
+    },
+    {
+     "id": "nabila_day",
+     "x": 0.65,
+     "face": "neutral",
+     "pose": "sit",
+     "turn": -0.4
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_jamdani",
+     "x": 0.53,
+     "y": 0.7,
+     "size": 1.2
+    },
+    {
+     "type": "cup",
+     "x": 0.6,
+     "y": 0.715,
+     "size": 0.9
+    }
+   ]
+  },
+  {
+   "from": 93,
+   "to": 93,
+   "frame": "close",
+   "light": "day",
+   "camera": "still",
+   "set": "morning",
+   "actors": [
+    {
+     "id": "rafiq_day",
+     "x": 0.37,
+     "face": "neutral",
+     "pose": "sit",
+     "turn": 0.4,
+     "look": 0.8
+    }
+   ],
+   "begin": 420.66
+  },
+  {
+   "from": 94,
+   "to": 94,
+   "frame": "medium",
+   "light": "day",
+   "camera": "push_in",
+   "set": "morning",
+   "actors": [
+    {
+     "id": "nabila_day",
+     "x": 0.65,
+     "face": "neutral",
+     "pose": "sit",
+     "turn": -0.4,
+     "look": -0.7
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_jamdani",
+     "x": 0.53,
+     "y": 0.7,
+     "size": 1.2
+    },
+    {
+     "type": "cup",
+     "x": 0.6,
+     "y": 0.715,
+     "size": 0.9
+    }
+   ]
+  },
+  {
+   "from": 95,
+   "to": 95,
+   "frame": "two",
+   "light": "day",
+   "camera": "push_in",
+   "set": "morning",
+   "actors": [
+    {
+     "id": "rafiq_day",
+     "x": 0.4,
+     "face": "smile",
+     "pose": "sit",
+     "turn": 0.5,
+     "look": 0.8
+    },
+    {
+     "id": "nabila_day",
+     "x": 0.62,
+     "face": "neutral",
+     "pose": "sit",
+     "turn": -0.5,
+     "look": -0.8,
+     "changes": [
+      {
+       "at": 1.8,
+       "face": "smile"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_jamdani",
+     "x": 0.51,
+     "y": 0.7,
+     "size": 1.2
+    }
+   ]
+  },
+  {
+   "from": 96,
+   "to": 96,
+   "frame": "wide",
+   "light": "day",
+   "camera": "still",
+   "set": "table_top",
+   "props": [
+    {
+     "type": "cup",
+     "x": 0.28,
+     "y": 0.6,
+     "size": 2.6
+    },
+    {
+     "type": "phone_down",
+     "x": 0.78,
+     "y": 0.56,
+     "size": 3.0
+    }
+   ]
+  },
+  {
+   "from": 97,
+   "to": 98,
+   "frame": "close",
+   "light": "day",
+   "camera": "still",
+   "set": "morning",
+   "actors": [
+    {
+     "id": "rafiq_day",
+     "x": 0.37,
+     "face": "neutral",
+     "pose": "sit",
+     "turn": 0.4,
+     "look": 0.8,
+     "changes": [
+      {
+       "on": 97,
+       "face": "smile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 99,
+   "to": 99,
+   "frame": "medium",
+   "light": "day",
+   "camera": "still",
+   "set": "morning",
+   "actors": [
+    {
+     "id": "nabila_day",
+     "x": 0.65,
+     "face": "neutral",
+     "pose": "sit",
+     "changes": [
+      {
+       "at": 0.5,
+       "tilt": 5,
+       "look": 0.8,
+       "turn": 0.3
+      },
+      {
+       "at": 3.4,
+       "turn": -0.5,
+       "look": -0.8,
+       "tilt": 0
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "gift_jamdani",
+     "x": 0.53,
+     "y": 0.7,
+     "size": 1.2
+    },
+    {
+     "type": "cup",
+     "x": 0.6,
+     "y": 0.715,
+     "size": 0.9
+    },
+    {
+     "type": "phone_down",
+     "x": 0.73,
+     "y": 0.735,
+     "size": 0.9
+    }
+   ]
+  },
+  {
+   "from": 100,
+   "to": 100,
+   "frame": "close",
+   "light": "day",
+   "camera": "push_in",
+   "set": "morning",
+   "actors": [
+    {
+     "id": "nabila_day",
+     "x": 0.65,
+     "face": "neutral",
+     "pose": "sit",
+     "turn": -0.4,
+     "look": -0.7,
+     "changes": [
+      {
+       "at": 0.8,
+       "face": "smile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 101,
+   "to": 101,
+   "frame": "wide",
+   "light": "day",
+   "camera": "still",
+   "set": "table_top",
+   "props": [
+    {
+     "type": "cup",
+     "x": 0.17,
+     "y": 0.58,
+     "size": 2.4
+    },
+    {
+     "type": "gift_last",
+     "x": 0.52,
+     "y": 0.58,
+     "size": 5.0
+    }
+   ]
+  }
+ ]
+}

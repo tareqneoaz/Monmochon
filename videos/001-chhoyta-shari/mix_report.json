@@ -1,0 +1,191 @@
+{
+ "duration": 457.754,
+ "voice_duration": 457.754,
+ "lufs": -16.9,
+ "true_peak_db": -1.5,
+ "cues": [
+  {
+   "kind": "ambience",
+   "name": "night_flat_fan",
+   "start": 15.13,
+   "end": 63.5,
+   "under_voice_db": 30
+  },
+  {
+   "kind": "ambience",
+   "name": "cloth_shop",
+   "start": 67.54,
+   "end": 82.59,
+   "under_voice_db": 30
+  },
+  {
+   "kind": "ambience",
+   "name": "night_flat_fan",
+   "start": 119.56,
+   "end": 180.9,
+   "under_voice_db": 30
+  },
+  {
+   "kind": "ambience",
+   "name": "rain_on_tin",
+   "start": 190.55,
+   "end": 202.47,
+   "under_voice_db": 34
+  },
+  {
+   "kind": "ambience",
+   "name": "night_flat_fan",
+   "start": 284.47,
+   "end": 337.75,
+   "under_voice_db": 30
+  },
+  {
+   "kind": "ambience",
+   "name": "morning_flat",
+   "start": 395.51,
+   "end": 436.82,
+   "under_voice_db": 30
+  },
+  {
+   "kind": "effects",
+   "name": "box_on_shelf",
+   "start": 1.38,
+   "end": 1.98,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "almirah_door",
+   "start": 36.95,
+   "end": 37.44,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "box_on_shelf",
+   "start": 116.73,
+   "end": 117.32,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "boxes_dragged",
+   "start": 123.01,
+   "end": 123.36,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "box_on_shelf",
+   "start": 156.31,
+   "end": 157.59,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "diary_falls",
+   "start": 171.82,
+   "end": 172.32,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "page_turn",
+   "start": 215.23,
+   "end": 215.93,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "page_turn",
+   "start": 245.4,
+   "end": 245.92,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "page_turn",
+   "start": 253.91,
+   "end": 254.6,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "bare_steps",
+   "start": 287.21,
+   "end": 287.84,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "phone_buzz",
+   "start": 405.13,
+   "end": 405.75,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "phone_face_down",
+   "start": 416.0,
+   "end": 416.38,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "box_on_shelf",
+   "start": 436.92,
+   "end": 437.82,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "effects",
+   "name": "ribbon_pulled",
+   "start": 452.87,
+   "end": 455.87,
+   "under_voice_db": 10
+  },
+  {
+   "kind": "music",
+   "name": "blue_cotton",
+   "start": 49.25,
+   "end": 63.5,
+   "under_voice_db": 24
+  },
+  {
+   "kind": "music",
+   "name": "the_vow",
+   "start": 83.02,
+   "end": 116.73,
+   "under_voice_db": 24
+  },
+  {
+   "kind": "music",
+   "name": "eleven_dates",
+   "start": 221.19,
+   "end": 270.18,
+   "under_voice_db": 24
+  },
+  {
+   "kind": "music",
+   "name": "too_late_to_hide",
+   "start": 338.52,
+   "end": 354.77,
+   "under_voice_db": 24
+  },
+  {
+   "kind": "music",
+   "name": "the_blue_evening",
+   "start": 368.6,
+   "end": 380.54,
+   "under_voice_db": 24
+  },
+  {
+   "kind": "music",
+   "name": "no_tiredness",
+   "start": 437.85,
+   "end": 447.97,
+   "under_voice_db": 24
+  }
+ ],
+ "missing": []
+}

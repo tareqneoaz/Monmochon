@@ -1,0 +1,29 @@
+{
+ "signature": "6d1161c06adf1cf4",
+ "sections": {
+  "blue_cotton": {
+   "start": 0.0,
+   "seconds": 15.8
+  },
+  "the_vow": {
+   "start": 15.8,
+   "seconds": 35.2
+  },
+  "eleven_dates": {
+   "start": 51.0,
+   "seconds": 50.5
+  },
+  "too_late_to_hide": {
+   "start": 101.5,
+   "seconds": 17.8
+  },
+  "the_blue_evening": {
+   "start": 119.3,
+   "seconds": 13.4
+  },
+  "no_tiredness": {
+   "start": 132.7,
+   "seconds": 11.6
+  }
+ }
+}
