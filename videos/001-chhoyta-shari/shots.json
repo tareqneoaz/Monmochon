@@ -125,7 +125,7 @@
    "camera": "push_in",
    "prop": "tag",
    "hands": false,
-   "begin": 7.74
+   "begin": 8.74
   },
   {
    "from": 4,
@@ -299,7 +299,7 @@
      "holds": "gift_jamdani"
     }
    ],
-   "begin": 35.11
+   "begin": 36.61
   },
   {
    "from": 10,
@@ -358,7 +358,7 @@
    "camera": "push_in",
    "prop": "gift_teal",
    "hands": false,
-   "begin": 46.49
+   "begin": 49.09
   },
   {
    "from": 13,
@@ -376,7 +376,7 @@
    "camera": "push_in",
    "prop": "saree_white",
    "hands": false,
-   "begin": 52.69
+   "begin": 55.29
   },
   {
    "from": 14,
@@ -512,7 +512,7 @@
      "turn": 0.5
     }
    ],
-   "begin": 73.72
+   "begin": 78.22
   },
   {
    "from": 18,
@@ -550,7 +550,7 @@
      "size": 1.2
     }
    ],
-   "begin": 75.99
+   "begin": 80.49
   },
   {
    "from": 19,
@@ -619,7 +619,7 @@
      "turn": 0.6
     }
    ],
-   "begin": 86.68
+   "begin": 91.18
   },
   {
    "from": 21,
@@ -690,7 +690,7 @@
      "size": 0.9
     }
    ],
-   "begin": 98.04
+   "begin": 102.54
   },
   {
    "from": 22,
@@ -707,7 +707,7 @@
      "pose": "sit"
     }
    ],
-   "begin": 101.43
+   "begin": 105.93
   },
   {
    "from": 22,
@@ -716,7 +716,7 @@
    "light": "lamp",
    "camera": "push_in",
    "prop": "gift_plum",
-   "begin": 104.34
+   "begin": 108.84
   },
   {
    "from": 23,
@@ -785,7 +785,7 @@
      "arms": "reach"
     }
    ],
-   "begin": 114.21
+   "begin": 118.71
   },
   {
    "from": 25,
@@ -857,7 +857,7 @@
      "arms": "phone"
     }
    ],
-   "begin": 126.48
+   "begin": 132.78
   },
   {
    "from": 27,
@@ -889,7 +889,7 @@
      "size": 1.2
     }
    ],
-   "begin": 130.19
+   "begin": 136.49
   },
   {
    "from": 28,
@@ -915,7 +915,7 @@
      "arms": "phone"
     }
    ],
-   "begin": 136.87
+   "begin": 143.17
   },
   {
    "from": 28,
@@ -939,7 +939,7 @@
      "size": 3.0
     }
    ],
-   "begin": 139.21
+   "begin": 145.51
   },
   {
    "from": 29,
@@ -1027,7 +1027,7 @@
      ]
     }
    ],
-   "begin": 148.83
+   "begin": 155.13
   },
   {
    "from": 31,
@@ -1168,7 +1168,7 @@
      "over": 0.6
     }
    ],
-   "begin": 168.55
+   "begin": 175.65
   },
   {
    "from": 34,
@@ -1252,7 +1252,7 @@
      ]
     }
    ],
-   "begin": 186.86
+   "begin": 195.16
   },
   {
    "from": 37,
@@ -1352,7 +1352,7 @@
    "fx": [
     "rain"
    ],
-   "begin": 196.93
+   "begin": 205.53
   },
   {
    "from": 38,
@@ -1373,7 +1373,7 @@
    "fx": [
     "rain"
    ],
-   "begin": 199.79
+   "begin": 208.39
   },
   {
    "from": 39,
@@ -1461,7 +1461,7 @@
    "light": "lamp",
    "camera": "push_in",
    "prop": "diary",
-   "begin": 211.36
+   "begin": 220.96
   },
   {
    "from": 41,
@@ -1812,7 +1812,7 @@
      ]
     }
    ],
-   "begin": 262.44
+   "begin": 274.94
   },
   {
    "from": 57,
@@ -1950,7 +1950,7 @@
      "size": 1.5
     }
    ],
-   "begin": 274.14
+   "begin": 287.14
   },
   {
    "from": 59,
@@ -1959,7 +1959,7 @@
    "light": "lamp",
    "camera": "push_in",
    "prop": "diary",
-   "begin": 277.74
+   "begin": 290.74
   },
   {
    "from": 60,
@@ -2195,7 +2195,7 @@
      "size": 1.5
     }
    ],
-   "begin": 294.51
+   "begin": 309.41
   },
   {
    "from": 63,
@@ -2207,7 +2207,7 @@
    "fx": [
     "shake"
    ],
-   "begin": 297.87
+   "begin": 312.77
   },
   {
    "from": 64,
@@ -2619,7 +2619,7 @@
      ]
     }
    ],
-   "begin": 352.3
+   "begin": 367.6
   },
   {
    "from": 78,
@@ -2718,7 +2718,7 @@
    "camera": "push_in",
    "prop": "saree_blue",
    "skin": "#d29c76",
-   "begin": 365.52
+   "begin": 382.42
   },
   {
    "from": 82,
@@ -2792,7 +2792,7 @@
    "fx": [
     "rain"
    ],
-   "begin": 374.26
+   "begin": 391.56
   },
   {
    "from": 84,
@@ -3075,7 +3075,7 @@
      "size": 3.0
     }
    ],
-   "begin": 412.5
+   "begin": 433.6
   },
   {
    "from": 93,
@@ -3140,7 +3140,7 @@
      "look": 0.8
     }
    ],
-   "begin": 420.66
+   "begin": 442.76
   },
   {
    "from": 94,

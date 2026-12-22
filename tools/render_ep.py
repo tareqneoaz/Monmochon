@@ -2,7 +2,7 @@
   python tools/render_ep.py <video folder> --check | --preview | --draft | (nothing for the final video)
 Adds: props and sets listed below, people sitting on the floor (cast "drop"), and shots that begin
 in the middle of a sentence ("begin": seconds)."""
-import glob, math, os, sys
+import glob, json, math, os, sys
 from pathlib import Path
 ENGINE = os.environ.get("MONMOCHON_ENGINE") or (glob.glob(
     "/root/.claude/plugins/synced/*/monmochon-engine/skills/monmochon-engine/scripts") or [""])[0]
@@ -14,7 +14,8 @@ from common import sha
 
 ART = Path(__file__).resolve().parent.parent / "videos/001-chhoyta-shari/art"
 SKY, SKY_D, CLOTH = "#86bcd6", "#5f97b4", "#ece8dd"
-RIBBON = (452.8, 455.8)                       # when the last ribbon is pulled (seconds in the video)
+_last = json.loads((ART.parent / "timings.json").read_text(encoding="utf-8"))["sentences"][-1]["end"]
+RIBBON = (_last + .35, _last + 2.9)           # the last ribbon is pulled together with its sound
 WOMAN_SKIN = "#d29c76"
 BOXES = {"gift_plum": "#6d4560", "gift_gold": "#c39a4a", "gift_green": "#4f7a68", "gift_teal": "#3f7082",
          "gift_grey": "#8b8fa3", "gift_cream": "#d9c8a4", "gift_jamdani": "#efe3c8"}
@@ -337,7 +338,7 @@ def timeline(data, timings):
 
 render.check, render.timeline = check, timeline
 _version = render.code_version
-render.code_version = lambda: sha(_version(), Path(__file__).read_text(encoding="utf-8"),
+render.code_version = lambda: sha(_version(), str(RIBBON), Path(__file__).read_text(encoding="utf-8"),
                                   *[f"{f.name}{f.stat().st_size}" for f in sorted(ART.glob("*.png"))])
 
 if __name__ == "__main__":
