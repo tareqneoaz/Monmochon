@@ -2,7 +2,7 @@
 
 Stage 11, prepared 2026-12-21. Nothing has been uploaded or scheduled. The owner uploads.
 
-- **Video:** `video.mp4`, 13:38, 1920×1080, 24 fps, −15.0 LUFS, peak −1.3 dBFS (447 MB).
+- **Video:** `video.mp4`, 13:38, 1920×1080, 24 fps, −15.0 LUFS (483 MB). Upload copy `video_master_upload.mp4`: 376 MiB, −15.4 LUFS, peak −1.6 dBFS.
   - The full-quality master is only in the session container.
   - The owner has `video_review.mp4` (same picture size and audio, compressed to 161 MB).
 - **Subtitles:** `captions.srt`, Bengali, 280 cues, timed to the paced narration.
