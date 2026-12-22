@@ -12,3 +12,4 @@
 001-chhoyta-shari/effects/phone_face_down.mp3 | ElevenLabs, generated on a paid plan | 2026-12-22 | mobile phone laid face down on a wooden table and slid a little away, single soft tap, close
 001-chhoyta-shari/effects/ribbon_pulled.mp3 | ElevenLabs, generated on a paid plan | 2026-12-22 | satin ribbon bow on a gift box pulled open slowly in one long smooth slide, then the ribbon falling loose, very close, silent room
 001-chhoyta-shari/music/score.mp3 | ElevenLabs, generated on a paid plan | 2026-12-22 | gifts nobody opened: stiff boxes on a wooden shelf, a ticking fan, one ribbon that is finally pulled
+001-chhoyta-shari/music/score.mp3 | ElevenLabs, generated on a paid plan | 2026-12-22 | gifts nobody opened: stiff boxes on a wooden shelf, a ticking fan, one ribbon that is finally pulled

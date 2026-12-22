@@ -46,8 +46,8 @@ st.fx("box (1st gift)", box, Z(1) + .28, 0, .10, "wood", .45, WOOD, .15)
 st.fx("wardrobe door", E["almirah_door"], Z(9) + .12, -5, -.45, "bedroom", .5, None, .25)
 st.fx("heartbeat", thump, Z(14) + .24, 0, 0, "wood", .12, None, .1, align=False)
 st.fx("box (memory)", box, Z(24) + .22, -4, .25, "memory", .8, FAR, .15)
-st.fx("boxes dragged", E["boxes_dragged"], Z(26) + .10, -4, -.25, "bedroom", .4, None, .2, width=.6)
-st.fx("box (heavy)", box, Z(31) + .32, -2, 0, "hall", .7, [(50, 4), (200, 3), (1200, -6), (4000, -18)], .15, speed=.8)
+st.fx("boxes dragged", E["boxes_dragged"], Z(26) + .10, -2, -.25, "bedroom", .4, None, .2, width=.6)
+st.fx("box (heavy)", box, Z(31) + .32, 0, 0, "hall", .7, [(50, 4), (200, 3), (1200, -6), (4000, -18)], .15, speed=.8)
 st.fx("diary falls", E["diary_falls"], Z(33) + .30, -1, .18, "bedroom", .5, None, .3)
 st.fx("page", E["page_turn"], Z(40) + .30, -5, .05, "wood", .25, None, .12)
 st.fx("page", E["page_turn"], Z(49) + .20, -5, .12, "wood", .25, None, .12, speed=1.08)
@@ -59,28 +59,16 @@ st.fx("phone face down", E["phone_face_down"], Z(92) + .30, -3, .40, "dining", .
 st.fx("box (on her table)", box, Z(98) + .35, -1, -.10, "dining", .4, WOOD, .15)
 st.fx("ribbon", E["ribbon_pulled"], Z(101) + .35, -4, .08, "wood", .2, [(150, -12), (500, 0), (3000, 3), (12000, 2)], .4)
 
-# --- music: one theme that is almost always near, and is taken away only where the story needs silence
-drone = loop(M("too_late_to_hide"), 60 * SR, 3)                                    # the low harmonium, as a floor for tense scenes
-LOW = [(60, -6), (110, 2), (700, 0), (2500, -8), (8000, -20)]
-L = -8                                                                             # music level against speech, in the pauses
-st.music(M("blue_cotton", 3), Z(1) + 1.5, Z(4) + .5, L, (.4, 2.0))                 # the theme enters with the untouched boxes
-st.music(eq(drone, LOW), A(5) - .3, Z(12) + .4, L - 3, (2.0, 2.5), swell=4)        # coming home late
-st.music(M("the_blue_evening"), A(13), Z(14) + .2, L, (1.0, .6))                   # the blue saree
-st.music(M("eleven_dates", 26), A(16) - .4, Z(19) + .6, L - 1, (1.5, 2.0), "memory", .3)  # his mother
-st.music(M("the_vow"), A(20) - .3, Z(24) + .3, L, (1.0, 2.0), swell=3)             # the promise
-st.music(eq(drone, LOW), A(26) + 1.0, Z(31) + .3, L - 2, (2.5, .6), swell=5)       # counting the boxes
-st.music(M("blue_cotton", 3), A(32), Z(33) + .1, L, (1.0, 1.0))                    # the old saree in his hands
-st.music(M("the_vow", 14), A(34), Z(35) + .4, L - 1, (1.5, 1.5))
-st.music(M("eleven_dates"), A(36), Z(38) + 1.4, L, (1.0, 2.5))                     # the evening in the rain
-st.music(eq(drone, LOW), A(39) + .3, Z(41) + .2, L - 2, (2.0, .1), swell=5)        # what has she written? it stops: no complaint
-st.music(M("eleven_dates"), Z(43) + .3, Z(56) + .6, L, (.8, 3.0))                  # the eleven days
-st.music(M("the_blue_evening"), A(57), Z(58) + .4, L, (1.0, 1.0))
-st.music(M("the_vow", 8), A(59), Z(60) + .4, L, (1.0, 2.0), swell=3)               # his eyes blur
-st.music(eq(drone, LOW), A(62), Z(71) + .3, L - 4, (3.0, 2.0))                     # she is awake
-st.music(M("too_late_to_hide"), A(74) - .3, A(78) - .18, L - 2, (1.5, .05), swell=6)     # and then nothing: the reveal is bare
-st.music(M("the_blue_evening"), A(82) - .2, Z(84) + 1.0, L, (.6, 2.0))             # he looked at her
-st.music(M("the_vow", 20), A(86) - .2, Z(88) + 1.0, L - 1, (1.2, 2.5))             # no unreal promises
-st.music(M("eleven_dates", 20), A(93), Z(98) + .3, L - 1, (2.0, 1.5))              # Fridays are ours
-st.music(M("no_tiredness"), A(99), Z(100) + .8, L, (.6, 1.5))
-st.music(M("eleven_dates", 13), Z(101) + 3.7, T[101]["end"] + 10.2, -6, (.15, 3.0), wet=.3)              # the last picture
+# --- music: one theme (guitar, piano, strings) that follows the story and is taken away where silence says more
+L = -8                                                                             # music against speech, in the pauses
+st.music(M("untouched"), Z(1) + 1.4, A(9) - .4, L, (.2, 2.0))                      # boxes nobody opened, coming home late
+st.music(M("untouched"), A(13) - .2, Z(14) + .15, L, (.4, .5))                     # the same theme finds the blue saree
+st.music(M("mother"), A(16) - .3, Z(24) + .2, L, (.6, 1.5))                        # his mother, the vow, fourteen-hour days
+st.music(M("counting"), A(27) - .15, Z(33) + .1, L - 1, (.8, .5))              # what the gifts really were
+st.music(M("rain_evening"), A(34) - .2, Z(38) + 1.3, L, (.4, 2.0))                 # one umbrella, two cups of tea
+st.music(M("eleven_dates"), Z(43) + .3, Z(60) + .6, L, (.4, 3.0))                  # the days she kept
+st.music(M("she_speaks"), A(70) - .3, A(78) - .18, L - 2, (.8, .05), swell=2)      # and then nothing: the reveal is bare
+st.music(M("blue_evening"), A(82) - .2, Z(88) + 1.2, L, (.3, 2.5))                 # he looked at her, not at the phone
+st.music(M("ribbon"), A(93) - .2, Z(100) + .9, L, (.8, 1.2))                       # Fridays are ours
+st.music(M("ribbon", 27.5), Z(101) + 3.2, T[101]["end"] + 10.2, -5, (.3, 3.0), wet=.25)  # after the ribbon, the theme comes home
 st.finish(here)

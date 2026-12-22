@@ -37,10 +37,20 @@ def loud_part(x):
     return 10 * np.log10(np.max(c[n:] - c[:-n]) / n + 1e-14)
 
 
+def fast_size(n):
+    """Smallest FFT length of the form 2^a 3^b 5^c that holds n (much quicker than the next power of two)."""
+    best = 1 << int(np.ceil(np.log2(n)))
+    for b in range(8):
+        for c in range(6):
+            k = 3 ** b * 5 ** c
+            best = min(best, k << max(0, int(np.ceil(np.log2(n / k)))))
+    return best
+
+
 def eq(x, points):
     """points: [(Hz, dB), ...] joined smoothly on a log scale."""
     n = x.shape[-1]
-    size = 1 << int(np.ceil(np.log2(n + SR // 4)))
+    size = fast_size(n + SR // 4)
     f = np.fft.rfftfreq(size, 1 / SR)
     g = np.interp(np.log10(np.maximum(f, 1)), [np.log10(p[0]) for p in points], [p[1] for p in points])
     return np.fft.irfft(np.fft.rfft(x, size) * amp(g).astype(np.float32), size)[..., :n].astype(np.float32)
@@ -88,7 +98,7 @@ ROOMS = {"bedroom": room(.38, .006, 200, 3500, 1), "wood": room(.16, .002, 120, 
 def reverb(x, name, wet):
     ir = ROOMS[name]
     n = x.shape[1] + ir.shape[1]
-    size = 1 << int(np.ceil(np.log2(n)))
+    size = fast_size(n)
     w = np.fft.irfft(np.fft.rfft(x, size) * np.fft.rfft(ir, size), size)[:, :n]
     return np.pad(x, ((0, 0), (0, n - x.shape[1]))) * (1 - wet * .3) + w * wet
 
@@ -118,6 +128,15 @@ def steady(x, amount=.75):
     e = np.repeat(np.sqrt([np.mean(m[i:i + 960] ** 2) for i in range(0, len(m), 960)]), 960)[:len(m)]
     e = np.convolve(e, np.hanning(4800) / np.hanning(4800).sum(), "same") + 1e-6
     return (x * np.minimum(1, (np.median(e) * 1.15 / e) ** amount)).astype(np.float32)
+
+
+def even(x, amount=.55):
+    """Slow level riding for music: quiet bars come up, loud bars come down; single notes keep their life."""
+    h, q = on_phone(x), SR // 10
+    lv = np.array([rms_db(h[:, i:i + 15 * q]) for i in range(0, x.shape[1], q)])
+    lv = np.clip(lv, np.median(lv) - 9, np.median(lv) + 12)
+    g = np.convolve(np.pad(amount * (np.median(lv) - lv), 7, "edge"), np.hanning(17)[1:-1] / np.hanning(17).sum(), "valid")
+    return (x * amp(np.interp(np.arange(x.shape[1]), np.arange(len(g)) * q + 7 * q, g))).astype(np.float32)
 
 
 def loop(x, n, cross=2.5):
@@ -184,12 +203,14 @@ class Stage:
         hop = SR // 100
         e = np.sqrt(np.mean(voice[:self.n // hop * hop].reshape(-1, hop) ** 2, 1))
         on = (20 * np.log10(e + 1e-9) > self.ref - 22).astype(float)
-        on = np.array([on[max(0, i - 12):i + 16].max() for i in range(len(on))])      # looks 0.15 s ahead, holds 0.12 s
-        g = np.zeros_like(on)
-        for i in range(1, len(on)):
-            k = .16 if on[i] > g[i - 1] else .022                                    # dips quickly, returns slowly
-            g[i] = g[i - 1] + (on[i] - g[i - 1]) * k
-        self.talk = np.interp(np.arange(self.n), np.arange(len(g)) * hop, g).astype(np.float32)
+        def dips(hold):                       # looks 0.15 s ahead; dips quickly, returns slowly
+            o = np.array([on[max(0, i - hold):i + 16].max() for i in range(len(on))])
+            g = np.zeros_like(o)
+            for i in range(1, len(o)):
+                g[i] = g[i - 1] + (o[i] - g[i - 1]) * (.16 if o[i] > g[i - 1] else .022)
+            return np.interp(np.arange(self.n), np.arange(len(g)) * hop, g).astype(np.float32)
+        self.talk = dips(12)                  # for effects, which live in the pauses
+        self.talk_long = dips(32)             # for bed and music: stay down through a comma, open between sentences
 
     def add(self, bus, x, at):
         i = int(at * SR)
@@ -217,7 +238,7 @@ class Stage:
     def music(self, x, a, b, level, fade=(1.5, 2.5), space="hall", wet=.16, swell=0.0):
         n = min(int((b - a) * SR), x.shape[1])
         y = x[:, :n].copy()
-        whole = rms_db(y); y = eq(y, [(50, -30), (110, -8), (200, 0), (16000, 0)])
+        whole = rms_db(y); y = even(y); y = eq(y, [(50, -30), (110, -8), (200, 0), (16000, 0)])
         phone = rms_db(on_phone(y))
         if phone < whole - 6 or note_starts(y) < 1.5:
             print(f"WARNING music at {a:.0f}s: {phone - whole:.0f} dB on a phone speaker, {note_starts(y):.1f} note starts per 10 s. Bass hum, not a melody: make it again.")
@@ -225,19 +246,34 @@ class Stage:
         y = fades(place(y, 0, 1.6), *fade)
         self.add("music", reverb(y, space, wet) if fade[1] > .2 else y, a)
 
-    def background(self, under=dict(bed=(-5, -10), music=(-3, -7), fx=(-1, -7))):
+    def background(self, under=dict(bed=(-5, -10), music=(-4, -10), fx=(-1, -7))):
         """(outside, inside the speech band) gain while someone speaks. In the pauses everything opens up."""
         total = np.zeros((2, self.n), np.float32)
+        talk = self.talk_long
         with ThreadPoolExecutor(3) as pool:
             parts = dict(zip(self.bus, pool.map(speech_split, self.bus.values())))
         smooth = np.hanning(41); smooth /= smooth.sum()
         space = np.interp(np.arange(self.n), np.arange(len(self.hit)) * 480, np.convolve(self.hit, smooth, "same")).astype(np.float32)
+        # voice guard: wherever words have less than 21 dB of room in their own band, bed and music step back further
+        self.v_band = speech_split(self.v[None])[1][0]
+        q, inner = SR // 20, sum(parts[k][1] * amp(under[k][1] * talk) * (amp(-15 * space) if k == "music" else 1) for k in ("bed", "music"))
+        frames = self.n // q
+        level = lambda x: np.mean(x[:frames * q].reshape(frames, q) ** 2, 1, dtype=np.float64)
+        wide = lambda e, w: 10 * np.log10(np.convolve(e, np.ones(w) / w, "same") + 1e-14)
+        room_db = wide(level(self.v_band), 7) - wide(level(inner.mean(0)), 5)
+        need = np.clip(21 - room_db, 0, 16) * (talk[::q][:frames] > .3) * (wide(level(self.v_band), 7) > self.ref - 16)
+        need = np.array([need[max(0, i - 4):i + 5].max() for i in range(frames)])
+        need = np.convolve(need, np.hanning(11)[1:-1] / np.hanning(11).sum(), "same")
+        guard = amp(-np.interp(np.arange(self.n), (np.arange(frames) + .5) * q, need)).astype(np.float32)
         self.music_heard = None
         for k, (out, mid) in parts.items():
+            talk = self.talk if k == "fx" else self.talk_long
+            if k != "fx":
+                mid = mid * guard
             if k == "music":
-                out, mid = out * amp(-7 * space), mid * amp(-7 * space)
-                self.music_heard = out * amp(under[k][0] * self.talk) + mid * amp(under[k][1] * self.talk)
-            total += out * amp(under[k][0] * self.talk) + mid * amp(under[k][1] * self.talk)
+                out, mid = out * amp(-15 * space), mid * amp(-15 * space)
+                self.music_heard = out * amp(under[k][0] * talk) + mid * amp(under[k][1] * talk)
+            total += out * amp(under[k][0] * talk) + mid * amp(under[k][1] * talk)
         return total
 
     def finish(self, folder, target=-15.0):
@@ -263,8 +299,7 @@ class Stage:
 
     def report(self, bg):
         band = lambda x: speech_split(np.pad(x, 2000)[None])[1][0][2000:-2000]
-        with ThreadPoolExecutor(2) as pool:
-            v, b = pool.map(band, (self.v, bg.mean(0)))
+        v, b = self.v_band, band(bg.mean(0))
         rows = []
         for i, s in self.T.items():
             a, z = int(s["start"] * SR), int(s["end"] * SR)
@@ -291,6 +326,6 @@ class Stage:
         for name, at, sec in self.log:
             i = int(at * SR); x = fx[:, i:i + int(min(sec, 1.5) * SR)]
             rest = self.bus["bed"][:, i:i + x.shape[1]] + m[:, i:i + x.shape[1]]
-            j = int(np.argmax(np.convolve(np.mean(x ** 2, 0), np.ones(3840), "same"))); talk = self.talk[min(i + j, self.n - 1)]
-            print(f"  {int(at//60)}:{at%60:04.1f} {name:18} {loud_part(x) - self.ref:+4.0f} dB vs speech, {loud_part(x) - loud_part(rest + 1e-9):+4.0f} dB over bed+music"
+            j = int(np.argmax(np.convolve(np.mean(x ** 2, 0), np.ones(3840), "same"))); near = rest[:, max(0, j - 7200):j + 7200]; talk = self.talk[min(i + j, self.n - 1)]
+            print(f"  {int(at//60)}:{at%60:04.1f} {name:18} {loud_part(x) - self.ref:+4.0f} dB vs speech, {loud_part(x) - loud_part(near + 1e-9):+4.0f} dB over bed+music"
                   + ("   <- lands on speech" if talk > .75 else ""))
