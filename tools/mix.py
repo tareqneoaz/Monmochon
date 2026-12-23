@@ -13,6 +13,7 @@ TARGET, CEILING = -14.0, -1.6            # the ceiling leaves room for the MP3, 
 TONES = {"wood": [(60, 0), (180, 4), (900, 0), (6000, 0), (12000, -8)], "far": [(120, -8), (350, 0), (1600, -4), (3500, -20)],
          "buzz": [(60, -6), (170, 0), (700, 5), (2500, 8), (9000, 0)],
          "window": [(90, -12), (250, 0), (1200, -4), (3500, -22)], "": None}
+SET = {"version": 1, "music_raise": 0.0, "music_floor": None, "music_pause": [13, 9], "last_word_floor": 13.5, "voice_floor": 16.0}   # design/settings.json overrides
 db = lambda p: 10 * np.log10(p + 1e-15)
 
 
@@ -134,11 +135,11 @@ def tile(x, n, cross=4.0):
 
 def pause_level(track, gap):
     if gap < 1.2: return None
-    return (13 if gap <= 3 else 9) if track == "music" else (22 if gap <= 3 else 19)
+    return SET["music_pause"][gap > 3] if track == "music" else (22 if gap <= 3 else 19)
 
 
 def bed(cue, x, S, mv, med, keys, busy, n, log):
-    a, b, lv = float(cue["start"]), float(cue["end"]), float(cue["level"]); k = int((b - a) * SR)
+    a, b, lv = float(cue["start"]), float(cue["end"]), float(cue["level"]) - (SET["music_raise"] if cue["track"] == "music" else 0); k = int((b - a) * SR)
     music = cue["track"] == "music"; y = np.zeros((2, k), np.float32); s0 = int(float(cue["src_start"]) * SR)
     if music:
         y = even(x[:, s0:s0 + k])
@@ -151,13 +152,14 @@ def bed(cue, x, S, mv, med, keys, busy, n, log):
     for s in inside:
         p, q = max(a, s["start"]), min(b, s["end"]); want = lv + (3 if not music and s["i"] in keys else 0)
         if music:                               # follow the voice, but never by more than 3.5 dB, so the music keeps its own line
-            g = np.clip(mv(s["start"], s["end"]) - want - m(p - a, q - a), med - want - base - 3.5, med - want - base + 3.5); g = min(g, mv(s["start"], s["end"]) - want + .7 - m(p - a, q - a))
+            g = np.clip(mv(s["start"], s["end"]) - want - m(p - a, q - a), med - want - base - 3.5, med - want - base + 3.5); g = min(g, mv(s["start"], s["end"]) - (SET["music_floor"] or want - .7) - m(p - a, q - a))
         else: g = min(med - want - base, mv(s["start"], s["end"]) - 26 - m(p - a, q - a))
         pts += [(s["start"] - .02, float(g))]; w = s["words"][-1]; g2 = g
         if music and a < w["start"] < b - .1:   # the verb comes last and is often soft: the music steps back for it
-            g2 = min(g, mv(w["start"], w["end"]) - 13.5 - m(w["start"] - a, min(b, w["end"]) - a))
+            g2 = min(g, mv(w["start"], w["end"]) - SET["last_word_floor"] - m(w["start"] - a, min(b, w["end"]) - a))
             if g2 < g and w["start"] - .35 > s["start"]: pts += [(w["start"] - .35, float(g)), (w["start"] - .03, float(g2))]
-        pts += [(s["end"] + .5, float(g2))]
+        nxt = min([t["start"] for t in S if t["start"] >= s["end"]], default=1e9)          # in a short pause, settle on the next sentence's level before it starts
+        pts += [(max(s["end"] + .01, min(s["end"] + .5, nxt - .3)), float(g2))]
     g0 = lambda t: float(np.interp(t, [p[0] for p in pts], [p[1] for p in pts]))
     for s, t in zip(S, S[1:]):                  # pauses open up; never before 0.5 s after the voice, back down 0.35 s before it
         gap = t["start"] - s["end"]; up = pause_level(cue["track"], gap)
@@ -187,6 +189,7 @@ def main(prod):
     prod = Path(prod).resolve(); root = Path(__file__).resolve().parents[1]
     tm = json.loads((prod / "design/time_map.json").read_text()); words = json.loads((prod / "analysis/words.json").read_text())
     keys = {i for k in json.loads((prod / "design/key_lines.json").read_text()) for i in k["sentences"]}; cues = list(csv.DictReader(open(prod / "design/cue_sheet.csv", encoding="utf-8")))
+    f = prod / "design/settings.json"; SET.update(json.loads(f.read_text()) if f.exists() else {}); tag = f"_v{SET['version']}" if SET["version"] > 1 else ""
     v, log = voice(root, prod, tm, words); n = len(v); write(prod / "work/voice_clean.wav", v); S = final_words(tm, words)
     mv = Meter(v); med = float(np.median([mv(s["start"], s["end"]) for s in S])); peak = 20 * np.log10(np.percentile([np.abs(v[int(s["start"] * SR):int(s["end"] * SR)]).max() for s in S], 50))
     bus = {k: np.zeros((2, n), np.float32) for k in ("music", "ambience", "foley", "cinematic")}; busy = [float(c["start"]) for c in cues if c["track"] in ("foley", "cinematic")]; src = {}
@@ -198,15 +201,15 @@ def main(prod):
     pre = measure(prod / "work/premix.wav"); gain = TARGET - pre["lufs"]
     for _ in range(3):                          # one fixed gain, then a limiter; the gain is corrected for what the limiter takes away
         chain = f"volume={gain:.3f}dB,aresample=192000,alimiter=limit={amp(CEILING):.4f}:attack=5:release=80:level=disabled,aresample=48000"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(prod / "work/premix.wav"), "-af", chain, "-c:a", "pcm_s24le", "-ar", "48000", str(prod / "MONMOCHON_FINAL_AUDIO.wav")], check=True)
-        got = measure(prod / "MONMOCHON_FINAL_AUDIO.wav")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(prod / "work/premix.wav"), "-af", chain, "-c:a", "pcm_s24le", "-ar", "48000", str(prod / f"MONMOCHON_FINAL_AUDIO{tag}.wav")], check=True)
+        got = measure(prod / f"MONMOCHON_FINAL_AUDIO{tag}.wav")
         if abs(got["lufs"] - TARGET) < .15: break
         gain += TARGET - got["lufs"]
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(prod / "MONMOCHON_FINAL_AUDIO.wav"), "-c:a", "libmp3lame", "-b:a", "320k", str(prod / "MONMOCHON_FINAL_AUDIO.mp3")], check=True)
-    st = prod / "MONMOCHON_AUDIO_STEMS"; st.mkdir(exist_ok=True); g = amp(gain)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(prod / f"MONMOCHON_FINAL_AUDIO{tag}.wav"), "-c:a", "libmp3lame", "-b:a", "320k", str(prod / f"MONMOCHON_FINAL_AUDIO{tag}.mp3")], check=True)
+    st = prod / f"MONMOCHON_AUDIO_STEMS{tag}"; st.mkdir(exist_ok=True); g = amp(gain)
     for k, x in dict(narration=np.stack([v, v]), music=bus["music"], ambience=bus["ambience"], foley=bus["foley"], cinematic_sfx=bus["cinematic"]).items(): write(st / f"{k}.wav", x * g)
     write(prod / "work/prelimit.wav", mix * g)
-    log.update(gain_db=round(gain, 2), premix=pre, wav=got, mp3=measure(prod / "MONMOCHON_FINAL_AUDIO.mp3"), limiter_max_db=round(max(0., pre["true_peak"] + gain - CEILING), 1))
+    log.update(gain_db=round(gain, 2), premix=pre, wav=got, mp3=measure(prod / f"MONMOCHON_FINAL_AUDIO{tag}.mp3"), limiter_max_db=round(max(0., pre["true_peak"] + gain - CEILING), 1))
     (prod / "qc/mix.json").write_text(json.dumps(log, indent=1)); (prod / "work/words_final.json").write_text(json.dumps(S, ensure_ascii=False, indent=1)); print(json.dumps(log))
 
 

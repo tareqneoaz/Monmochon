@@ -1,6 +1,6 @@
 {
  "episode": "001-chhoyta-shari",
- "version": "v1",
+ "version": "v2",
  "mode": "free remix, engine v3.1",
  "date": "2026-12-23",
  "stages_done": [
@@ -18,8 +18,8 @@
  ],
  "credits": 0,
  "master": {
-  "wav": "d6486e80172e42fab86eb1b96aa837f5",
-  "mp3": "3b254a3e05cfdf1250a3be7ccede4a8f"
+  "wav": "89b1960343791a2f552be031357f8cdf",
+  "mp3": "f0ed8fa8eccd630884e76f48f40a7fbd"
  },
  "rebuild": [
   "cp -r videos/001-chhoyta-shari/sounds/* productions/001-chhoyta-shari/assets/",
@@ -27,5 +27,12 @@
   "python3 tools/mix.py productions/001-chhoyta-shari",
   "python3 productions/001-chhoyta-shari/design/deliver.py",
   "python3 tools/qc_audio.py productions/001-chhoyta-shari"
- ]
+ ],
+ "previous": {
+  "v1": {
+   "wav": "d6486e80172e42fab86eb1b96aa837f5",
+   "mp3": "3b254a3e05cfdf1250a3be7ccede4a8f"
+  }
+ },
+ "change": "owner: raise the music"
 }

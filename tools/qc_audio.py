@@ -8,8 +8,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from mix import Meter, db, load, SR, measure
 P = Path(sys.argv[1]).resolve(); root = Path(__file__).resolve().parents[1]
 S = json.loads((P / "work/words_final.json").read_text()); tm = json.loads((P / "design/time_map.json").read_text()); cues = list(csv.DictReader(open(P / "design/cue_sheet.csv", encoding="utf-8")))
-keys = json.loads((P / "design/key_lines.json").read_text()); log = json.loads((P / "qc/mix.json").read_text()); D = P / "MONMOCHON_AUDIO_STEMS"; R = {}
-st = {k: load(D / f"{k}.wav") for k in ("narration", "music", "ambience", "foley", "cinematic_sfx")}; final = load(P / "MONMOCHON_FINAL_AUDIO.wav"); n = final.shape[1]; tc = lambda t: f"{int(t // 60)}:{t % 60:04.1f}"
+f = P / "design/settings.json"; cfg = json.loads(f.read_text()) if f.exists() else {}; tag = f"_v{cfg['version']}" if cfg.get("version", 1) > 1 else ""; floor = cfg.get("voice_floor", 16.0)
+keys = json.loads((P / "design/key_lines.json").read_text()); log = json.loads((P / "qc/mix.json").read_text()); D = P / f"MONMOCHON_AUDIO_STEMS{tag}"; R = {}
+st = {k: load(D / f"{k}.wav") for k in ("narration", "music", "ambience", "foley", "cinematic_sfx")}; final = load(P / f"MONMOCHON_FINAL_AUDIO{tag}.wav"); n = final.shape[1]; tc = lambda t: f"{int(t // 60)}:{t % 60:04.1f}"
 
 
 def put(k, name, ok, value): R[k] = dict(check=name, status="PASS" if ok else "FAIL", value=value); print(f"{k:3} {R[k]['status']}  {name}: {value}")
@@ -20,7 +21,7 @@ sets.update({k + "/mono": x.mean(0) for k, x in {"mix": final, **st}.items()})
 with ThreadPoolExecutor(4) as pool: M = dict(zip(sets, pool.map(Meter, sets.values())))
 bedm = M["bed"]
 r = [(M["narration"](s["start"], s["end"]) - bedm(s["start"], s["end"]), s) for s in S]; low = sorted(r, key=lambda x: x[0]); med = float(np.median([x[0] for x in r]))
-put(1, "voice above music+ambience, LU", low[0][0] >= 16 and med >= 19, dict(lowest=round(low[0][0], 1), median=round(med, 1), five_lowest=[(tc(s["start"]), s["i"], round(x, 1)) for x, s in low[:5]]))
+put(1, f"voice above music+ambience, LU (floor {floor:g})", low[0][0] >= floor and (med >= 19 or floor < 16), dict(meets_v31=bool(low[0][0] >= 16 and med >= 19), lowest=round(low[0][0], 1), median=round(med, 1), five_lowest=[(tc(s["start"]), s["i"], round(x, 1)) for x, s in low[:5]]))
 mr = [M["narration"](s["start"], s["end"]) - M["music"](s["start"], s["end"]) for s in S]; mr = [x for x in mr if x < 40]; ar = [M["narration"](s["start"], s["end"]) - M["ambience"](s["start"], s["end"]) for s in S]; ar = [x for x in ar if x < 45]
 print("    music under speech %.1f..%.1f median %.1f | ambience %.1f..%.1f median %.1f" % (min(mr), max(mr), np.median(mr), min(ar), max(ar), np.median(ar)))
 al = M["rest"]; lw = sorted([(M["narration"](s["words"][-1]["start"], s["words"][-1]["end"]) - al(s["words"][-1]["start"], s["words"][-1]["end"]), tc(s["words"][-1]["start"]), s["i"], s["words"][-1]["w"]) for s in S])

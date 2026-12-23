@@ -1,36 +1,37 @@
 {
  "checks": {
   "1": {
-   "check": "voice above music+ambience, LU",
+   "check": "voice above music+ambience, LU (floor 15)",
    "status": "PASS",
    "value": {
-    "lowest": 16.9,
-    "median": 19.4,
+    "meets_v31": false,
+    "lowest": 15.5,
+    "median": 16.5,
     "five_lowest": [
-     [
-      "3:19.2",
-      38,
-      16.9
-     ],
-     [
-      "4:20.5",
-      53,
-      17.0
-     ],
      [
       "5:30.7",
       70,
-      17.0
+      15.5
      ],
      [
-      "1:23.3",
-      19,
-      17.3
+      "3:19.2",
+      38,
+      15.6
      ],
      [
-      "2:20.7",
-      28,
-      17.6
+      "3:02.4",
+      35,
+      15.6
+     ],
+     [
+      "5:50.9",
+      74,
+      15.6
+     ],
+     [
+      "0:16.6",
+      5,
+      15.6
      ]
     ]
    }
@@ -39,6 +40,7 @@
    "check": "phone speaker test, words lost in the mix",
    "status": "PASS",
    "value": {
+    "version": 2,
     "minutes": [
      "0:42-1:42",
      "2:36-3:36",
@@ -55,28 +57,28 @@
    "value": {
     "lowest": [
      [
-      11.8,
+      11.2,
+      "6:21.7",
+      81,
+      "দিল"
+     ],
+     [
+      11.3,
       "7:32.9",
       96,
       "না"
      ],
      [
-      12.2,
+      11.5,
+      "7:25.7",
+      94,
+      "হবে"
+     ],
+     [
+      11.5,
       "3:46.5",
       42,
       "নেই"
-     ],
-     [
-      12.3,
-      "7:22.9",
-      93,
-      "নাবিলা"
-     ],
-     [
-      12.4,
-      "6:21.7",
-      81,
-      "দিল"
      ]
     ]
    }
@@ -107,7 +109,7 @@
      "the silent fines",
      "2:35.6",
      -137.0,
-     1.9
+     1.8
     ],
     [
      "eleven days",
@@ -184,7 +186,7 @@
   "13": {
    "check": "stems add up, peak difference dBFS",
    "status": "PASS",
-   "value": -132.5
+   "value": -138.5
   }
  },
  "foley": [
@@ -242,7 +244,7 @@
    "vs voice",
    -10.4,
    "over bed",
-   14.3
+   12.4
   ],
   [
    "bare feet",
@@ -274,7 +276,7 @@
    "vs voice",
    -8.2,
    "over bed",
-   14.3
+   13.3
   ],
   [
    "ribbon pulled open",

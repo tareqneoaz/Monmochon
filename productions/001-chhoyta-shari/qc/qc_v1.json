@@ -1,0 +1,288 @@
+{
+ "checks": {
+  "1": {
+   "check": "voice above music+ambience, LU",
+   "status": "PASS",
+   "value": {
+    "lowest": 16.9,
+    "median": 19.4,
+    "five_lowest": [
+     [
+      "3:19.2",
+      38,
+      16.9
+     ],
+     [
+      "4:20.5",
+      53,
+      17.0
+     ],
+     [
+      "5:30.7",
+      70,
+      17.0
+     ],
+     [
+      "1:23.3",
+      19,
+      17.3
+     ],
+     [
+      "2:20.7",
+      28,
+      17.6
+     ]
+    ]
+   }
+  },
+  "2": {
+   "check": "phone speaker test, words lost in the mix",
+   "status": "PASS",
+   "value": {
+    "minutes": [
+     "0:42-1:42",
+     "2:36-3:36",
+     "3:36-4:36"
+    ],
+    "words_heard_in_clean_voice": 337,
+    "lost": 0,
+    "method": "one free local recogniser (CTC); no ElevenLabs transcription"
+   }
+  },
+  "3": {
+   "check": "last words clear of everything else, LU",
+   "status": "PASS",
+   "value": {
+    "lowest": [
+     [
+      11.8,
+      "7:32.9",
+      96,
+      "না"
+     ],
+     [
+      12.2,
+      "3:46.5",
+      42,
+      "নেই"
+     ],
+     [
+      12.3,
+      "7:22.9",
+      93,
+      "নাবিলা"
+     ],
+     [
+      12.4,
+      "6:21.7",
+      81,
+      "দিল"
+     ]
+    ]
+   }
+  },
+  "4": {
+   "check": "voice starts, s",
+   "status": "PASS",
+   "value": 0.05
+  },
+  "5": {
+   "check": "longest unchanged bed, s",
+   "status": "PASS",
+   "value": [
+    37.7,
+    "5:28.5"
+   ]
+  },
+  "6": {
+   "check": "music-free, percent",
+   "status": "PASS",
+   "value": 29.2
+  },
+  "7": {
+   "check": "key lines without music (level from 1 s before to 1.2 s after; s until it returns)",
+   "status": "PASS",
+   "value": [
+    [
+     "the silent fines",
+     "2:35.6",
+     -137.0,
+     1.9
+    ],
+    [
+     "eleven days",
+     "4:37.6",
+     -137.0,
+     2.2
+    ],
+    [
+     "whom would I show it to",
+     "6:07.7",
+     -137.0,
+     3.9
+    ]
+   ]
+  },
+  "8": {
+   "check": "resolved endings, by design",
+   "status": "PASS",
+   "value": [
+    "M13"
+   ]
+  },
+  "9": {
+   "check": "loudness / true peak / range",
+   "status": "FAIL",
+   "value": {
+    "wav": {
+     "lufs": -14.0,
+     "lra": 4.2,
+     "true_peak": -1.6
+    },
+    "mp3": {
+     "lufs": -14.0,
+     "lra": 4.2,
+     "true_peak": -1.6
+    },
+    "limiter_max_db": 3.1,
+    "voice_compression_db": 3.8
+   }
+  },
+  "10": {
+   "check": "clipped samples / longest silence s",
+   "status": "PASS",
+   "value": {
+    "clipped": 0,
+    "longest_below_minus70": [
+     0.45,
+     "0:11.0"
+    ],
+    "digital_silence_percent": 0.0
+   }
+  },
+  "11": {
+   "check": "duration s / sentence timing error ms",
+   "status": "PASS",
+   "value": {
+    "duration": 483.209,
+    "worst_ms": 15.0,
+    "added": 23.7
+   }
+  },
+  "12": {
+   "check": "loss when folded to mono, LU",
+   "status": "PASS",
+   "value": {
+    "mix": 0.0,
+    "narration": 0.0,
+    "music": 2.4,
+    "ambience": 2.6,
+    "foley": 1.1,
+    "cinematic_sfx": 2.0
+   }
+  },
+  "13": {
+   "check": "stems add up, peak difference dBFS",
+   "status": "PASS",
+   "value": -132.5
+  }
+ },
+ "foley": [
+  [
+   "box on shelf",
+   "0:01.7",
+   "vs voice",
+   -7.1,
+   "over bed",
+   129.5
+  ],
+  [
+   "wardrobe door",
+   "0:38.6",
+   "vs voice",
+   -14.4,
+   "over bed",
+   13.2
+  ],
+  [
+   "box on shelf, remembered",
+   "2:01.4",
+   "vs voice",
+   -9.0,
+   "over bed",
+   127.6
+  ],
+  [
+   "boxes dragged",
+   "2:08.3",
+   "vs voice",
+   -7.1,
+   "over bed",
+   20.1
+  ],
+  [
+   "diary falls",
+   "2:56.3",
+   "vs voice",
+   -10.5,
+   "over bed",
+   16.2
+  ],
+  [
+   "page turned",
+   "3:42.2",
+   "vs voice",
+   -9.9,
+   "over bed",
+   16.9
+  ],
+  [
+   "page turned",
+   "4:11.0",
+   "vs voice",
+   -10.4,
+   "over bed",
+   14.3
+  ],
+  [
+   "bare feet",
+   "4:58.1",
+   "vs voice",
+   -14.2,
+   "over bed",
+   12.8
+  ],
+  [
+   "phone buzzes",
+   "7:02.5",
+   "vs voice",
+   -3.7,
+   "over bed",
+   22.8
+  ],
+  [
+   "phone laid face down",
+   "7:14.5",
+   "vs voice",
+   -10.1,
+   "over bed",
+   16.9
+  ],
+  [
+   "box on her table",
+   "7:36.3",
+   "vs voice",
+   -8.2,
+   "over bed",
+   14.3
+  ],
+  [
+   "ribbon pulled open",
+   "7:53.4",
+   "vs voice",
+   -8.4,
+   "over bed",
+   22.8
+  ]
+ ]
+}

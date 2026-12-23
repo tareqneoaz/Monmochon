@@ -1,10 +1,10 @@
 """Writes ANIMATION_TIMING, the story map, the source report, the budget and the cue sheet copy from the finished mix."""
-import csv, json, shutil
+import csv, json
 from pathlib import Path
 import sys
 P = Path(__file__).resolve().parents[1]; S = json.loads((P / "work/words_final.json").read_text()); T = {s["i"]: s for s in S}
 c = lambda x: f"{int(x // 3600):02}:{int(x // 60 % 60):02}:{int(x % 60):02},{int(round(x % 1 * 1000)) % 1000:03}"; tc = lambda t: f"{int(t // 60):02}:{t % 60:04.1f}"
-A = P / "ANIMATION_TIMING"; A.mkdir(exist_ok=True); shutil.copy(P / "design/cue_sheet.csv", P / "cue_sheet.csv")
+A = P / "ANIMATION_TIMING"; A.mkdir(exist_ok=True)
 (A / "words.json").write_text(json.dumps(S, ensure_ascii=False, indent=1)); (A / "captions.srt").write_text("".join(f"{n}\n{c(s['start'])} --> {c(s['end'])}\n{s['text']}\n\n" for n, s in enumerate(S, 1)), encoding="utf-8")
 cues = list(csv.DictReader(open(P / "design/cue_sheet.csv", encoding="utf-8"))); MV = [
  # first, last, place, time, change, listener's question, character feels / listener feels (what the sound follows), key sentence
@@ -18,6 +18,10 @@ cues = list(csv.DictReader(open(P / "design/cue_sheet.csv", encoding="utf-8")));
  (74, 85, "bedroom, edge of the bed", "same night", "she says it without blame", "Can anything change?", "calm tiredness / ache (Nabila)", 79),
  (86, 98, "dining table", "next morning (stated)", "the phone is turned face down, Fridays are promised", "Will she believe it?", "resolve / hope (both)", 95),
  (99, 101, "dining table", "same morning", "the first ribbon is opened", "answered", "lightness / relief (Nabila)", 101)]
+cfg = json.loads((P / "design/settings.json").read_text()) if (P / "design/settings.json").exists() else {}
+for r in cues:                                  # the delivered sheet shows the levels really used
+    if r["track"] == "music": r["level"] = round(float(r["level"]) - cfg.get("music_raise", 0), 1)
+with open(P / "cue_sheet.csv", "w", newline="", encoding="utf-8") as f: w = csv.DictWriter(f, cues[0]); w.writeheader(); w.writerows(cues)
 rows, md = [], ["# Story map: ছয়টা দামি শাড়ি\n", "Times are on the finished master. \"Unknown\" means the narration does not say.\n", "| # | Time | Change | Listener's question | Character / listener feels (sound follows) | Place, time | Key line |", "|---|---|---|---|---|---|---|"]
 for n, (a, b, place, when, change, q, feel, key) in enumerate(MV, 1):
     x, y = T[a]["start"], T[MV[n][0]]["start"] if n < len(MV) else S[-1]["end"]

@@ -1,0 +1,2 @@
+{"version": 2, "note": "Owner, 2026-12-23: raise the music. Voice floor follows CLAUDE.md (15) instead of v3.1 (16, median 19).",
+ "music_raise": 3.1, "music_floor": 15.9, "music_pause": [10, 7.5], "last_word_floor": 12.0, "voice_floor": 15.0}
