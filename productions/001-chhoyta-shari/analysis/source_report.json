@@ -1,0 +1,14 @@
+{
+ "file": "videos/001-chhoyta-shari/voice_original.mp3",
+ "md5": "7ff9fbad6879559698b5f2c6b3cfc39b",
+ "same_as_upload": true,
+ "duration": 452.754,
+ "format": "MP3 128 kbps, 44.1 kHz, mono",
+ "lufs": -26.1,
+ "true_peak": -4.3,
+ "lra": 6.2,
+ "room_tone_dbfs": -85,
+ "clipped_samples": 0,
+ "noise_reduction": "none needed",
+ "timing": "free local forced alignment of the script (993 words, median confidence 0.94); text checked against two local recognisers"
+}

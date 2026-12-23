@@ -14,3 +14,7 @@ videos/*/short_*.mp4
 videos/*/raw_*.mp4
 videos/*/video_captions.mp4
 videos/*/caption_test_*.png
+# produced audio stays out of this public repository
+productions/**/*.wav
+productions/**/*.mp3
+productions/*/work/

@@ -1,0 +1,37 @@
+{
+ "signature": "32d78c21469b043b",
+ "sections": {
+  "untouched": {
+   "start": 0.0,
+   "seconds": 30.5
+  },
+  "mother": {
+   "start": 30.5,
+   "seconds": 54.1
+  },
+  "counting": {
+   "start": 84.6,
+   "seconds": 55.7
+  },
+  "rain_evening": {
+   "start": 140.3,
+   "seconds": 31.9
+  },
+  "eleven_dates": {
+   "start": 172.2,
+   "seconds": 66.5
+  },
+  "she_speaks": {
+   "start": 238.7,
+   "seconds": 37.9
+  },
+  "blue_evening": {
+   "start": 276.6,
+   "seconds": 29.1
+  },
+  "ribbon": {
+   "start": 305.7,
+   "seconds": 39.0
+  }
+ }
+}

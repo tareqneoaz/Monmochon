@@ -1,0 +1,11 @@
+﻿movement,start,end,start_tc,end_tc,sentences,place,time_of_day,emotion,key_line,key_line_start,sounds_to_match
+1,0.0,16.629,00:00.0,00:16.6,1-4,unknown,wedding anniversary night (stated),not yet / curious (listener),"একটারও রিবন খোলা হয়নি, দু-একটার গায়ে এখনো সাদা প্রাইস-ট্যাগ ঝুলছে।",6.341,box on shelf at 00:01.7
+2,16.629,68.582,00:16.6,01:08.6,5-15,"their flat: dining table, bedroom, wardrobe",11:35 at night (stated),shaken / uneasy (Rafiq),"আর ওগুলোর ঠিক এক কোণায়, পরিষ্কার সাদা কাপড়ে খুব যত্নে মোড়ানো একটা বিবর্ণ, পুরোনো আকাশি রঙের সুতির শাড়ি।",51.847,wardrobe door at 00:38.6
+3,68.582,124.76,01:08.6,02:04.8,16-25,cloth shop in memory; afterwards no single place,"his childhood, then the last three years",duty / sympathy (listener),সেদিনই কিশোর রফিক মনে মনে পণ করেছিল—বড় হয়ে নিজের স্ত্রীকে কখনো কোনো কিছুর দাম দেখে পিছিয়ে আসতে দেবে না।,87.517,"box on shelf, remembered at 02:01.4"
+4,124.76,177.701,02:04.8,02:57.7,26-33,bedroom floor,same night,shame / recognition (Rafiq),এগুলো ছিল একেকটা রাতের অনুপস্থিতির নিঃশব্দ জরিমানা।,155.641,boxes dragged at 02:08.3; diary falls at 02:56.3
+5,177.701,209.953,02:57.7,03:30.0,34-38,"roadside tea stall, in memory",a rainy afternoon in the first year of marriage,warmth / warmth and loss (both),"ভাঙা ছাতার নিচে দুজন অর্ধেক ভিজে রাস্তার পাশের টং দোকানে আদা-চা খেয়েছিল, আর বৃষ্টির ছাঁটে ভিজেই প্রাণ খুলে হেসেছিল।",199.192,none
+6,209.953,295.125,03:30.0,04:55.1,39-60,bedroom floor; the diary's days,same night,"fear, then tears / tenderness (listener)",পুরো একটা বছরে মাত্র এগারোটা দিন।,277.61,page turned at 03:42.2; page turned at 04:11.0
+7,295.125,350.87,04:55.1,05:50.9,61-73,bedroom,same night,"ashamed, tired / tense (listener)","গত তিন বছরে একটা দামি শাড়িও কেন পরোনি?""",335.631,bare feet at 04:58.1
+8,350.87,400.507,05:50.9,06:40.5,74-85,"bedroom, edge of the bed",same night,calm tiredness / ache (Nabila),"কাকে দেখাব?""",371.887,none
+9,400.507,457.805,06:40.5,07:37.8,86-98,dining table,next morning (stated),resolve / hope (both),কিন্তু প্রতি শুক্রবার বিকেল থেকে রাত—ওই সময়টা শুধু আমাদের।,446.431,phone buzzes at 07:02.5; phone laid face down at 07:14.5; box on her table at 07:36.3
+10,457.805,473.026,07:37.8,07:53.0,99-101,dining table,same morning,lightness / relief (Nabila),ধীরে ধীরে নাবিলা হাত বাড়িয়ে সাত নম্বর বাক্সটার রিবন খুলে দিল।,469.135,ribbon pulled open at 07:53.4

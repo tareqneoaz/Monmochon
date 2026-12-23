@@ -1,0 +1,14 @@
+{
+ "check": "phone speaker test, words lost in the mix",
+ "status": "PASS",
+ "value": {
+  "minutes": [
+   "0:42-1:42",
+   "2:36-3:36",
+   "3:36-4:36"
+  ],
+  "words_heard_in_clean_voice": 337,
+  "lost": 0,
+  "method": "one free local recogniser (CTC); no ElevenLabs transcription"
+ }
+}
